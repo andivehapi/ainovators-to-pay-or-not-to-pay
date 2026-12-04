@@ -167,6 +167,26 @@ def clean_number(raw, qr):
     return {**raw, "number": (fitting or sorted(tokens, key=len, reverse=True))[0]}
 
 
+_TERMS = re.compile(r"(\d{1,3})\s*(?:Tage|Tagen|jours|giorni|days|gg\.?)\b", re.IGNORECASE)
+
+
+def due_from_terms(raw, text):
+    """No printed due date, but payment terms ("innert 30 Tagen", "30 jours", "30 giorni"):
+    due date = issue date + those days. Right on 21 of the 22 such train invoices.
+    With several terms (e.g. a discount period and the net period) the longest one is used.
+    """
+    from datetime import date, timedelta
+
+    if raw.get("due_on") and normalize.to_date(raw.get("due_on")):
+        return raw
+    issued = normalize.to_date(raw.get("issued_on"))
+    days = [int(d) for d in _TERMS.findall(text or "") if 0 < int(d) <= 120]
+    if not issued or not days:
+        return raw
+    due = date.fromisoformat(issued) + timedelta(days=max(days))
+    return {**raw, "due_on": due.isoformat()}
+
+
 def restore_accents(raw):
     """Without a QR name: take Elsinore's spelling only if the reading differs from it in accents alone.
 
@@ -237,6 +257,7 @@ def extract(doc, model=None):
     if not (doc.get("qr") or {}).get("name"):
         corrected = restore_accents(corrected)
     corrected = clean_number(corrected, doc.get("qr"))
+    corrected = due_from_terms(corrected, doc.get("text"))
     # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
     corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
     return to_extraction(corrected), raw

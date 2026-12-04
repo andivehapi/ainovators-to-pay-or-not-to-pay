@@ -83,3 +83,24 @@ def test_reference_only_when_check_digits_are_right():
         reference.from_text("Referenz: 55 63897 67527 10985 14925 31345")
         == "556389767527109851492531345"
     )
+
+
+@pytest.mark.parametrize(
+    "raw, expected",
+    [
+        ("1712.2025", "2025-12-17"),
+        ("0106.25", "2025-06-01"),
+        ("11.1225", "2025-12-11"),
+        ("3 ettembre 2024", "2024-09-03"),
+        ("Martigny, 10 aoû t 2025", "2025-08-10"),
+        ("21. Marz 2025", "2025-03-21"),
+        ("ll. Februar 2026", "2026-02-11"),
+    ],
+)
+def test_damaged_dates(raw, expected):
+    assert normalize.to_date(raw) == expected
+
+
+def test_due_date_from_payment_terms():
+    raw = {"issued_on": "15.12.2025", "due_on": None}
+    assert extract.due_from_terms(raw, "Zahlbar innert 30 Tagen netto")["due_on"] == "2026-01-14"
