@@ -13,7 +13,7 @@ import pandas as pd
 
 from utils.logging_setup import setup_logger
 
-from . import checks, config, decide, documents, extract, second_look
+from . import arithmetic, checks, config, decide, documents, extract, second_look
 
 log = logging.getLogger("elsinore")
 
@@ -39,6 +39,9 @@ def process(path, model=None):
         found = second_look.look(path, pages)
         extraction = second_look.apply(extraction, found, results)
         results = checks.run_all(extraction, doc.get("text", ""))
+    results["vat_not_added"] = arithmetic.vat_not_added(
+        doc, extraction.subtotal, extraction.total, model
+    )
     disposition, reasons = decide.decide(results)
     return {
         "id": path.stem,

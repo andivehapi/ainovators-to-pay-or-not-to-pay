@@ -18,6 +18,8 @@ RULES = {
     "already_paid": lambda c: c.get("already_paid") is True,
     # No invoice number: refused on all 8 such train invoices (like a missing total, UID or IBAN).
     "number_missing": lambda c: c.get("number_present") is False,
+    # total = net while the invoice prints a VAT rate above 0%: VAT charged but not added.
+    "vat_not_added": lambda c: c.get("vat_not_added") is True,
     # Total / net implies more than the highest Swiss VAT rate (8.1%): a shifted decimal point,
     # a wrong total or a wrong tax. On the true train fields: 12 refusals, 0 paid invoices.
     "vat_rate_impossible": lambda c: c.get("vat_rate") is not None and c["vat_rate"] > 0.0815,
