@@ -1,6 +1,6 @@
 # Hack Apertus Basel — Challenge Partner: Artificialy
 
-`team name`
+**Team AInovators**: Andi Vehapi, Edin Grazhda, Gresa Muqaj
 
 Template repository for [Hack Apertus](https://hackapertus.ch/) submissions.
 Every project keeps the same layout, so organizers and judges find the same
@@ -8,6 +8,44 @@ things in the same place.
 
 Submissions must use the v1.5 Apertus model family.
 The submission must comply with the [HackApertus T&C](https://hackapertus.ch/terms-and-conditions) and the [model and challenge requirements](https://hackapertus.notion.site/basel-challenges-model-requirements)
+
+## AInovators: how to reproduce our submission
+
+**Pipeline** (`src/elsinore/`): PDF → its text layer, or Tesseract OCR of every page (plus a footer
+pass and a second look for failing IBANs/UIDs) → the payment QR code (zxing-cpp) → **Apertus v1.5 70B**
+(Keera gateway) copies the fields as printed → code converts and checks them (QR values, check
+digits, Elsinore's records) → `pay` / `not_pay` by the rules in `src/elsinore/decide.py`, each with
+its reason.
+
+**Requirements:** `make`, `curl`, [uv](https://docs.astral.sh/uv/) (installed by `make install`),
+and Tesseract 5 with German, French, Italian and English:
+
+| System | Tesseract |
+| --- | --- |
+| Debian, Ubuntu | `sudo apt install tesseract-ocr tesseract-ocr-deu tesseract-ocr-fra tesseract-ocr-ita` |
+| macOS | `brew install tesseract`, then put `deu`, `fra`, `ita` from [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast) into `$(brew --prefix)/share/tessdata` |
+
+The OCR results of all 600 invoices are committed in `cache/ocr/`, so a rerun reads exactly our text
+and Tesseract only runs for invoices that are not there.
+
+**Steps:**
+
+```shell
+make install
+cp .env.example .env     # then set LLM_API_KEY (the Keera gateway key)
+make download-data       # needs a Kaggle token in ~/.kaggle/access_token, see below
+make run-test            # writes submission.csv (the file we submit to Kaggle)
+make run-train           # writes train_submission.csv and scores it against data/train.csv
+```
+
+`make run-test` takes about 10 minutes with fresh model calls. Apertus's answers are cached in
+`cache/llm/` (local, not committed), so a second run on the same machine takes seconds and gives
+the identical file.
+
+**Reproducibility, measured** (4 Dec 2026, commit `88abe3c`, a fresh clone with fresh Apertus calls):
+the test decisions were identical on 200 of 200 invoices, 197 of 200 rows identical in every field
+(3 fields differed: Apertus on the shared gateway is not fully deterministic even at temperature 0),
+and the train score was 0.9098 against 0.9099.
 
 ## 🎯 The Challenge
 
