@@ -237,9 +237,9 @@ The exported candidate was also checked through `python -m utils.score`.
 
 The local panel reviews saved pipeline results without making model calls. It shows the invoice
 queue, extracted supplier and payment details, deterministic payment checks, decision reasons,
-and the original PDF. If the model omitted an issue date, the panel can recover it from a clearly
-labeled OCR line and marks that value with its printed label. It can also export the selected
-dataset in the Kaggle submission format.
+and the original PDF. If the model misses an invoice number, issue date, due date, or gross total,
+the panel can recover it from a clearly labeled OCR line and marks the value with its printed
+label. It can also export the selected dataset in the Kaggle submission format.
 
 Build and serve the panel locally:
 

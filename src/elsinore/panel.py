@@ -10,7 +10,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
-from . import config, documents, extract
+from . import checks, config, decide, documents, extract
 
 ROOT = config.ROOT
 PANEL_DIST = ROOT / "panel" / "dist"
@@ -124,9 +124,9 @@ class PanelHandler(SimpleHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(body)
             return
-        if parsed.path.startswith("/api/issue-date/"):
+        if parsed.path.startswith("/api/recover/"):
             parts = [unquote(part) for part in parsed.path.split("/")]
-            if len(parts) != 5 or parts[2] != "issue-date":
+            if len(parts) != 5 or parts[2] != "recover":
                 self.send_error(404)
                 return
             split, invoice_id = parts[3], parts[4]
@@ -137,8 +137,43 @@ class PanelHandler(SimpleHTTPRequestHandler):
             key = hashlib.sha256(pdf.read_bytes()).hexdigest()[:24]
             ocr_path = config.CACHE / "ocr" / f"{key}.txt"
             text = ocr_path.read_text(encoding="utf-8") if ocr_path.is_file() else documents.read_text(pdf)
-            evidence = extract.issue_date_from_text(text)
-            self._send_json(evidence or {"date": None})
+            rows, _ = load_invoices(split)
+            row = next((invoice for invoice in rows if invoice.get("id") == invoice_id), None)
+            if row is None:
+                self.send_error(404)
+                return
+
+            evidence = {}
+            raw = dict(row.get("raw") or {})
+            if not row.get("extraction", {}).get("issued_on"):
+                date_evidence = extract.issue_date_from_text(text)
+                if date_evidence:
+                    raw["issued_on"] = date_evidence["printed_date"]
+                    evidence["issued_on"] = date_evidence
+            raw, labelled = extract.recover_labeled_fields(raw, text)
+            evidence.update(labelled)
+
+            corrected = extract.to_extraction(raw).model_dump(mode="json")
+            extraction = dict(row.get("extraction") or {})
+            for field in evidence:
+                if field == "total":
+                    extraction[field] = evidence[field]["value"]
+                elif field in {"number", "due_on"}:
+                    extraction[field] = corrected[field]
+                elif field == "issued_on":
+                    extraction[field] = corrected[field]
+            invoice = extract.InvoiceExtraction.model_validate(extraction)
+            results = checks.run_all(invoice, text)
+            disposition, reasons = decide.decide(results)
+            self._send_json(
+                {
+                    "extraction": invoice.model_dump(mode="json"),
+                    "checks": results,
+                    "disposition": disposition,
+                    "reasons": reasons,
+                    "evidence": evidence,
+                }
+            )
             return
         if parsed.path.startswith("/api/document/"):
             parts = [unquote(part) for part in parsed.path.split("/")]

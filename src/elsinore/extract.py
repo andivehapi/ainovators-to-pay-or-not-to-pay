@@ -51,6 +51,36 @@ DATE_TOKEN = re.compile(
     r"|\d{1,2}\.?\s+[A-Za-zÀ-ÿ.]+\s+\d{4}"
     r"|[A-Za-zÀ-ÿ]+\s+\d{1,2},?\s+\d{4})\b"
 )
+INVOICE_NUMBER_LABEL = re.compile(
+    r"\b(?:invoice\s*(?:no\.?|number|#)|inv\.?\s*no\.?|"
+    r"rechnungs(?:nummer|nr\.?)|fattura\s*(?:n\.?|nr\.?|numero)|"
+    r"facture\s*(?:n[°o]?|num[eé]ro)|num[eé]ro\s+de\s+facture)(?=\s|:|$)",
+    re.IGNORECASE,
+)
+DUE_DATE_LABEL = re.compile(
+    r"\b(?:payable\s+by|pay\s+by|due\s+(?:date|by)|date\s+due|"
+    r"f[aä]llig(?:keitsdatum|\s+am)?|zu\s+zahlen\s+bis|"
+    r"data\s+(?:di\s+)?scadenza|pagare\s+entro|"
+    r"date\s+d['’]échéance|date\s+d['’]echeance|échéance|echeance)\b",
+    re.IGNORECASE,
+)
+GROSS_TOTAL_LABEL = re.compile(
+    r"\b(?:total\s+(?:due|payable|to\s+pay|gross|ttc)|amount\s+due|"
+    r"gross\s+total|grand\s+total|invoice\s+total|"
+    r"montant\s+(?:total|à\s+payer|a\s+payer)|net\s+à\s+payer|net\s+a\s+payer|"
+    r"total\s+ttc|gesamtbetrag|rechnungsbetrag|endbetrag|zu\s+zahlen|"
+    r"totale(?:\s+(?:da\s+pagare|fattura))?|importo\s+totale|"
+    r"importe\s+total|total)\b",
+    re.IGNORECASE,
+)
+NET_TOTAL_LABEL = re.compile(
+    r"\b(?:net\s+(?:amount|total)|netto|subtotal|sub-total|sous-total|"
+    r"total\s+(?:net|ht)|montant\s+hors\s+taxes|imponibile)\b",
+    re.IGNORECASE,
+)
+MONEY_TOKEN = re.compile(
+    r"(?<!\d)(?:\d{1,3}(?:[ ’'.,]\d{3})+|\d+)(?:[.,]\d{2}|[.,][-–])?(?!\d)"
+)
 
 
 def issue_date_from_text(text):
@@ -91,6 +121,89 @@ def apply_issue_date_from_text(raw, text):
     if not evidence:
         return raw
     return {**raw, "issued_on": evidence["printed_date"]}
+
+
+def invoice_number_from_text(text):
+    """Read an invoice number adjacent to an explicit invoice-number label."""
+    lines = text.splitlines()
+    for index, line in enumerate(lines):
+        labels = list(INVOICE_NUMBER_LABEL.finditer(line))
+        if not labels:
+            continue
+        label = labels[-1]
+        after_label = line[label.end() :]
+        tokens = _NUMBER_TOKEN.findall(after_label)
+        if tokens:
+            return {"value": tokens[0], "label": label.group(0), "printed_value": tokens[0]}
+
+        next_line = next((candidate.strip() for candidate in lines[index + 1 :] if candidate.strip()), "")
+        without_dates = DATE_TOKEN.sub(" ", next_line)
+        tokens = _NUMBER_TOKEN.findall(without_dates)
+        if tokens:
+            return {"value": tokens[-1], "label": label.group(0), "printed_value": tokens[-1]}
+    return None
+
+
+def due_date_from_text(text):
+    """Read a due date only when an explicit payment-date label precedes it."""
+    lines = text.splitlines()
+    for index, line in enumerate(lines):
+        labels = list(DUE_DATE_LABEL.finditer(line))
+        if not labels:
+            continue
+        label = labels[-1]
+        dates = list(DATE_TOKEN.finditer(line[label.end() :]))
+        if not dates:
+            next_line = next((candidate.strip() for candidate in lines[index + 1 :] if candidate.strip()), "")
+            dates = list(DATE_TOKEN.finditer(next_line))
+        for match in dates:
+            printed = match.group(0)
+            parsed = normalize.to_date(printed)
+            if parsed:
+                return {"value": printed, "label": label.group(0), "printed_value": printed}
+    return None
+
+
+def gross_total_from_text(text):
+    """Read a gross total on a line carrying an explicit total label."""
+    for line in text.splitlines():
+        if NET_TOTAL_LABEL.search(line):
+            continue
+        labels = list(GROSS_TOTAL_LABEL.finditer(line))
+        for label in reversed(labels):
+            amounts = list(MONEY_TOKEN.finditer(line[label.end() :]))
+            if not amounts:
+                continue
+            printed = amounts[0].group(0).strip()
+            amount = normalize.to_amount(printed)
+            if amount is not None:
+                return {"value": amount, "label": label.group(0), "printed_value": printed}
+    return None
+
+
+def recover_labeled_fields(raw, text):
+    """Recover key invoice fields only from nearby, explicit OCR labels."""
+    fixed = dict(raw)
+    evidence = {}
+
+    number = invoice_number_from_text(text)
+    if number:
+        fixed["number"] = number["value"]
+        evidence["number"] = number
+
+    if not normalize.to_date(fixed.get("due_on")):
+        due_date = due_date_from_text(text)
+        if due_date:
+            fixed["due_on"] = due_date["value"]
+            evidence["due_on"] = due_date
+
+    if normalize.to_amount(fixed.get("total")) is None:
+        total = gross_total_from_text(text)
+        if total:
+            fixed["total"] = total["printed_value"]
+            evidence["total"] = total
+
+    return fixed, evidence
 
 
 def _prompt(doc):
@@ -356,6 +469,7 @@ def extract(doc, model=None):
     if not (doc.get("qr") or {}).get("name"):
         corrected = restore_accents(corrected)
     corrected = clean_number(corrected, doc.get("qr"))
+    corrected, _ = recover_labeled_fields(corrected, doc.get("text") or "")
     corrected = due_from_terms(corrected, doc.get("text"))
     corrected = require_printed_total(corrected, doc)
     corrected = repair_subtotal(corrected)

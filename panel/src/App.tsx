@@ -23,14 +23,21 @@ import { Input } from "@/components/ui/input"
 import type { Invoice, InvoiceResponse } from "./types"
 
 type Filter = "all" | "review" | "pay" | "not_pay"
-type IssueDateEvidence = { date: string; label: string; printed_date: string }
+type FieldEvidence = { date?: string; label: string; printed_date?: string; printed_value?: string; value?: number }
+type InvoiceRecovery = {
+  extraction: Invoice["extraction"]
+  checks: Invoice["checks"]
+  disposition: Invoice["disposition"]
+  reasons: string[]
+  evidence: Record<string, FieldEvidence>
+}
 
 const reasonLabels: Record<string, string> = {
   iban_invalid_or_missing: "IBAN is missing or invalid",
-  uid_invalid_or_missing: "Supplier UID is missing or invalid",
+  uid_invalid_or_missing: "Supplier UID is absent or did not pass validation",
   vendor_unknown: "Supplier is not in the vendor register",
   blacklisted: "Supplier is on the blocklist",
-  amount_missing: "Invoice total is missing",
+  amount_missing: "Gross total could not be extracted from this invoice",
   iban_not_vendors: "IBAN differs from the registered supplier account",
   already_paid: "This invoice appears to have been paid already",
   vat_total_mismatch: "Printed VAT does not reconcile with the total",
@@ -113,8 +120,8 @@ function App() {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState("")
   const [mobileDetail, setMobileDetail] = useState(false)
-  const [issueDateEvidence, setIssueDateEvidence] = useState<Record<string, IssueDateEvidence>>({})
-  const [issueDateLoading, setIssueDateLoading] = useState("")
+  const [recoveries, setRecoveries] = useState<Record<string, InvoiceRecovery>>({})
+  const [recoveringKey, setRecoveringKey] = useState("")
 
   useEffect(() => {
     let alive = true
@@ -155,29 +162,36 @@ function App() {
 
   const selected = invoices.find((invoice) => invoice.id === selectedId)
   const selectedIndex = filtered.findIndex((invoice) => invoice.id === selectedId)
-  const issueDateKey = selected ? `${split}:${selected.id}` : ""
-  const issueDateEvidenceForSelected = issueDateEvidence[issueDateKey]
+  const recoveryKey = selected ? `${split}:${selected.id}` : ""
+  const recovery = recoveries[recoveryKey]
 
   useEffect(() => {
-    if (!selected || selected.extraction.issued_on || issueDateEvidence[issueDateKey]) return
+    if (!selectedId || recoveries[`${split}:${selectedId}`]) return
     let active = true
-    setIssueDateLoading(issueDateKey)
-    fetch(`/api/issue-date/${split}/${selected.id}`)
+    const key = `${split}:${selectedId}`
+    setRecoveringKey(key)
+    fetch(`/api/recover/${split}/${selectedId}`)
       .then(async (response) => {
         if (!response.ok) return null
-        return (await response.json()) as IssueDateEvidence | { date: null }
+        return (await response.json()) as InvoiceRecovery
       })
-      .then((evidence) => {
-        if (active && evidence?.date) {
-          setIssueDateEvidence((current) => ({ ...current, [issueDateKey]: evidence as IssueDateEvidence }))
-        }
+      .then((result) => {
+        if (!active || !result) return
+        setRecoveries((current) => ({ ...current, [key]: result }))
+        setInvoices((current) => current.map((invoice) => invoice.id === selectedId ? {
+          ...invoice,
+          extraction: result.extraction,
+          checks: result.checks,
+          disposition: result.disposition,
+          reasons: result.reasons,
+        } : invoice))
       })
       .catch(() => undefined)
       .finally(() => {
-        if (active) setIssueDateLoading((current) => current === issueDateKey ? "" : current)
+        if (active) setRecoveringKey((current) => current === key ? "" : current)
       })
     return () => { active = false }
-  }, [split, selectedId, selected, issueDateKey, issueDateEvidence])
+  }, [split, selectedId, recoveries])
 
   useEffect(() => {
     if (!filtered.some((invoice) => invoice.id === selectedId)) {
@@ -317,12 +331,12 @@ function App() {
                 <div className="detail-section">
                   <div className="section-title"><h3>Invoice details</h3><span>EXTRACTED</span></div>
                   <div className="field-grid">
-                    <Field label="Invoice number" mono>{selected.extraction.number}</Field>
-                    <Field label="Issued on" note={issueDateEvidenceForSelected ? `OCR label “${issueDateEvidenceForSelected.label}” · printed ${issueDateEvidenceForSelected.printed_date}` : undefined}>{selected.extraction.issued_on ? dateLabel(selected.extraction.issued_on) : issueDateEvidenceForSelected ? dateLabel(issueDateEvidenceForSelected.date) : issueDateLoading === issueDateKey ? "Reading invoice text…" : "Date not found"}</Field>
-                    <Field label="Due on">{dateLabel(selected.extraction.due_on)}</Field>
+                    <Field label="Invoice number" mono note={recovery?.evidence.number ? `OCR label “${recovery.evidence.number.label}” · ${recovery.evidence.number.printed_value}` : undefined}>{selected.extraction.number}</Field>
+                    <Field label="Issued on" note={recovery?.evidence.issued_on ? `OCR label “${recovery.evidence.issued_on.label}” · printed ${recovery.evidence.issued_on.printed_date}` : undefined}>{selected.extraction.issued_on ? dateLabel(selected.extraction.issued_on) : recoveringKey === recoveryKey ? "Reading invoice text…" : "Date not found"}</Field>
+                    <Field label="Due on" note={recovery?.evidence.due_on ? `OCR label “${recovery.evidence.due_on.label}” · ${recovery.evidence.due_on.printed_value}` : undefined}>{dateLabel(selected.extraction.due_on)}</Field>
                     <Field label="Currency">{selected.extraction.currency}</Field>
                     <Field label="Subtotal">{money(selected.extraction.subtotal, selected.extraction.currency)}</Field>
-                    <Field label="Total due">{money(selected.extraction.total, selected.extraction.currency)}</Field>
+                    <Field label="Total due" note={recovery?.evidence.total ? `OCR label “${recovery.evidence.total.label}” · ${recovery.evidence.total.printed_value}` : undefined}>{money(selected.extraction.total, selected.extraction.currency)}</Field>
                   </div>
                 </div>
 
