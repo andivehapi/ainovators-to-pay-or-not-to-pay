@@ -114,9 +114,10 @@ Train 400, the share of each field the scorer counts as right:
 | **Balanced accuracy** | 0.975 | 0.990 | 1.000 |
 | **Score** | 0.958 | 0.985 | 0.9999 |
 
-The better text alone (step 21) gave +0.027. The repairs of step 22 were each found on an error in
-the new text. Each was measured by switching it off alone in the full step 22; no repair costs a
-right train value:
+The better text alone (step 21) gave +0.027. Most repairs of step 22 were found on a train error in
+the new text; three (IBAN from the page, the letter o in dates, "Fr." beside an amount) were found
+on test output that changed against v11, and they change nothing on train. Each was measured by
+switching it off alone in the full step 22; no repair costs a right train value:
 
 | Repair | What it does | Train fields it fixes |
 |---|---|---|
