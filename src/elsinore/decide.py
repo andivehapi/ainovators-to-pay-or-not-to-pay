@@ -1,8 +1,12 @@
 """pay / not_pay from the check results.
 
-Rules found on the true extractions of train (python -m elsinore.rules_lab): each one never fires
-on an invoice that was paid, and together they explain 86% of the refusals.
+Registry rules were researched on the true training extractions. VAT compares
+the extracted net/gross totals with an unambiguous printed tax breakdown.
 """
+
+VAT_RULES = {
+    "vat_total_mismatch": lambda c: c.get("vat_balance_ok") is False,
+}
 
 RULES = {
     "iban_invalid_or_missing": lambda c: c.get("iban_valid") is not True,
@@ -12,6 +16,7 @@ RULES = {
     "amount_missing": lambda c: c.get("totals_ok") is None,
     "iban_not_vendors": lambda c: c.get("iban_matches") is False,
     "already_paid": lambda c: c.get("already_paid") is True,
+    **VAT_RULES,
 }
 
 

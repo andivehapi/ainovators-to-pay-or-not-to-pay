@@ -1,9 +1,10 @@
-.PHONY: help uv install download-data lint format test score run-train run-test analyze
+.PHONY: help uv install download-data lint format test score run-train run-test analyze compare-vat
 export PATH := $(HOME)/.local/bin:$(PATH)
 COMPETITION ?= hackapertus-artificialy
 GROUND_TRUTHS ?= data/train.csv
 PREDICTIONS ?= train_submission.csv
 ONLY_SUBMITTED ?= false
+VAT_BASELINE ?= cache/results/train.jsonl
 
 help: # list the commands
 	@awk -F ':.*# ' '/^[a-z-]+:.*# /{printf "%-14s %s\n", $$1, $$2}' Makefile
@@ -40,3 +41,6 @@ run-test: # run the pipeline on test and write submission.csv for Kaggle
 
 analyze: # which checks predict not_pay on train
 	uv run python -m elsinore.analyze
+
+compare-vat: # compare VAT decisions using a complete saved train run, with no model calls
+	uv run python -m elsinore.vat_comparison --baseline "$(VAT_BASELINE)"

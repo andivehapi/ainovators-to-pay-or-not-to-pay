@@ -32,7 +32,7 @@ def find_pdfs(split):
 def process(path, model=None):
     doc = documents.load(path)
     extraction, raw = extract.extract(doc, model=model)
-    results = checks.run_all(extraction)
+    results = checks.run_all(extraction, doc.get("text", ""))
     disposition, reasons = decide.decide(results)
     return {
         "id": path.stem,
