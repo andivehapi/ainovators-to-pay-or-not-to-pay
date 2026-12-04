@@ -37,3 +37,8 @@ def test_iban_and_uid():
 def test_bad_field_does_not_break_the_row():
     extraction = extract.to_extraction({"number": "A-1", "currency": "USD", "issuer_country": "Narnia", "total": "1'000.00"})
     assert extraction.number == "A-1" and extraction.currency is None and extraction.total == 1000.0
+
+
+def test_printed_uid_skips_elsinore_and_keeps_fakes():
+    text = "N° TVA client: CHE-030.006.295\nIDE: CHE-626.912.324 MWST\nCHE 030 006 296"
+    assert extract.printed_uids(text) == ["CHE-626.912.324"]
