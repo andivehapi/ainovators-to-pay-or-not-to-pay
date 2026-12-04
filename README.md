@@ -255,6 +255,13 @@ the local data API to port 8000. The panel binds to localhost by default. The Te
 `cache/results/test.jsonl`; Training reads the frozen VAT baseline and applies the saved VAT
 comparison. Both datasets need their source PDFs under `data/` for document preview.
 
+The first visit prompts you to create an account or sign in. Account records and hashed session
+tokens are kept in `cache/panel-auth.sqlite3`; passwords are stored as scrypt hashes. Sessions last
+30 days and can be revoked individually or all at once from **Sessions & security**. All accounts
+on this local panel share the same invoice workspace. For an HTTPS deployment, set
+`AUTH_COOKIE_SECURE=1` before starting the server; leave it unset for the default localhost HTTP
+setup.
+
 ## License
 
 All Hack Apertus projects are open-sourced. Please check our Terms & Conditions for specific licensing details (6. What you build is open source): https://hackapertus.ch/terms-and-conditions

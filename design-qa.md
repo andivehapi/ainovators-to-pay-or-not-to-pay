@@ -9,6 +9,7 @@ The three invoice dashboard, review detail, and responsive layout screenshots at
 - Production frontend build: passed (`npm run build`).
 - Invoice list API: passed (HTTP 200).
 - Invoice detail recovery for `doc-04eb38afe645`: passed; extracted total is EUR 513.48 and the false `amount_missing` issue is absent.
+- Authentication screens and session management were added after the previous visual review and have not been visually inspected.
 - Rendered screenshot comparison and primary interaction review: not completed.
 
 ## Blocker
