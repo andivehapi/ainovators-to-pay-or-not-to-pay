@@ -187,6 +187,52 @@ classification score and their product, and warns of the rows it
 could not read. To see each value it could not read, run it with `-v`:
 `uv run python -m utils.score -v train_submission.csv data/train.csv`.
 
+## VAT comparison
+
+The pipeline compares the extracted subtotal and gross total with an explicitly
+printed VAT amount, using decimal arithmetic and a one-cent tolerance. It supports
+German, French, Italian and English VAT labels, including mixed-rate breakdowns
+whose printed bases add up to the subtotal. A clear mismatch adds the payment
+refusal reason `vat_total_mismatch`. Missing or ambiguous VAT evidence, incomplete
+breakdowns, discounts and rounding adjustments leave the check unknown.
+
+The separate `vat_amounts_ok` check compares each printed rate with its tax amount.
+It is diagnostic only: OCR can turn `8.1%` into `81%`. These checks validate printed
+arithmetic; they do not validate a rate against tax legislation. The extraction
+schema and extracted amounts are unchanged.
+
+To compare VAT decisions with a **complete saved training run**, without new model
+calls or OCR, run:
+
+```shell
+make compare-vat VAT_BASELINE=cache/results/train.jsonl
+```
+
+Keep a copy of the pre-VAT JSONL to measure the before/after effect on subsequent
+runs. The command requires `data/train.csv`, the training PDFs and the existing
+`cache/ocr/*.txt` transcripts. It rejects missing or duplicate invoice IDs and
+incomplete baseline predictions. Outputs stay in ignored
+`cache/vat-evaluation/comparison/`: `summary.json` with official scores and input
+hashes, `details.jsonl` with per-invoice evidence and changed decisions, and
+`candidate.csv`. The comparison preserves saved extractions and existing refusals;
+it does not overwrite `submission.csv` or the baseline.
+
+Measured on 4 December 2026 using the frozen
+`cache/vat-evaluation/baseline/train.jsonl` (400 invoices):
+
+| Metric | Baseline | With VAT check |
+| --- | ---: | ---: |
+| Weighted extraction | 0.905173 | 0.905173 |
+| Balanced decision accuracy | 0.864327 | 0.872947 |
+| Official local score | 0.782365 | 0.790169 |
+
+Four decisions were corrected and none regressed. The balance check covered 117
+invoices: 112 passed, five failed (one was already refused), and 283 were unknown.
+These are paired training results, not a held-out or Kaggle result. The frozen
+baseline SHA-256 is
+`b73ef677ad0186f7c53dbdadc9eb2173ee195485b26399717c8ab8448357ce9a`.
+The exported candidate was also checked through `python -m utils.score`.
+
 ## License
 
 All Hack Apertus projects are open-sourced. Please check our Terms & Conditions for specific licensing details (6. What you build is open source): https://hackapertus.ch/terms-and-conditions

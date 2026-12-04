@@ -1,4 +1,7 @@
 # Secrets and local config
+.codex/
+.graphifyignore
+AGENTS.md
 .env
 .env.*
 !.env.example
@@ -36,5 +39,6 @@ build/
 # teammate and a rerun by the judges read exactly the same text (it takes ~25 min to redo).
 /cache/llm/
 /cache/results/
+/cache/vat-evaluation/
 /cache/*.csv
 /train_submission.csv

@@ -6,7 +6,7 @@ only these results, so every not_pay has a reason a person can verify.
 
 import re
 
-from . import company
+from . import company, vat
 
 
 def iban_valid(iban):
@@ -29,7 +29,7 @@ def uid_valid(uid):
     return check != 10 and check == digits[8]
 
 
-def run_all(x):
+def run_all(x, text=""):
     db = company.tables()
     uid = company.norm_uid(x.issuer.uid)
     iban = company.norm_iban(x.payment.iban)
@@ -48,7 +48,10 @@ def run_all(x):
         "totals_ok": (x.total >= x.subtotal - 0.005)
         if x.total is not None and x.subtotal is not None
         else None,
-        "vat_rate": round(x.total / x.subtotal - 1, 4) if x.total and x.subtotal else None,
+        "vat_rate": round(x.total / x.subtotal - 1, 4)
+        if x.total is not None and x.subtotal
+        else None,
+        **vat.compare(text, x.subtotal, x.total),
     }
     if vendor:
         r["iban_matches"] = (
