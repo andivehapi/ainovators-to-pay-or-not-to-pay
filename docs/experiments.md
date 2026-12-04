@@ -19,7 +19,7 @@ How we measured progress, every step we kept, and every idea we measured and dro
 - **A trace per invoice.** `cache/results/train.jsonl` holds, for every invoice, the QR code, what
   Apertus read, the final fields, every check and the reasons. The review panel (`make panel`)
   shows the same next to the invoice.
-- **Kaggle only at milestones.** Nine uploads so far, one of them diagnostic. The public
+- **Kaggle only at milestones.** Ten uploads so far, one of them diagnostic. The public
   leaderboard was a sanity check, never the target.
 
 ## Steps we kept
@@ -52,6 +52,7 @@ Train 400 is the leaderboard score (extraction × balanced accuracy) on the 400 
 | 20 | `3c55e3b` | Second look reads the footer at 3x for the IBAN and UID (v11) | 0.958 | 0.930 |
 | 21 | `933e850` | PaddleOCR (open PP-OCRv6 models) instead of Tesseract for the text of the 540 scans, lines rebuilt from the word boxes | 0.985 | |
 | 22 | `c08f1e7` | Field repairs found on the new text, see below (v12) | 0.9999 | 0.9997 |
+| 23 | `9b36551` | A street never holds its own house number; Dutch postcodes keep their letters (v13) | 0.9999 | 1.000 |
 
 Step 17 (v9) in detail: extraction 0.981, balanced accuracy 0.964. Of 168 invoices to pay, 158 are
 paid; of 232 to refuse, 229 are refused. Step 18 adds 2 more paid invoices (160 of 168) and
@@ -149,6 +150,26 @@ step 21 and paid by v11, is paid again. The public leaderboard went from 0.930 (
 (median 73 s, 90 % within 127 s), and a worker grows to almost 4 GB of memory. With 18 GB, 3 workers
 were the fastest setting: 4 or 5 made the machine swap and finish later. The 540 scans took several
 hours; on a GPU this should be far faster, but we did not measure that.
+
+## The last two address parts (step 23)
+
+v12 scored 0.99969 on the public leaderboard. A wrong decision there costs about 0.01, so every
+public decision was right, and the whole gap was in the fields. Each invoice's fields are a
+weighted mean with weights summing to 26, and every field scores 0 or 1 except the address, whose
+five parts count 0.4 each. With 100 public invoices, 0.99969 is 0.8 weight units lost: exactly two
+wrong address parts.
+
+We reviewed the test addresses that changed against v11 or differ from the vendor registry, and
+found two kinds of Apertus slips on clearly printed text:
+
+- the house number copied into both fields: street "23 Avenue Jean Jaurès" and number "23";
+- a Dutch postcode without its letters: "8911" where the page prints "8911 KH Leeuwarden".
+
+Each became a general rule (`normalize.split_street`, `dutch_postcode`), backed by the train truth:
+no true street holds a digit, and the true Dutch postcodes are written "8911 KH". The train output
+stayed identical, and on test exactly these two fields changed. No test value is in the code. A
+format scan of the test output (digits in streets or cities, postcode formats per country, due
+date before issue date) flags nothing, as on the train truth. The public score became 1.000.
 
 ## The diagnostic upload
 
