@@ -172,6 +172,10 @@ def to_date(raw):
     if not raw:
         return None
     s = str(raw).strip().lower().replace("ll.", "11.").replace("€", "5")
+    # OCR can read a zero as the letter o ("30/o1/2026"): only an o between digits or separators.
+    s = re.sub(r"(?<=[\d./-])o(?=[\d./-])", "0", s)
+    # OCR can drop the spaces around a month name: "15février2026" = 15 février 2026.
+    s = re.sub(r"(?<=\d)(?=[a-zäéûèàôù]{3})|(?<=[a-zäéûèàôù]{3})(?=\d)", " ", s)
     m = re.search(r"(\d{4})-(\d{1,2})-(\d{1,2})", s)
     if m:
         return _iso(int(m[1]), int(m[2]), int(m[3]))
@@ -210,7 +214,8 @@ def to_amount(raw):
         return round(float(raw), 2)
     s = str(raw).replace(" ", " ").replace("’", "'")
     negative = "-" in s.split(".")[0] and re.search(r"-\s*\d", s) is not None
-    s = re.sub(r"[^\d.,' ]", "", s).strip().replace("'", "").replace(" ", "")
+    # strip(): the dot of a currency word ("Fr. 2,556.57", "11'654.50 Fr.") is no separator
+    s = re.sub(r"[^\d.,' ]", "", s).strip(".,' ").replace("'", "").replace(" ", "")
     if not s:
         return None
     if "," in s and "." in s:

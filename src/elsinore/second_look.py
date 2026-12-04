@@ -133,12 +133,8 @@ def _repair_cut(match):
 _IBAN_CANDIDATE = re.compile(r"\b([A-Z]{2}\d{2}(?:\s?[A-Z0-9]){10,30})")
 
 
-def iban_from_text(iban, text):
-    """When our IBAN fails, a valid IBAN printed in the text with the same country code and at most
-    2 characters different (Gresa's review). Without the same-country guard an RF reference won once."""
-    ours = re.sub(r"\s", "", str(iban or "")).upper()
-    if not ours or plausible_iban(ours):
-        return None
+def printed_ibans(text):
+    """Every IBAN printed in the text with a known country, its length and valid check digits."""
     found = set()
     for m in _IBAN_CANDIDATE.finditer(text or ""):
         s = re.sub(r"\s", "", m.group(1))
@@ -146,6 +142,16 @@ def iban_from_text(iban, text):
             if plausible_iban(s[:cut]):
                 found.add(s[:cut])
                 break
+    return found
+
+
+def iban_from_text(iban, text):
+    """When our IBAN fails, a valid IBAN printed in the text with the same country code and at most
+    2 characters different (Gresa's review). Without the same-country guard an RF reference won once."""
+    ours = re.sub(r"\s", "", str(iban or "")).upper()
+    if not ours or plausible_iban(ours):
+        return None
+    found = printed_ibans(text)
     near = [
         f
         for f in found

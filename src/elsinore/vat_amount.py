@@ -65,13 +65,26 @@ def mismatch(text, net, total):
         return None
     if not (_printed(text, net) and _printed(text, total)):
         return None
-    gap = round(total - net, 2)
     values = vat_values(text, net, total)
     if values is AMBIGUOUS or not values:
         return None
+    return not _explains(values, round(total - net, 2))
+
+
+def _explains(values, gap):
+    """One printed VAT amount, or a sum of 2 to 4 of them, equals the gap within 0.10."""
     if any(abs(v - gap) < 0.10 for v in values):
+        return True
+    return any(
+        abs(sum(c) - gap) < 0.10
+        for k in range(2, min(4, len(values)) + 1)
+        for c in combinations(values, k)
+    )
+
+
+def explained(text, net, total):
+    """True only if net + a printed VAT amount (or a sum of 2 to 4) gives the total."""
+    if not text or net is None or total is None or total - net <= 0.005:
         return False
-    for k in range(2, min(4, len(values)) + 1):
-        if any(abs(sum(c) - gap) < 0.10 for c in combinations(values, k)):
-            return False
-    return True
+    values = vat_values(text, net, total)
+    return values is not AMBIGUOUS and bool(values) and _explains(values, round(total - net, 2))

@@ -2,7 +2,7 @@
 
 import pytest
 
-from elsinore import checks, extract, normalize
+from elsinore import checks, extract, normalize, reference
 
 
 @pytest.mark.parametrize(
@@ -265,3 +265,169 @@ def test_footer_uid_not_taken_next_to_a_more_frequent_near_miss():
     assert second_look.apply_footer(extraction, footer).issuer.uid is None
     clean = ["UID CHE-003.709.767"] * 2 + ["unreadable"]
     assert second_look.apply_footer(extraction, clean).issuer.uid == "CHE-003.709.767"
+
+
+SUMMARY_IT = """CASTELLETTO IVA SUBTOTALE 258'570.00
+ALIQUOTA IMPONIBILE IMPOSTA IMPOSTA 20'830.32
+8.1% 256'500.00 20'776.50
+2.6% 2'070.00 53.82 IMPORTO TOTALE CHF 279'400.32"""
+
+SUMMARY_DE = """Steuerbetrage Total exkl. MWST 3'673.-
+Steuersatz Nettobetrag MWST MWST 295.98
+8.1% 3'645.- 295.25
+2.6 % 28.- 0.73 Total inkl. MWST 3'968.98 Fr."""
+
+
+@pytest.mark.parametrize(
+    "text, net, total, expected",
+    [
+        # Apertus took the base of the 8.1% row; the labelled subtotal balances with the VAT.
+        (SUMMARY_IT, "256'500.00", "279'400.32", 258570.0),
+        (SUMMARY_DE, "3'645.-", "3'968.98", 3673.0),
+        # The net read already balances: unchanged.
+        (SUMMARY_IT, "258'570.00", "279'400.32", "258'570.00"),
+        # Printed numbers that really do not add up: no labelled amount balances, unchanged.
+        (SUMMARY_IT, "256'500.00", "280'000.00", "256'500.00"),
+        # Total = net (VAT not added) is left to its own rule.
+        (SUMMARY_IT, "279'400.32", "279'400.32", "279'400.32"),
+    ],
+)
+def test_net_from_label(text, net, total, expected):
+    raw = {"subtotal": net, "total": total}
+    assert extract.net_from_label(raw, {"text": text})["subtotal"] == expected
+
+
+@pytest.mark.parametrize(
+    "raw, expected",
+    [
+        ("15février2026", "2026-02-15"),
+        ("5décembre2025", "2025-12-05"),
+        ("15 février 2026", "2026-02-15"),
+    ],
+)
+def test_dates_without_spaces(raw, expected):
+    assert normalize.to_date(raw) == expected
+
+
+@pytest.mark.parametrize(
+    "number, text, qr, kept",
+    [
+        ("0017/2025", "Rechnung Nr. 0017 / 2025", None, True),
+        ("20241125-001", "Rechnung Nr.\nDatum 25.11.2024", None, False),  # made up by Apertus
+        ("00033", "no number in the text", {"message": "Invoice 00033"}, True),
+    ],
+)
+def test_require_printed_number(number, text, qr, kept):
+    out = extract.require_printed_number({"number": number}, {"text": text, "qr": qr})
+    assert (out["number"] == number) is kept
+
+
+def test_city_keeps_its_canton():
+    raw = {"issuer_city": "Ecublens", "issuer_zip": "1024"}
+    doc = {"text": "Chemin des Rosiers 129\n1024 Ecublens VD\nSwitzerland", "qr": None}
+    assert extract.city_with_canton(raw, doc)["issuer_city"] == "Ecublens VD"
+    assert (
+        extract.city_with_canton(raw, {"text": "1024 Ecublens", "qr": None})["issuer_city"]
+        == "Ecublens"
+    )
+    assert (
+        extract.city_with_canton(raw, {**doc, "qr": {"city": "Ecublens"}})["issuer_city"]
+        == "Ecublens"
+    )
+
+
+@pytest.mark.parametrize(
+    "iban, expected",
+    [
+        ("CH53 3163 9044 3756 4216 7", "CH53 3163 9044 3756 4216 7"),
+        ("CH44 2572 1772 5480", None),  # 16 characters: a CH IBAN has 21
+        ("IBAN: UID-Nr.: Gerichtsstand ist Biel/", None),
+        ("CH53 3163 9044 3756 4216 8", "CH53 3163 9044 3756 4216 8"),  # wrong check digit: kept
+    ],
+)
+def test_drop_impossible_iban(iban, expected):
+    assert extract.drop_impossible_iban({"iban": iban})["iban"] == expected
+
+
+def test_repair_legal_form():
+    assert (
+        extract.repair_legal_form({"issuer_name": "Moretti S.r.I.s."})["issuer_name"]
+        == "Moretti S.r.l.s."
+    )
+    assert (
+        extract.repair_legal_form({"issuer_name": "Schiltz S.à r.I."})["issuer_name"]
+        == "Schiltz S.à r.l."
+    )
+    assert extract.repair_legal_form({"issuer_name": "Ivo Ruf AG"})["issuer_name"] == "Ivo Ruf AG"
+
+
+def test_labelled_net_stays_on_its_line():
+    # This layout prints every amount above its caption: "SUBTOTALE" is not followed by the net.
+    text = "28'584.80\nSUBTOTALE\n2'315.37\nIMPORTO IVA\n30'900.17 EUR\nIMPORTO TOTALE"
+    assert (
+        extract.labelled_net({"subtotal": "28'584.80"}, {"text": text})["subtotal"] == "28'584.80"
+    )
+
+
+def test_wrapped_rf_reference_needs_its_check_digits():
+    text = "6987 Caslano regazzoni.ch Causale: RF58 0852\nWeb www.ruffoni- 3495 0993"
+    assert reference.from_text(text) == "RF58085234950993"
+    assert reference.from_text(text.replace("0993", "0994")) is None
+
+
+def test_zip_from_text_only_when_the_zip_has_no_digit():
+    doc = {"text": "EM 2163 Luxemburg 16, Rue de la Montagne"}
+    raw = {"issuer_zip": "Luxemburg", "issuer_city": "Luxemburg"}
+    assert extract.zip_from_text(raw, doc)["issuer_zip"] == "2163"
+    raw = {"issuer_zip": "2160", "issuer_city": "Luxemburg"}
+    assert extract.zip_from_text(raw, doc)["issuer_zip"] == "2160"
+
+
+def test_complete_abbreviation():
+    doc = {"text": "Krüger Gebäudereinigung e.K.\nTelephone", "qr": None}
+    raw = {"issuer_name": "Krüger Gebäudereinigung e.K"}
+    assert extract.complete_abbreviation(raw, doc)["issuer_name"] == "Krüger Gebäudereinigung e.K."
+    plain = {"issuer_name": "Ivo Ruf AG"}  # no inner dots: a dot after it ends a sentence
+    assert extract.complete_abbreviation(plain, {"text": "Ivo Ruf AG.", "qr": None}) == plain
+    from_qr = {**doc, "qr": {"name": "Krüger Gebäudereinigung e.K"}}
+    assert extract.complete_abbreviation(raw, from_qr)["issuer_name"] == raw["issuer_name"]
+
+
+def test_repair_l_apostrophe():
+    raw = {"issuer_name": "Jacoby S.à r.l.", "issuer_street": "Rue de I'Industrie"}
+    assert extract.repair_l_apostrophe(raw)["issuer_street"] == "Rue de l'Industrie"
+    kept = {"issuer_street": "Via dell'Industria", "issuer_name": "L'Atelier SA"}
+    assert extract.repair_l_apostrophe(kept) == kept
+
+
+def test_currency_from_text():
+    doc = {"text": "Total Fr. 1'250.00\nZahlbar innert 30 Tagen", "qr": None}
+    assert extract.currency_from_text({"currency": "EUR"}, doc)["currency"] == "CHF"
+    both = {"text": "Total CHF 1'250.00 (EUR 1'310.00)", "qr": None}
+    assert extract.currency_from_text({"currency": "EUR"}, both)["currency"] == "EUR"
+    euro = {"text": "Gesamtbetrag 980,00 €", "qr": None}
+    assert extract.currency_from_text({"currency": "CHF"}, euro)["currency"] == "EUR"
+    from_qr = {"text": "Total Fr. 1'250.00", "qr": {"currency": "EUR"}}
+    assert extract.currency_from_text({"currency": "EUR"}, from_qr)["currency"] == "EUR"
+
+
+def test_amount_with_currency_word_fr():
+    assert normalize.to_amount("11'654.50 Fr.") == 11654.5
+    assert normalize.to_amount("Fr. 2,556.57") == 2556.57
+    assert normalize.to_amount("1.234,50.") == 1234.5
+    assert normalize.to_amount("CHF 1'250.-") == 1250.0
+
+
+def test_date_with_letter_o_for_zero():
+    assert normalize.to_date("30/o1/2026") == "2026-01-30"
+    assert normalize.to_date("3 ottobre 2025") == "2025-10-03"
+
+
+def test_iban_from_page():
+    text = "Via Milano, 150 IT37H9320287526839284227463 IT17400050914"
+    doc = {"text": text}
+    assert extract.iban_from_page({"iban": None}, doc)["iban"] == "IT37H9320287526839284227463"
+    two = {"text": text + "\nCH37 2256 3962 4072 4637 2"}
+    assert extract.iban_from_page({"iban": None}, two)["iban"] is None
+    ours = {"iban": "CH3722563962407246372"}
+    assert extract.iban_from_page(ours, doc) == ours

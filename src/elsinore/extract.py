@@ -7,7 +7,8 @@ from pydantic import ValidationError
 
 from utils.models import InvoiceExtraction
 
-from . import llm, normalize, reference, uid
+from . import llm, normalize, reference, uid, vat, vat_amount
+from .company import norm_iban as company_norm_iban
 
 # What Apertus fills: every value copied as printed, no conversions.
 RAW_FIELDS = {
@@ -263,6 +264,230 @@ def repair_subtotal(raw):
     return raw
 
 
+NET_LABEL = re.compile(
+    r"sub-?\s?totale?|sous-total|zwischensumme|nettosumme|summe\s+netto|imponibile|"
+    r"totale?\s+(?:excl|exkl|ohne|hors|net|netto|ht\b|escl|iva\s+escl)|"
+    r"net(?:to)?\s*(?:total|betrag|summe|amount)|montant\s+(?:ht|hors|net)",
+    re.IGNORECASE,
+)
+LABEL_MONEY = re.compile(rf"(?<![\d.,'’])({vat.MONEY})(?![\d])")
+
+
+def net_from_label(raw, doc):
+    """Apertus sometimes copies the base of one VAT rate from a VAT summary as the net total.
+
+    When the net read does not balance (a VAT above 8.1%, or no printed VAT amount explains
+    total - net), take an amount printed after a net-total label ("Subtotal", "Total exkl.
+    MWST", "SUBTOTALE", "Total HT") if it does balance: total - amount is a printed VAT amount
+    (or a sum of 2 to 4) and at most 8.1% of it. Only a unique such amount is taken; an
+    invoice whose printed numbers really do not add up has no such amount and stays refused.
+    """
+    text = doc.get("text") or ""
+    net = normalize.to_amount(raw.get("subtotal"))
+    total = normalize.to_amount(raw.get("total"))
+    if total is None or (net is not None and total - net <= 0.005):
+        return raw
+
+    def balances(a):
+        return 0 < total - a <= 0.0815 * a + 0.01 and vat_amount.explained(text, a, total)
+
+    if net is not None and balances(net):
+        return raw
+    found = set()
+    for line in text.splitlines():
+        for label in NET_LABEL.finditer(line):
+            for m in LABEL_MONEY.finditer(line, label.end()):
+                try:
+                    a = float(vat._money(m.group(1)))
+                except (ArithmeticError, ValueError):
+                    continue
+                if (net is None or abs(a - net) > 0.005) and balances(a):
+                    found.add(round(a, 2))
+    if len(found) == 1:
+        return {**raw, "subtotal": found.pop()}
+    return raw
+
+
+NET_LABEL_TAIL = r"(?:\.?\s*(?:MWST|MwSt|VAT|TVA|IVA|USt))?"
+LABELLED_NET = re.compile(
+    rf"(?:{NET_LABEL.pattern}){NET_LABEL_TAIL}\s*:?\s*(?:CHF|EUR|€|Fr\.)?\s*"
+    rf"(?<![\d.,'’])({vat.MONEY})(?![\d%])",
+    re.IGNORECASE,
+)
+
+
+def labelled_net(raw, doc):
+    """The net total is what the invoice prints right after its label ("Imponibile 6'804.-",
+    "Subtotal CHF 1'200.00", "Total exkl. MWST 3'673.-"), not a base copied from a VAT line.
+
+    A fraud on train prints a net that is not the sum of the lines, while the VAT line and the
+    total use the true sum; Apertus copied the VAT base and the invoice looked consistent.
+    Used only if exactly one distinct amount follows such a label directly.
+    """
+    found = set()
+    for line in (doc.get("text") or "").splitlines():  # label and amount on the same line
+        for m in LABELLED_NET.finditer(line):
+            try:
+                found.add(round(float(vat._money(m.group(1))), 2))
+            except (ArithmeticError, ValueError):
+                continue
+    if len(found) == 1:
+        a = found.pop()
+        net = normalize.to_amount(raw.get("subtotal"))
+        if net is None or abs(a - net) > 0.005:
+            return {**raw, "subtotal": a}
+    return raw
+
+
+CANTONS = [
+    "AG",
+    "AI",
+    "AR",
+    "BE",
+    "BL",
+    "BS",
+    "FR",
+    "GE",
+    "GL",
+    "GR",
+    "JU",
+    "LU",
+    "NE",
+    "NW",
+    "OW",
+    "SG",
+    "SH",
+    "SO",
+    "SZ",
+    "TG",
+    "TI",
+    "UR",
+    "VD",
+    "VS",
+    "ZG",
+    "ZH",
+]
+
+
+def city_with_canton(raw, doc):
+    """A Swiss city printed with its canton ("1024 Ecublens VD", "5610 Wohlen AG") keeps it:
+    the canton is part of the printed city name, and Apertus tends to drop it."""
+    if (doc.get("qr") or {}).get("city"):
+        return raw
+    city, zip_ = raw.get("issuer_city"), raw.get("issuer_zip")
+    if not city or not zip_ or str(city).split()[-1] in CANTONS:
+        return raw
+    m = re.search(
+        rf"\b{re.escape(str(zip_))}\s+{re.escape(str(city))}\s+({'|'.join(CANTONS)})\b",
+        doc.get("text") or "",
+    )
+    return {**raw, "issuer_city": f"{city} {m[1]}"} if m else raw
+
+
+def require_printed_number(raw, doc):
+    """An invoice number that is not in the QR code must be printed: its characters (without
+    spaces) must appear in the page text. Apertus once made up "20241125-001" from the invoice
+    date for an invoice that prints no number (a refusal on train)."""
+    number = raw.get("number")
+    if not number:
+        return raw
+    if (doc.get("qr") or {}).get("message") and str(number) in str(doc["qr"]["message"]):
+        return raw
+    squeeze = lambda t: re.sub(r"\s+", "", str(t or "")).lower()
+    return raw if squeeze(number) in squeeze(doc.get("text")) else {**raw, "number": None}
+
+
+def drop_impossible_iban(raw):
+    """An IBAN whose length is impossible for its country was not printed whole, and a value
+    not shaped like an IBAN ("IBAN: UID-Nr.: ..." next to a blacked-out IBAN) is none at all:
+    both become empty. Every true IBAN on train has the shape and its country's length;
+    Apertus once built "CH44 2572 ..." from an RF reference."""
+    from . import second_look
+
+    iban = company_norm_iban(raw.get("iban"))
+    if iban and (
+        not re.fullmatch(r"[A-Z]{2}\d{2}[A-Z0-9]{8,30}", iban)
+        or (iban[:2] in second_look.IBAN_LENGTH and len(iban) != second_look.IBAN_LENGTH[iban[:2]])
+    ):
+        return {**raw, "iban": None}
+    return raw
+
+
+def iban_from_page(raw, doc):
+    """An empty IBAN becomes the one valid IBAN the page prints, if it prints exactly one.
+
+    Apertus once copied the Italian VAT number printed beside the IBAN ("IT17400050914" next to
+    "IT37H9320287526839284227463"), and drop_impossible_iban emptied it. On train, none of the
+    20 invoices left without an IBAN prints a valid one.
+    """
+    if raw.get("iban"):
+        return raw
+    from . import second_look
+
+    found = second_look.printed_ibans(doc.get("text"))
+    return {**raw, "iban": found.pop()} if len(found) == 1 else raw
+
+
+def repair_legal_form(raw):
+    """OCR reads the l of "S.r.l." / "S.à r.l." as a capital I ("S.r.I.s.", "S.à r.I.")."""
+    name = raw.get("issuer_name")
+    return {**raw, "issuer_name": re.sub(r"\br\.I\.", "r.l.", name)} if name else raw
+
+
+def repair_l_apostrophe(raw):
+    """OCR reads the l of "l'" as a capital I ("Rue de I'Industrie"). On train the true names,
+    streets and cities hold "l'" 19 times and a lone "I'" never."""
+    fixed = dict(raw)
+    for key in ("issuer_name", "issuer_street", "issuer_city"):
+        if fixed.get(key):
+            fixed[key] = re.sub(r"(?<![A-Za-z])I(?=['’][A-Za-zÀ-ÿ])", "l", fixed[key])
+    return fixed
+
+
+CHF_MARK = re.compile(r"\bCHF\b|\bSFr\b|\bFr\.\s*\d|\bFr\.?\s*[\d']+[.,]\d{2}\b", re.IGNORECASE)
+EUR_MARK = re.compile(r"\bEUR\b|€|\bEuro\b", re.IGNORECASE)
+
+
+def currency_from_text(raw, doc):
+    """Without a QR code, a currency the page never names gives way to the one it names.
+
+    One train invoice prints only "Fr. 1'250.00" amounts and Apertus answered EUR. On train
+    this changes that one currency and no other.
+    """
+    if (doc.get("qr") or {}).get("currency"):
+        return raw
+    text = doc.get("text") or ""
+    has_chf, has_eur = bool(CHF_MARK.search(text)), bool(EUR_MARK.search(text))
+    current = normalize.to_currency(raw.get("currency")) or normalize.to_currency(raw.get("total"))
+    if current == "EUR" and has_chf and not has_eur:
+        return {**raw, "currency": "CHF"}
+    if current == "CHF" and has_eur and not has_chf:
+        return {**raw, "currency": "EUR"}
+    return raw
+
+
+def complete_abbreviation(raw, doc):
+    """A name ending in an abbreviation with inner dots ("e.K", "S.p.A") gets its final dot
+    back when the page prints the name with it ("Krüger Gebäudereinigung e.K.")."""
+    name = raw.get("issuer_name")
+    if (doc.get("qr") or {}).get("name"):  # the QR name is the printed name (269 of 269)
+        return raw
+    if not name or name.endswith(".") or "." not in name.split()[-1]:
+        return raw
+    text = doc.get("text") or ""
+    return {**raw, "issuer_name": name + "."} if re.search(re.escape(name) + r"\.", text) else raw
+
+
+def zip_from_text(raw, doc):
+    """A postcode without any digit ("Luxemburg" put into the zip) is replaced by the number
+    printed right before the city ("2163 Luxemburg"), if there is exactly one."""
+    zip_, city = raw.get("issuer_zip"), raw.get("issuer_city")
+    if not zip_ or re.search(r"\d", str(zip_)) or not city:
+        return raw
+    found = set(re.findall(rf"\b(\d{{4,5}})[ \t]+{re.escape(str(city))}\b", doc.get("text") or ""))
+    return {**raw, "issuer_zip": found.pop()} if len(found) == 1 else raw
+
+
 def require_printed_total(raw, doc):
     """A gross total not in the QR code must appear as digits in the printed text.
 
@@ -443,11 +668,16 @@ def extract(doc, model=None):
         corrected = restore_accents(corrected)
     corrected = clean_number(corrected, doc.get("qr"))
     corrected = labelled_number(corrected, doc.get("text"))
+    corrected = require_printed_number(corrected, doc)
     corrected = clean_uid(corrected, doc.get("text"), doc.get("footer_uid"))
     corrected = repair_uid_letters(corrected, doc.get("text"))
     corrected = due_from_terms(corrected, doc.get("text"))
     corrected = require_printed_total(corrected, doc)
     corrected = repair_subtotal(corrected)
+    corrected = labelled_net(corrected, doc)
+    corrected = city_with_canton(corrected, doc)
+    corrected = zip_from_text(corrected, doc)
+    corrected = net_from_label(corrected, doc)
     corrected = require_total_label(corrected, doc)
     # An IBAN misread by OCR ("PTSO ...") is repaired only if it then has a valid country,
     # length and check digits.
@@ -460,6 +690,12 @@ def extract(doc, model=None):
             or second_look.iban_from_text(corrected["iban"], doc.get("text"))
             or corrected["iban"]
         )
+    corrected = drop_impossible_iban(corrected)
+    corrected = iban_from_page(corrected, doc)
+    corrected = repair_legal_form(corrected)
+    corrected = complete_abbreviation(corrected, doc)
+    corrected = repair_l_apostrophe(corrected)
+    corrected = currency_from_text(corrected, doc)
     # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
     corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
     return to_extraction(corrected), raw

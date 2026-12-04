@@ -8,6 +8,7 @@ confusions (O/0, S/5, I/1, B/8) are repaired only when the repaired value then v
 """
 
 import re
+from itertools import pairwise
 
 _QRR_TABLE = [0, 9, 4, 6, 8, 2, 7, 1, 3, 5]
 _OCR_DIGITS = str.maketrans(
@@ -66,6 +67,27 @@ def from_text(text):
             found = repair(match.group(0))
             if found:
                 return found
+    return wrapped_rf(text)
+
+
+def wrapped_rf(text):
+    """An RF reference whose end went to the next line ("Causale: RF58 0852" and then
+    "Web www.ruffoni- 3495 0993"): the groups of 4 at the end of the next line complete it,
+    kept only if the check digits then pass."""
+    lines = (text or "").splitlines()
+    for line, following in pairwise(lines):
+        start = re.search(r"R\s?F\s?\d{2}(?:\s?[0-9A-Z]{4}){0,5}\s*$", line)
+        if not start:
+            continue
+        tail = []
+        for token in reversed(following.split()):
+            if not re.fullmatch(r"[0-9A-Z]{4}", token):
+                break
+            tail.insert(0, token)
+        for k in range(1, min(3, len(tail)) + 1):
+            candidate = _compact(start.group(0)) + "".join(tail[-k:])
+            if rf_valid(candidate):
+                return candidate
     return None
 
 
