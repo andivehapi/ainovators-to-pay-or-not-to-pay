@@ -164,6 +164,10 @@ def clean_number(raw, qr):
         else set()
     )
     fitting = [t for t in tokens if _shape(t) in shapes]
+    if shapes and not fitting:
+        # A known vendor's numbers always follow its format (253/253 on train). A reading that does
+        # not fit is a date, an order or delivery number: the invoice prints no number (5/5 on train).
+        return {**raw, "number": None}
     return {**raw, "number": (fitting or sorted(tokens, key=len, reverse=True))[0]}
 
 
