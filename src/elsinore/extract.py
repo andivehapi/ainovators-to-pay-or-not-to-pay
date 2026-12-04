@@ -106,8 +106,9 @@ def to_extraction(raw):
 def apply_qr(raw, qr):
     """Code corrects Apertus where the payment QR code holds the exact value.
 
-    Only the payment block is taken from the QR: IBAN, reference, total and currency. Name and
-    address stay as Apertus read them from the printed invoice (the scoring compares printed text).
+    Payment block: IBAN, reference, total, currency. Vendor name and structured address too:
+    on train the QR name equals the printed name on 269 of 269 invoices and the QR address all
+    five parts on 235 of 235, while OCR loses accents ("Sàrl" -> "Sarl") and misreads letters.
     """
     if not qr:
         return raw
@@ -117,7 +118,36 @@ def apply_qr(raw, qr):
             fixed[key] = qr[key]
     if qr.get("total") is not None:
         fixed["total"] = qr["total"]
+    if qr.get("name"):
+        fixed["issuer_name"] = qr["name"]
+    if qr.get("source") == "SPC" and qr.get("street"):
+        for key in ("street", "house_number", "zip", "city", "country"):
+            fixed[f"issuer_{key}"] = qr.get(key)
     return fixed
+
+
+def restore_accents(raw):
+    """Without a QR name: take Elsinore's spelling only if the reading differs from it in accents alone.
+
+    "Bugnon Sarl" -> "Bugnon Sàrl" (11 of 11 right on train). A difference in letters is kept,
+    because invoices print typos ("Placement Schitlz") and the scoring wants them as printed.
+    """
+    import unicodedata
+
+    from . import company
+
+    vendor = company.tables()["vendor_by_uid"].get(company.norm_uid(raw.get("issuer_uid")))
+    name = raw.get("issuer_name")
+    if not vendor or not vendor["name"] or not name:
+        return raw
+
+    def plain(s):
+        s = " ".join(str(s).lower().split())
+        return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+
+    if plain(name) == plain(vendor["name"]):
+        return {**raw, "issuer_name": vendor["name"]}
+    return raw
 
 
 printed_uids = uid.printed_uids  # kept here for the tests and older callers
@@ -163,6 +193,8 @@ def extract(doc, model=None):
     corrected = apply_printed_uid(
         apply_qr(raw, doc.get("qr")), doc.get("text"), doc.get("footer_uid")
     )
+    if not (doc.get("qr") or {}).get("name"):
+        corrected = restore_accents(corrected)
     # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
     corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
     return to_extraction(corrected), raw
