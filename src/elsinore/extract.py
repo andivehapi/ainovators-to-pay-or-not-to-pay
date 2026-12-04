@@ -7,7 +7,7 @@ from pydantic import ValidationError
 
 from utils.models import InvoiceExtraction
 
-from . import llm, normalize, uid
+from . import llm, normalize, reference, uid
 
 # What Apertus fills: every value copied as printed, no conversions.
 RAW_FIELDS = {
@@ -163,8 +163,9 @@ def to_extraction(raw):
 def apply_qr(raw, qr):
     """Code corrects Apertus where the payment QR code holds the exact value.
 
-    Only the payment block is taken from the QR: IBAN, reference, total and currency. Name and
-    address stay as Apertus read them from the printed invoice (the scoring compares printed text).
+    Payment block: IBAN, reference, total, currency. Vendor name and structured address too:
+    on train the QR name equals the printed name on 269 of 269 invoices and the QR address all
+    five parts on 235 of 235, while OCR loses accents ("Sàrl" -> "Sarl") and misreads letters.
     """
     if not qr:
         return raw
@@ -174,7 +175,138 @@ def apply_qr(raw, qr):
             fixed[key] = qr[key]
     if qr.get("total") is not None:
         fixed["total"] = qr["total"]
+    if qr.get("name"):
+        fixed["issuer_name"] = qr["name"]
+    if qr.get("source") == "SPC" and qr.get("street"):
+        for key in ("street", "house_number", "zip", "city", "country"):
+            fixed[f"issuer_{key}"] = qr.get(key)
     return fixed
+
+
+_NUMBER_TOKEN = re.compile(r"[A-Za-z]{0,4}[-/]?\d[\w/\-.]*\d|\d+")
+
+
+def _shape(value):
+    return re.sub(r"\d", "9", value)
+
+
+def clean_number(raw, qr):
+    """The invoice number alone, without the words around it.
+
+    1. The QR message line ("Facture 2025-0025"): its last number is the invoice number on
+       249 of 249 train invoices with a message.
+    2. Otherwise the part of Apertus's reading with the shape of the vendor's earlier invoice
+       numbers in paid_invoices (all 253 train invoices of known vendors follow their shape).
+    3. Otherwise the longest number-like part. Apertus often added "RECHNUNGS-NR." or
+       "Elsinore Research AG" to the number.
+    """
+    from . import company
+
+    message = (qr or {}).get("message") or ""
+    tokens = _NUMBER_TOKEN.findall(message)
+    if tokens:
+        return {**raw, "number": tokens[-1]}
+    value = raw.get("number")
+    if not value:
+        return raw
+    tokens = _NUMBER_TOKEN.findall(str(value))
+    if not tokens:
+        return {**raw, "number": None}
+    db = company.tables()
+    vendor = db["vendor_by_uid"].get(company.norm_uid(raw.get("issuer_uid")))
+    shapes = (
+        {_shape(p["invoice_number"]) for p in db["paid_by_vendor"].get(vendor["vendor_key"], [])}
+        if vendor
+        else set()
+    )
+    fitting = [t for t in tokens if _shape(t) in shapes]
+    if shapes and not fitting:
+        # A known vendor's numbers always follow its format (253/253 on train). A reading that does
+        # not fit is a date, an order or delivery number: the invoice prints no number (5/5 on train).
+        return {**raw, "number": None}
+    return {**raw, "number": (fitting or sorted(tokens, key=len, reverse=True))[0]}
+
+
+_TERMS = re.compile(r"(\d{1,3})\s*(?:Tage|Tagen|jours|giorni|days|gg\.?)\b", re.IGNORECASE)
+
+
+def due_from_terms(raw, text):
+    """No printed due date, but payment terms ("innert 30 Tagen", "30 jours", "30 giorni"):
+    due date = issue date + those days. Right on 21 of the 22 such train invoices.
+    With several terms (e.g. a discount period and the net period) the longest one is used.
+    """
+    from datetime import date, timedelta
+
+    if raw.get("due_on") and normalize.to_date(raw.get("due_on")):
+        return raw
+    issued = normalize.to_date(raw.get("issued_on"))
+    days = [int(d) for d in _TERMS.findall(text or "") if 0 < int(d) <= 120]
+    if not issued or not days:
+        return raw
+    due = date.fromisoformat(issued) + timedelta(days=max(days))
+    return {**raw, "due_on": due.isoformat()}
+
+
+def repair_subtotal(raw):
+    """A subtotal read without its decimal separator ("66215050" for 662'150.50) is 100x too big.
+
+    Seen on 3 paid train invoices; it made the net larger than the gross total. Divided by 100
+    only if no separator was read and the result then fits below the total within 8.1% VAT.
+    """
+    sub, total = normalize.to_amount(raw.get("subtotal")), normalize.to_amount(raw.get("total"))
+    text = str(raw.get("subtotal") or "")
+    if sub is None or total is None or sub <= total or re.search(r"[.,]", text):
+        return raw
+    fixed = round(sub / 100, 2)
+    if total / 1.0815 - 0.01 <= fixed <= total + 0.005:
+        return {**raw, "subtotal": fixed}
+    return raw
+
+
+def require_printed_total(raw, doc):
+    """A gross total not in the QR code must appear as digits in the printed text.
+
+    Some invoices print the total label with an empty amount ("Totale da pagare", "Amount due"),
+    and Apertus then calculated a total although told to copy. On train: 13 of 14 such totals were
+    not printed (the true answer is null, and the invoice is refused). Cost: 3 paid invoices
+    whose printed total OCR damaged beyond one digit.
+    """
+    if (doc.get("qr") or {}).get("total") is not None:
+        return raw
+    total = normalize.to_amount(raw.get("total"))
+    if total is None:
+        return raw
+    want = f"{total:.2f}".replace(".", "")
+    printed = {
+        re.sub(r"\D", "", m) for m in re.findall(r"\d[\d'’.,\s]{0,16}\d", doc.get("text") or "")
+    }
+    if any(want in digits for digits in printed):
+        return raw
+    return {**raw, "total": None}
+
+
+def restore_accents(raw):
+    """Without a QR name: take Elsinore's spelling only if the reading differs from it in accents alone.
+
+    "Bugnon Sarl" -> "Bugnon Sàrl" (11 of 11 right on train). A difference in letters is kept,
+    because invoices print typos ("Placement Schitlz") and the scoring wants them as printed.
+    """
+    import unicodedata
+
+    from . import company
+
+    vendor = company.tables()["vendor_by_uid"].get(company.norm_uid(raw.get("issuer_uid")))
+    name = raw.get("issuer_name")
+    if not vendor or not vendor["name"] or not name:
+        return raw
+
+    def plain(s):
+        s = " ".join(str(s).lower().split())
+        return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+
+    if plain(name) == plain(vendor["name"]):
+        return {**raw, "issuer_name": vendor["name"]}
+    return raw
 
 
 printed_uids = uid.printed_uids  # kept here for the tests and older callers
@@ -221,4 +353,12 @@ def extract(doc, model=None):
     corrected = apply_printed_uid(
         apply_qr(raw, doc.get("qr")), doc.get("text"), doc.get("footer_uid")
     )
+    if not (doc.get("qr") or {}).get("name"):
+        corrected = restore_accents(corrected)
+    corrected = clean_number(corrected, doc.get("qr"))
+    corrected = due_from_terms(corrected, doc.get("text"))
+    corrected = require_printed_total(corrected, doc)
+    corrected = repair_subtotal(corrected)
+    # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
+    corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
     return to_extraction(corrected), raw

@@ -148,25 +148,50 @@ COUNTRIES = {
 COUNTRY_CODES = set(COUNTRIES.values())
 
 
+def _month(word):
+    """A month name, also when OCR damaged it: 'ettembre' (settembre), 'aoû t', 'Marz'."""
+    from difflib import get_close_matches
+
+    w = re.sub(r"[^a-zäéûèàôù]", "", word.lower())
+    if w in MONTHS:
+        return MONTHS[w]
+    close = (
+        get_close_matches(w, [m for m in MONTHS if len(m) >= 4], n=1, cutoff=0.75)
+        if len(w) >= 4
+        else []
+    )
+    return MONTHS[close[0]] if close else None
+
+
 def to_date(raw):
-    """'03.11.2026', '3/11/2026', '2026-11-03', '3. November 2026', '3 nov. 2026' -> '2026-11-03'."""
+    """'03.11.2026', '3/11/2026', '2026-11-03', '3. November 2026', '3 nov. 2026' -> '2026-11-03'.
+
+    Also repairs OCR damage seen on train: lost dots ('1712.2025', '0106.25', '11.1225'),
+    'll' for '11', and damaged month names ('3 ettembre 2024', '10 aoû t 2025').
+    """
     if not raw:
         return None
-    s = str(raw).strip().lower()
+    s = str(raw).strip().lower().replace("ll.", "11.").replace("€", "5")
     m = re.search(r"(\d{4})-(\d{1,2})-(\d{1,2})", s)
     if m:
-        y, mo, d = int(m[1]), int(m[2]), int(m[3])
-        return _iso(y, mo, d)
+        return _iso(int(m[1]), int(m[2]), int(m[3]))
     m = re.search(r"(\d{1,2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{2,4})", s)
     if m:  # day first: European invoices
         d, mo, y = int(m[1]), int(m[2]), int(m[3])
         return _iso(y + 2000 if y < 100 else y, mo, d)
-    m = re.search(r"(\d{1,2})\.?\s*(?:er\s+)?([a-zäéûè]+)\.?\s+(\d{4})", s)
-    if m and m[2] in MONTHS:
-        return _iso(int(m[3]), MONTHS[m[2]], int(m[1]))
+    m = re.search(r"(?<!\d)(\d{2})(\d{2})\s*\.\s*(\d{4}|\d{2})(?!\d)", s)  # 1712.2025 = 17.12.2025
+    if m:
+        y = int(m[3])
+        return _iso(y + 2000 if y < 100 else y, int(m[2]), int(m[1]))
+    m = re.search(r"(?<!\d)(\d{2})\s*\.\s*(\d{2})(\d{2})(?!\d)", s)  # 11.1225 = 11.12.25
+    if m:
+        return _iso(2000 + int(m[3]), int(m[2]), int(m[1]))
+    m = re.search(r"(\d{1,2})\.?\s*(?:er\s+)?([a-zäéûèàôù][a-zäéûèàôù ]{1,12}?)\.?\s+(\d{4})", s)
+    if m and _month(m[2]):
+        return _iso(int(m[3]), _month(m[2]), int(m[1]))
     m = re.search(r"([a-zäéûè]+)\.?\s+(\d{1,2}),?\s+(\d{4})", s)  # 'November 3, 2026'
-    if m and m[1] in MONTHS:
-        return _iso(int(m[3]), MONTHS[m[1]], int(m[2]))
+    if m and _month(m[1]):
+        return _iso(int(m[3]), _month(m[1]), int(m[2]))
     return None
 
 

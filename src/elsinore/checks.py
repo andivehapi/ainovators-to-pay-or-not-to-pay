@@ -44,6 +44,7 @@ def run_all(x, text=""):
             or db["black_iban"].get(iban)
             or db["black_name"].get(company.norm_text(x.issuer.name))
         ),
+        "number_present": x.number is not None,
         "dates_ok": (x.due_on >= x.issued_on) if x.issued_on and x.due_on else None,
         "totals_ok": (x.total >= x.subtotal - 0.005)
         if x.total is not None and x.subtotal is not None

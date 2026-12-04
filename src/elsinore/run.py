@@ -13,7 +13,7 @@ import pandas as pd
 
 from utils.logging_setup import setup_logger
 
-from . import checks, config, decide, documents, extract
+from . import checks, config, decide, documents, extract, second_look
 
 log = logging.getLogger("elsinore")
 
@@ -33,6 +33,12 @@ def process(path, model=None):
     doc = documents.load(path)
     extraction, raw = extract.extract(doc, model=model)
     results = checks.run_all(extraction, doc.get("text", ""))
+    if path.exists() and second_look.needed(extraction, results):
+        with documents._PDF_LOCK:
+            pages = documents.render(path)
+        found = second_look.look(path, pages)
+        extraction = second_look.apply(extraction, found, results)
+        results = checks.run_all(extraction, doc.get("text", ""))
     disposition, reasons = decide.decide(results)
     return {
         "id": path.stem,
