@@ -48,6 +48,8 @@ Train 400 is the leaderboard score (extraction × balanced accuracy) on the 400 
 | 16 | `037a3bc` | Second look also catches IBANs whose country code (`1T37…`) or last digit (`… 6979 ı`) OCR damaged | 0.944 | |
 | 17 | `8fee78e` | Elsinore's own UID (`CHE-030.006.295`) is never the vendor's (v9) | 0.946 | 0.928 |
 | 18 | `97f804b` | Second look: one reading of a known vendor's valid UID is enough when the first pass found no UID and no variant read one a digit away | 0.952 | not uploaded |
+| 19 | `0b64c9e` | A total equal to the net needs a line that names a total (R12); UID letters repaired (`CHE-26L535.751`) | 0.955 | not uploaded |
+| 20 | `3c55e3b` | Second look reads the footer at 3x for the IBAN and UID (v11) | 0.958 | not uploaded |
 
 Step 17 (v9) in detail: extraction 0.981, balanced accuracy 0.964. Of 168 invoices to pay, 158 are
 paid; of 232 to refuse, 229 are refused. Step 18 adds 2 more paid invoices (160 of 168) and
