@@ -1,4 +1,4 @@
-.PHONY: help uv install download-data lint format test score run-train run-test analyze compare-vat
+.PHONY: help uv install download-data lint format test score run-train run-test analyze compare-vat panel panel-build panel-dev
 export PATH := $(HOME)/.local/bin:$(PATH)
 COMPETITION ?= hackapertus-artificialy
 GROUND_TRUTHS ?= data/train.csv
@@ -44,3 +44,12 @@ analyze: # which checks predict not_pay on train
 
 compare-vat: # compare VAT decisions using a complete saved train run, with no model calls
 	uv run python -m elsinore.vat_comparison --baseline "$(VAT_BASELINE)"
+
+panel-build: # build the local invoice review panel
+	cd panel && npm run build
+
+panel: # serve the built invoice review panel at http://127.0.0.1:8000
+	uv run python -m elsinore.panel
+
+panel-dev: # serve invoice data API at http://127.0.0.1:8000 for the Vite dev server
+	uv run python -m elsinore.panel

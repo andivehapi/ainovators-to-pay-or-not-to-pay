@@ -233,6 +233,26 @@ baseline SHA-256 is
 `b73ef677ad0186f7c53dbdadc9eb2173ee195485b26399717c8ab8448357ce9a`.
 The exported candidate was also checked through `python -m utils.score`.
 
+## Local invoice review panel
+
+The local panel reviews saved pipeline results without making model calls. It shows the invoice
+queue, extracted supplier and payment details, deterministic payment checks, decision reasons,
+and the original PDF. It can also export the selected dataset in the Kaggle submission format.
+
+Build and serve the panel locally:
+
+```shell
+cd panel && npm install && npm run build
+cd ..
+make panel
+```
+
+Then open <http://127.0.0.1:8000>. During UI development, run `make panel-dev` in one terminal and
+`cd panel && npm run dev` in another; Vite serves the UI at <http://127.0.0.1:5173> and forwards
+the local data API to port 8000. The panel binds to localhost by default. The Test dataset reads
+`cache/results/test.jsonl`; Training reads the frozen VAT baseline and applies the saved VAT
+comparison. Both datasets need their source PDFs under `data/` for document preview.
+
 ## License
 
 All Hack Apertus projects are open-sourced. Please check our Terms & Conditions for specific licensing details (6. What you build is open source): https://hackapertus.ch/terms-and-conditions
