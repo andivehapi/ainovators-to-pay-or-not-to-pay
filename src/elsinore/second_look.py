@@ -235,8 +235,13 @@ def apply(extraction, texts, results, raw):
         printed = {
             re.sub(r"\D", "", m) for t in texts for m in re.findall(r"\d[\d'’.,\s]{0,16}\d", t)
         }
-        if any(want in digits for digits in printed) or any(
-            whole_franc_printed(apertus_total, t) for t in texts
+        equals_net = fixed.subtotal is not None and abs(apertus_total - fixed.subtotal) < 0.005
+        if (
+            any(want in digits for digits in printed)
+            or any(whole_franc_printed(apertus_total, t) for t in texts)
+        ) and not (
+            # A total equal to the net needs a total line (R12: only "Imponibile" prints it).
+            equals_net and not any(normalize.on_total_line(t, apertus_total) for t in texts)
         ):
             fixed.total = apertus_total
     if fixed.number is None:

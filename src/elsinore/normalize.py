@@ -279,3 +279,33 @@ def whole_franc_printed(total, text):
         return False
     digits = f"{round(total):,}".replace(",", "[’'., ]?")
     return re.search(rf"(?<![\d'’.,]){digits}\s?[.,]\s?[-–—]", text or "") is not None
+
+
+_TOTAL_WORD = re.compile(
+    r"total|gesamt|zu bezahlen|zahlbar|betrag|montant|importo|amount|à payer|a payer|da pagare"
+    r"|summe|endbetrag|rechnungsbetrag|payer|pagare|due|fällig|überweisen",
+    re.IGNORECASE,
+)
+_NET_WORD = re.compile(
+    r"imponibile|netto|net\b|zwischensumme|subtotal|sous-total|\bHT\b|excl|exkl|before vat|ohne",
+    re.IGNORECASE,
+)
+_GROSS_WORD = re.compile(r"total|gesamt|zu bezahlen|da pagare|à payer|amount due", re.IGNORECASE)
+
+
+def on_total_line(text, amount):
+    """The amount is printed on a line that names a total ("Totale", "Zu bezahlen", "Amount due"),
+    not only on a net line ("Imponibile 12 735.00"). Whole francs may print as "12735" or "347.-"."""
+    if amount is None:
+        return False
+    want = f"{amount:.2f}".replace(".", "")
+    whole = f"{round(amount)}" if abs(amount - round(amount)) < 0.001 else None
+    for line in (text or "").splitlines():
+        digits = {re.sub(r"\D", "", m) for m in re.findall(r"\d[\d'’.,\s]{0,16}\d", line)}
+        printed = any(want in d for d in digits) or (whole is not None and whole in digits)
+        if not printed or not _TOTAL_WORD.search(line):
+            continue
+        if _NET_WORD.search(line) and not _GROSS_WORD.search(line):
+            continue
+        return True
+    return False

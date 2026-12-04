@@ -287,6 +287,35 @@ def require_printed_total(raw, doc):
     return {**raw, "total": None}
 
 
+def require_total_label(raw, doc):
+    """A total equal to the net, without a QR code, must stand on a line that names a total.
+
+    R12: "Dettaglio IVA Imponibile 12 735.00" and no total line at all; Apertus copied the net as
+    the total, and the invoice was paid although the true total is null (refused). On train this
+    empties exactly that total and no right one.
+    """
+    if (doc.get("qr") or {}).get("total") is not None:
+        return raw
+    total = normalize.to_amount(raw.get("total"))
+    net = normalize.to_amount(raw.get("subtotal"))
+    if total is None or net is None or abs(total - net) > 0.005:
+        return raw
+    if normalize.on_total_line(doc.get("text"), total):
+        return raw
+    return {**raw, "total": None}
+
+
+def repair_uid_letters(raw, text):
+    """No valid UID yet: a UID whose digits OCR printed as letters ("CHE-26L535.751"), only if the
+    repair passes the check digit and is the only one (train: 1 right, 0 wrong)."""
+    from . import checks
+
+    if raw.get("issuer_uid") and checks.uid_valid(raw.get("issuer_uid")):
+        return raw
+    found = uid.letter_repaired_uids(text)
+    return {**raw, "issuer_uid": found[0]} if len(found) == 1 else raw
+
+
 _LABELLED_NUMBER = re.compile(
     r"(?:Beleg|Rechnungs?|Invoice|Facture|Fattura|Factura)\s*[-.]?\s*(?:Nr|No|n°|N°|N\.|number|numéro|numero)\.?\s*:?\s*"
     r"([A-Za-z]{0,4}[-/]?\d[\w/\-.]*\d|\d+)",
@@ -415,9 +444,11 @@ def extract(doc, model=None):
     corrected = clean_number(corrected, doc.get("qr"))
     corrected = labelled_number(corrected, doc.get("text"))
     corrected = clean_uid(corrected, doc.get("text"), doc.get("footer_uid"))
+    corrected = repair_uid_letters(corrected, doc.get("text"))
     corrected = due_from_terms(corrected, doc.get("text"))
     corrected = require_printed_total(corrected, doc)
     corrected = repair_subtotal(corrected)
+    corrected = require_total_label(corrected, doc)
     # An IBAN misread by OCR ("PTSO ...") is repaired only if it then has a valid country,
     # length and check digits.
     from . import checks as _checks

@@ -27,6 +27,34 @@ def printed_uids(text):
     return found
 
 
+_LETTER_TO_DIGIT = str.maketrans(
+    {"L": "1", "l": "1", "I": "1", "|": "1", "i": "1", "O": "0", "o": "0", "D": "0",
+     "S": "5", "s": "5", "$": "5", "B": "8", "Z": "2", "G": "6"}
+)  # fmt: skip
+_C = r"[0-9LlI|iOoDSs$BZG]"
+_UID_WITH_LETTERS = re.compile(rf"CHE[\s\-–.:]*({_C}{{3}})[\s.,’']*({_C}{{3}})[\s.,’']*({_C}{{3}})")
+
+
+def letter_repaired_uids(text):
+    """UIDs where OCR put letters for digits ("CHE-26L535.751" -> CHE-261.535.751), kept only if the
+    repaired number passes the check digit and is not Elsinore's own. Pure-digit readings are
+    left to printed_uids."""
+    from . import checks
+
+    found = []
+    for groups in _UID_WITH_LETTERS.findall(text or ""):
+        printed = "".join(groups)
+        if printed.isdigit():
+            continue
+        digits = printed.translate(_LETTER_TO_DIGIT)
+        if not digits.isdigit() or sum(a != b for a, b in zip(digits, ELSINORE_UID[3:])) <= 1:
+            continue
+        value = f"CHE-{digits[:3]}.{digits[3:6]}.{digits[6:]}"
+        if checks.uid_valid(value) and value not in found:
+            found.append(value)
+    return found
+
+
 def _footer_variants(page):
     """The bottom 40% of a page, enlarged and turned black-and-white three ways.
 

@@ -185,3 +185,53 @@ def test_second_look_single_uid_reading_next_to_a_near_miss():
     texts = ["Lieferant UID: CHE-003.709.767 MWST", "Lieferant UID: CHE-003.709.787 MWST"]
     results = {"iban_valid": True, "vendor_known": False}
     assert second_look.apply(extraction, texts, results, {}).issuer.uid is None
+
+
+@pytest.mark.parametrize(
+    "text, amount, expected",
+    [
+        # R12: the amount stands only on the net line; no total line is printed.
+        ("Dettaglio IVA Imponibile 12 735.00\n0% 1273500 0.00", 12735.0, False),
+        ("Totale da pagare CHF 347.-", 347.0, True),
+        ("Importo totale CHF 17'376.-", 17376.0, True),
+        ("Total CHF 1'234.50", 1234.5, True),
+        ("Total netto 1'234.50", 1234.5, True),  # names a total, so it counts
+    ],
+)
+def test_on_total_line(text, amount, expected):
+    assert normalize.on_total_line(text, amount) is expected
+
+
+def test_require_total_label():
+    raw = {"total": "12735.00", "subtotal": "12735.00"}
+    net_only = {"text": "Dettaglio IVA Imponibile 12 735.00", "qr": None}
+    assert extract.require_total_label(raw, net_only)["total"] is None
+    with_total = {"text": "Imponibile 12 735.00\nTotale da pagare 12 735.00", "qr": None}
+    assert extract.require_total_label(raw, with_total)["total"] == "12735.00"
+    from_qr = {"text": "Dettaglio IVA Imponibile 12 735.00", "qr": {"total": 12735.0}}
+    assert extract.require_total_label(raw, from_qr)["total"] == "12735.00"
+    vat_added = {"total": "13766.54", "subtotal": "12735.00"}
+    assert extract.require_total_label(vat_added, net_only)["total"] == "13766.54"
+
+
+@pytest.mark.parametrize(
+    "text, expected",
+    [
+        ("UID:CHE-26L535.751 _ Place of jurisdiction", ["CHE-261.535.751"]),
+        ("UID: CHE-261.535.751", []),  # pure digits: printed_uids reads it
+        ("UID:CHE-26L535.752", []),  # the repair fails the check digit
+        ("Customer UID: CHE-O30.006.295", []),  # Elsinore's own number
+    ],
+)
+def test_letter_repaired_uids(text, expected):
+    from elsinore import uid
+
+    assert uid.letter_repaired_uids(text) == expected
+
+
+def test_repair_uid_letters_keeps_a_valid_uid():
+    raw = {"issuer_uid": "CHE-261.535.751"}
+    assert extract.repair_uid_letters(raw, "UID:CHE-97L555.415")["issuer_uid"] == "CHE-261.535.751"
+    assert extract.repair_uid_letters({"issuer_uid": None}, "UID:CHE-26L535.751")["issuer_uid"] == (
+        "CHE-261.535.751"
+    )
