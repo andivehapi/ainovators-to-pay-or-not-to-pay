@@ -38,6 +38,22 @@ def render(path, max_pages=4, scale=3.0):
 OCR_LANGS = "deu+fra+ita+eng"
 
 
+def ocr_cached(path, images):
+    """OCR once per file content; later runs read cache/ocr/ (same text, so the same submission)."""
+    import hashlib
+
+    from . import config
+
+    key = hashlib.sha256(path.read_bytes()).hexdigest()[:24]
+    target = config.CACHE / "ocr" / f"{key}.txt"
+    if target.exists():
+        return target.read_text()
+    text = ocr(images)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(text)
+    return text
+
+
 def ocr(images):
     """Tesseract (open weights, Apache-2.0) on every page: exact characters for Apertus to read."""
     texts = []
@@ -67,7 +83,7 @@ def load(path):
     with_images = os.getenv("MODE", "ocr") == "image"
     return {
         "kind": "image" if with_images else "ocr",
-        "text": ocr(pages),
+        "text": ocr_cached(path, pages),
         "images": [to_data_url(p) for p in pages] if with_images else [],
         "qr": qr,
         "pages": len(pages),
