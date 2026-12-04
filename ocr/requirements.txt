@@ -1,0 +1,6 @@
+# PaddleOCR's own environment (Python 3.12 or 3.13; PaddlePaddle has no wheels for 3.14 yet).
+# Used by `make ocr-paddle`; the pipeline itself does not need any of these.
+paddlepaddle==3.3.1
+paddleocr==3.8.0
+pypdfium2==5.15.2
+pypdf>=7.2.0

@@ -1,4 +1,4 @@
-.PHONY: help uv install download-data lint format test score run-train run-test analyze compare-vat panel panel-build panel-dev
+.PHONY: help uv install download-data lint format test score ocr-paddle transcripts run-train run-test analyze compare-vat panel panel-build panel-dev
 export PATH := $(HOME)/.local/bin:$(PATH)
 COMPETITION ?= hackapertus-artificialy
 GROUND_TRUTHS ?= data/train.csv
@@ -31,6 +31,12 @@ test: # run the tests of utils/, and yours if you add them to tests/
 
 score: # score your train PREDICTIONS, against train's GROUND_TRUTHS; ONLY_SUBMITTED=true leaves out the invoices you did not predict
 	uv run python -m utils.score "$(PREDICTIONS)" "$(GROUND_TRUTHS)" $(if $(filter true,$(ONLY_SUBMITTED)),--only-submitted)
+
+ocr-paddle: # PaddleOCR transcripts of all scans into cache/ (own Python 3.12 environment; about 80 s per scan and worker on a laptop CPU, up to 4 GB each, WORKERS=3)
+	uv run --no-project --python 3.12 --with-requirements ocr/requirements.txt python ocr/paddle_ocr.py --workers $(or $(WORKERS),3) data/train data/test
+
+transcripts: # rebuild cache/ocr/ from the PaddleOCR boxes in cache/paddle/, without OCR
+	uv run python ocr/paddle_ocr.py --no-ocr data/train data/test
 
 run-train: # run the pipeline on train (LIMIT=40 for a quick try) and score it
 	uv run python -m elsinore.run --split train $(if $(LIMIT),--limit $(LIMIT))
