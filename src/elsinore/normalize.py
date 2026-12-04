@@ -259,7 +259,14 @@ def to_country(raw):
 
 
 def split_street(street, house_number):
-    """'Bahnhofstrasse 12' -> ('Bahnhofstrasse', '12') when the model left them together."""
+    """'Bahnhofstrasse 12' -> ('Bahnhofstrasse', '12') when the model left them together, and
+    '23 Avenue Jean Jaurès' with the number '23' -> 'Avenue Jean Jaurès' when it copied the
+    number into both (no true street on train holds a digit)."""
+    if street and house_number:
+        number = re.escape(str(house_number).strip())
+        trimmed = re.sub(rf"^{number},?\s+|,?\s+{number}$", "", street.strip())
+        if trimmed and trimmed != street.strip():
+            return trimmed, house_number
     if street and not house_number:
         m = re.match(r"^(.*?\D)\s+(\d+\s?[a-zA-Z]?(?:[-/]\d+[a-zA-Z]?)?)$", street.strip())
         if m:

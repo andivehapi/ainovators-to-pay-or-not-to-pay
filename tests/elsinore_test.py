@@ -431,3 +431,17 @@ def test_iban_from_page():
     assert extract.iban_from_page({"iban": None}, two)["iban"] is None
     ours = {"iban": "CH3722563962407246372"}
     assert extract.iban_from_page(ours, doc) == ours
+
+
+def test_street_without_its_own_house_number():
+    assert normalize.split_street("23 Avenue Jean Jaurès", "23") == ("Avenue Jean Jaurès", "23")
+    assert normalize.split_street("Bahnhofstrasse 12", "12") == ("Bahnhofstrasse", "12")
+    assert normalize.split_street("Via 4 Novembre", "12") == ("Via 4 Novembre", "12")
+
+
+def test_dutch_postcode_keeps_its_letters():
+    doc = {"text": "Europalaan 78\n8911 KH Leeuwarden"}
+    raw = {"issuer_zip": "8911", "issuer_city": "Leeuwarden", "issuer_country": "NL"}
+    assert extract.dutch_postcode(raw, doc)["issuer_zip"] == "8911 KH"
+    swiss = {"issuer_zip": "8004", "issuer_city": "Zürich", "issuer_country": "CH"}
+    assert extract.dutch_postcode(swiss, {"text": "8004 ZH Zürich"}) == swiss

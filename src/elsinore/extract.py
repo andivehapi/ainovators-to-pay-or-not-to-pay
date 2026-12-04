@@ -488,6 +488,19 @@ def zip_from_text(raw, doc):
     return {**raw, "issuer_zip": found.pop()} if len(found) == 1 else raw
 
 
+def dutch_postcode(raw, doc):
+    """A Dutch postcode keeps its two letters: Apertus once gave "8911" where the page prints
+    "8911 KH Leeuwarden" (the true Dutch postcodes on train are written "8911 KH")."""
+    zip_, city = str(raw.get("issuer_zip") or "").strip(), raw.get("issuer_city")
+    if normalize.to_country(raw.get("issuer_country")) != "NL" or not city:
+        return raw
+    if not re.fullmatch(r"\d{4}", zip_):
+        return raw
+    pattern = rf"\b{zip_}\s?([A-Z]{{2}})\s+{re.escape(str(city))}\b"
+    found = set(re.findall(pattern, doc.get("text") or ""))
+    return {**raw, "issuer_zip": f"{zip_} {found.pop()}"} if len(found) == 1 else raw
+
+
 def require_printed_total(raw, doc):
     """A gross total not in the QR code must appear as digits in the printed text.
 
@@ -677,6 +690,7 @@ def extract(doc, model=None):
     corrected = labelled_net(corrected, doc)
     corrected = city_with_canton(corrected, doc)
     corrected = zip_from_text(corrected, doc)
+    corrected = dutch_postcode(corrected, doc)
     corrected = net_from_label(corrected, doc)
     corrected = require_total_label(corrected, doc)
     # An IBAN misread by OCR ("PTSO ...") is repaired only if it then has a valid country,
