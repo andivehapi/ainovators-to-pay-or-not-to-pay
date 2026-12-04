@@ -55,7 +55,9 @@ def load_invoices(split: str) -> tuple[list[dict], str]:
                 if not detail:
                     continue
                 row["disposition"] = detail.get("candidate", row.get("disposition"))
-                row["reasons"] = list(dict.fromkeys((row.get("reasons") or []) + (detail.get("reasons") or [])))
+                row["reasons"] = list(
+                    dict.fromkeys((row.get("reasons") or []) + (detail.get("reasons") or []))
+                )
                 row.setdefault("checks", {}).update(
                     {
                         "vat_balance_ok": detail.get("vat_balance_ok"),
@@ -70,7 +72,12 @@ def load_invoices(split: str) -> tuple[list[dict], str]:
         source = str(result_path.relative_to(ROOT))
 
     # Refusals and processing failures rise to the top of the work queue.
-    rows.sort(key=lambda row: (0 if row.get("error") else 1 if row.get("disposition") == "not_pay" else 2, row.get("id", "")))
+    rows.sort(
+        key=lambda row: (
+            0 if row.get("error") else 1 if row.get("disposition") == "not_pay" else 2,
+            row.get("id", ""),
+        )
+    )
     return rows, source
 
 
@@ -89,7 +96,7 @@ class PanelHandler(SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
-    def do_GET(self) -> None:  # noqa: N802 - standard library handler API
+    def do_GET(self) -> None:
         parsed = urlparse(self.path)
         if parsed.path == "/api/invoices":
             split = parse_qs(parsed.query).get("split", ["test"])[0]
@@ -136,7 +143,11 @@ class PanelHandler(SimpleHTTPRequestHandler):
                 return
             key = hashlib.sha256(pdf.read_bytes()).hexdigest()[:24]
             ocr_path = config.CACHE / "ocr" / f"{key}.txt"
-            text = ocr_path.read_text(encoding="utf-8") if ocr_path.is_file() else documents.read_text(pdf)
+            text = (
+                ocr_path.read_text(encoding="utf-8")
+                if ocr_path.is_file()
+                else documents.read_text(pdf)
+            )
             evidence = extract.issue_date_from_text(text)
             self._send_json(evidence or {"date": None})
             return

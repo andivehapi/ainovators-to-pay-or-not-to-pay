@@ -33,11 +33,11 @@ def process(path, model=None):
     doc = documents.load(path)
     extraction, raw = extract.extract(doc, model=model)
     results = checks.run_all(extraction, doc.get("text", ""))
-    if path.exists() and second_look.needed(extraction, results):
+    if path.exists() and second_look.needed(extraction, results, raw):
         with documents._PDF_LOCK:
             pages = documents.render(path)
-        found = second_look.look(path, pages)
-        extraction = second_look.apply(extraction, found, results)
+        texts = second_look.variant_texts(path, pages)
+        extraction = second_look.apply(extraction, texts, results, raw)
         results = checks.run_all(extraction, doc.get("text", ""))
     results["vat_not_added"] = arithmetic.vat_not_added(
         doc, extraction.subtotal, extraction.total, model

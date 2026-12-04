@@ -1,12 +1,20 @@
-"""A second OCR look for invoices whose IBAN or vendor UID failed the checks.
+"""A second OCR look for invoices whose IBAN, UID, total or number failed.
 
-Only runs when the IBAN is invalid or missing, or the UID is not one of Elsinore's vendors (about
-1 invoice in 8 on train). It reads the whole page again, enlarged and black-and-white in three
-variants, and accepts strictly:
-- an IBAN only with a valid mod-97 check (refused invoices print invalid IBANs on purpose, and
-  those stay invalid because no variant can make them valid);
-- a UID only if Elsinore knows it AND at least two variants read it identically (fraud invoices
-  print a fake UID one digit off a real vendor's; one misread must not turn it into the real one).
+Runs only when the IBAN is invalid or missing, the UID is not a known vendor, the total was
+dropped as not printed, or the invoice number is missing. It reads every page again, enlarged
+and black-and-white in three variants, and keeps the texts (cache/ocr/<file>.variants.json).
+What it may correct, strictly:
+- IBAN: a candidate with a known country code, that country's exact length and a valid mod-97
+  check, after repairing typical OCR confusions (S/5, O/0, I/1, B/8, Z/2). RF references and
+  delivery-note text share the mod-97 check, hence the country and length rule.
+- UID: only one Elsinore knows, read identically by two variants (fraud invoices print a fake UID
+  one digit off a real vendor's; one misread must not turn it into the real one).
+- Total: Apertus's total is restored only if its digits appear in the variant texts. A total
+  that Apertus calculated for an invoice with an empty amount is not printed anywhere.
+- Number: only for vendors whose number format has a separator ("2025-0056", "0002/2024"), and
+  only a single match. Pure digit formats also match postal codes (unsafe on train).
+Refusals for a missing IBAN, UID, total or number are real (all refused on train), so missing
+values are never filled from Elsinore's records, only read from the page.
 """
 
 import collections
@@ -17,12 +25,9 @@ import re
 import pytesseract
 from PIL import Image, ImageFilter, ImageOps
 
-from . import checks, company, config, uid
+from . import checks, company, config, normalize, uid
 
 OCR_LANGS = "deu+fra+ita+eng"
-# IBAN length per country (the vendors' countries in Elsinore's records). RF creditor references
-# share the mod-97 check, and random delivery-note text passes it 1 time in 97, so the country
-# and its exact length must match too.
 IBAN_LENGTH = {
     "CH": 21,
     "LI": 21,
@@ -42,6 +47,9 @@ IBAN_LENGTH = {
     "MT": 31,
     "GR": 27,
 }
+IBAN_IN_TEXT = re.compile(r"\b[A-Z]{2}\s?[0-9OSIBZ]{2}(?:\s?[A-Z0-9]{2,4}){3,8}\b")
+_TO_DIGIT = str.maketrans({"O": "0", "S": "5", "I": "1", "L": "1", "B": "8", "Z": "2"})
+_NUMBER_TOKEN = re.compile(r"[A-Za-z]{0,4}[-/]?\d[\w/\-.]*\d|\d+")
 
 
 def plausible_iban(s):
@@ -50,7 +58,19 @@ def plausible_iban(s):
     )
 
 
-IBAN_IN_TEXT = re.compile(r"\b[A-Z]{2}\s?[0-9O]{2}(?:\s?[A-Z0-9]{2,4}){3,8}\b")
+def repair_iban(value):
+    """A plausible IBAN from an OCR reading ("PTSO 2178 ..." -> "PT50 2178 ..."), or None."""
+    s = re.sub(r"\s+", "", str(value or "")).upper()
+    if len(s) < 15:
+        return None
+    for candidate in (
+        s,
+        s[:2] + s[2:4].translate(_TO_DIGIT) + s[4:],
+        s[:2] + s[2:].translate(_TO_DIGIT),
+    ):
+        if plausible_iban(candidate):
+            return candidate
+    return None
 
 
 def _variants(page):
@@ -61,48 +81,73 @@ def _variants(page):
     yield big.point(lambda v: 255 if v > 200 else 0)
 
 
-def _ibans(text):
-    found = set()
-    for m in IBAN_IN_TEXT.findall(text.upper().replace("IBAN", " ")):
-        s = re.sub(r"\s", "", m)
-        s = s[:2] + s[2:4].replace("O", "0") + s[4:]
-        if plausible_iban(s):
-            found.add(s)
-    return found
-
-
-def look(path, pages):
-    """{"iban": valid IBAN or None, "uid": known UID read twice or None}, cached per file."""
+def variant_texts(path, pages):
+    """OCR texts of the three variants of every page, cached per file content."""
     key = hashlib.sha256(path.read_bytes()).hexdigest()[:24]
-    target = config.CACHE / "ocr" / f"{key}.second-look.json"
+    target = config.CACHE / "ocr" / f"{key}.variants.json"
     if target.exists():
         return json.loads(target.read_text())
-    ibans, uids = collections.Counter(), collections.Counter()
-    for page in pages:
-        for image in _variants(page):
-            text = pytesseract.image_to_string(image, lang=OCR_LANGS, config="--psm 6")
-            ibans.update(_ibans(text))
-            uids.update(set(uid.printed_uids(text)))
-    vendors = company.tables()["vendor_by_uid"]
-    known = [u for u, n in uids.most_common() if n >= 2 and company.norm_uid(u) in vendors]
-    result = {
-        "iban": ibans.most_common(1)[0][0] if ibans else None,
-        "uid": known[0] if known else None,
-    }
+    texts = [
+        pytesseract.image_to_string(v, lang=OCR_LANGS, config="--psm 6")
+        for page in pages
+        for v in _variants(page)
+    ]
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(json.dumps(result))
-    return result
+    target.write_text(json.dumps(texts, ensure_ascii=False))
+    return texts
 
 
-def needed(extraction, results):
-    return results.get("iban_valid") is not True or results.get("vendor_known") is not True
+def needed(extraction, results, raw):
+    return (
+        results.get("iban_valid") is not True
+        or results.get("vendor_known") is not True
+        or (extraction.total is None and normalize.to_amount(raw.get("total")) is not None)
+        or extraction.number is None
+    )
 
 
-def apply(extraction, found, results):
-    """Correct only the failing field, and only with what the second look accepted."""
+def apply(extraction, texts, results, raw):
+    """Correct only the failing fields, and only with what the second look accepts."""
     fixed = extraction.model_copy(deep=True)
-    if results.get("iban_valid") is not True and plausible_iban(found.get("iban")):
-        fixed.payment.iban = found["iban"]
-    if results.get("vendor_known") is not True and found.get("uid"):
-        fixed.issuer.uid = found["uid"]
+    if results.get("iban_valid") is not True:
+        ibans = collections.Counter()
+        for text in texts:
+            ibans.update(
+                {
+                    c
+                    for m in IBAN_IN_TEXT.findall(text.upper().replace("IBAN", " "))
+                    if (c := repair_iban(m))
+                }
+            )
+        if ibans:
+            fixed.payment.iban = ibans.most_common(1)[0][0]
+    vendors = company.tables()["vendor_by_uid"]
+    if results.get("vendor_known") is not True:
+        votes = collections.Counter()
+        for text in texts:
+            votes.update(set(uid.printed_uids(text)))
+        known = [u for u, n in votes.most_common() if n >= 2 and company.norm_uid(u) in vendors]
+        if known:
+            fixed.issuer.uid = known[0]
+    apertus_total = normalize.to_amount(raw.get("total"))
+    if fixed.total is None and apertus_total is not None:
+        want = f"{apertus_total:.2f}".replace(".", "")
+        printed = {
+            re.sub(r"\D", "", m) for t in texts for m in re.findall(r"\d[\d'’.,\s]{0,16}\d", t)
+        }
+        if any(want in digits for digits in printed):
+            fixed.total = apertus_total
+    if fixed.number is None:
+        vendor = vendors.get(company.norm_uid(fixed.issuer.uid))
+        history = company.tables()["paid_by_vendor"].get(vendor["vendor_key"], []) if vendor else []
+        shapes = {re.sub(r"\d", "9", p["invoice_number"]) for p in history}
+        if shapes and all(re.search(r"[^9]", s) for s in shapes):
+            found = {
+                t
+                for text in texts
+                for t in _NUMBER_TOKEN.findall(text)
+                if re.sub(r"\d", "9", t) in shapes
+            }
+            if len(found) == 1:
+                fixed.number = found.pop()
     return fixed

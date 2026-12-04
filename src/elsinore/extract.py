@@ -42,9 +42,7 @@ ISSUE_DATE_LABEL = re.compile(
     r"|invoice\s+date|ausstellungsdatum|rechnungsdatum)\b",
     re.IGNORECASE,
 )
-DATE_FIELD_MARKER = re.compile(
-    r"\b(?:data|date|datum|fecha)\b", re.IGNORECASE
-)
+DATE_FIELD_MARKER = re.compile(r"\b(?:data|date|datum|fecha)\b", re.IGNORECASE)
 DATE_TOKEN = re.compile(
     r"\b(?:\d{4}[-/.]\d{1,2}[-/.]\d{1,2}"
     r"|\d{1,2}\s*[./-]\s*\d{1,2}\s*[./-]\s*\d{2,4}"
@@ -69,7 +67,9 @@ def issue_date_from_text(text):
             if parsed:
                 return {"date": parsed, "label": label.group(0), "printed_date": printed}
 
-        next_line = next((candidate.strip() for candidate in lines[index + 1 :] if candidate.strip()), "")
+        next_line = next(
+            (candidate.strip() for candidate in lines[index + 1 :] if candidate.strip()), ""
+        )
         dates = list(DATE_TOKEN.finditer(next_line))
         if dates:
             # OCR often puts table headings on one line and their values below. Match the
@@ -359,6 +359,13 @@ def extract(doc, model=None):
     corrected = due_from_terms(corrected, doc.get("text"))
     corrected = require_printed_total(corrected, doc)
     corrected = repair_subtotal(corrected)
+    # An IBAN misread by OCR ("PTSO ...") is repaired only if it then has a valid country,
+    # length and check digits.
+    from . import checks as _checks
+    from . import second_look
+
+    if corrected.get("iban") and not _checks.iban_valid(corrected.get("iban")):
+        corrected["iban"] = second_look.repair_iban(corrected["iban"]) or corrected["iban"]
     # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
     corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
     return to_extraction(corrected), raw
