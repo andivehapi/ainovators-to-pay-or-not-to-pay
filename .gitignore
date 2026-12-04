@@ -35,3 +35,12 @@ build/
 # Model answers and results of our runs (reproducible from data/)
 /cache/
 /train_submission.csv
+
+# Local credentials and generated submissions
+.kaggle/
+kaggle.json
+access_token
+.aws
+/submission.csv
+/submissions/
+/graphify-out/

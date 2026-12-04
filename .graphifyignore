@@ -1,0 +1,26 @@
+# Local competition data, run artifacts, and credentials
+/data/
+/cache/
+/submissions/
+/logs/
+/.venv/
+/graphify-out/
+/AGENTS.md
+/.aws/
+/.kaggle/
+/kaggle.json
+/access_token
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.backup
+*.bak
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt

@@ -187,6 +187,32 @@ classification score and their product, and warns of the rows it
 could not read. To see each value it could not read, run it with `-v`:
 `uv run python -m utils.score -v train_submission.csv data/train.csv`.
 
+## Running the invoice pipeline
+
+On Ubuntu or Debian, install the OCR engine and language data, then install the locked Python environment. If the competition data is already in `data/`, it is ready for use.
+
+```sh
+sudo apt install -y tesseract-ocr tesseract-ocr-eng tesseract-ocr-deu tesseract-ocr-fra tesseract-ocr-ita
+make install
+tesseract --list-langs
+```
+
+For a new checkout, create a private local configuration and put your Keera gateway key in `LLM_API_KEY`. The Kaggle token is used only for downloading the competition files.
+
+```sh
+test -e .env || install -m 600 .env.example .env
+make run-train LIMIT=40
+make run-train COHORT=validation
+uv run python -m elsinore.report
+make run-test
+```
+
+The default run checks the configured Apertus model with a small completion before processing invoices. Use `WORKERS` to control document concurrency and `LLM_TIMEOUT` to set the HTTP timeout in seconds. A checkpointed document can be reused after interruption. The current train and test exports are `train_submission.csv` and `submission.csv`. Timestamped copies and configuration manifests are in `submissions/`. The test export follows the ordering in `data/submission.csv`. Upload is manual.
+
+To evaluate the deterministic engine without a gateway account, run `make run-train OFFLINE=1 COHORT=validation`. Use `COHORT=holdout` for the separate evaluation set and `make run-test OFFLINE=1` to export a rules-only test prediction file. To evaluate a saved train export, run `uv run python -m elsinore.report submissions/<train-export>.csv`.
+
+The [technical report](technical_report.md) describes the pipeline and deployment requirements. The [development log](development_log.md) records the benchmark results and known limitations.
+
 ## License
 
 All Hack Apertus projects are open-sourced. Please check our Terms & Conditions for specific licensing details (6. What you build is open source): https://hackapertus.ch/terms-and-conditions

@@ -32,11 +32,11 @@ score: # score your train PREDICTIONS, against train's GROUND_TRUTHS; ONLY_SUBMI
 	uv run python -m utils.score "$(PREDICTIONS)" "$(GROUND_TRUTHS)" $(if $(filter true,$(ONLY_SUBMITTED)),--only-submitted)
 
 run-train: # run the pipeline on train (LIMIT=40 for a quick try) and score it
-	uv run python -m elsinore.run --split train $(if $(LIMIT),--limit $(LIMIT))
-	$(MAKE) score ONLY_SUBMITTED=$(if $(LIMIT),true,false)
+	uv run python -m elsinore.run --split train $(if $(filter 1,$(OFFLINE)),--offline) $(if $(COHORT),--cohort $(COHORT)) $(if $(LIMIT),--limit $(LIMIT))
+	$(MAKE) score ONLY_SUBMITTED=$(if $(strip $(LIMIT) $(COHORT)),true,false)
 
 run-test: # run the pipeline on test and write submission.csv for Kaggle
-	uv run python -m elsinore.run --split test
+	uv run python -m elsinore.run --split test $(if $(filter 1,$(OFFLINE)),--offline)
 
 analyze: # which checks predict not_pay on train
 	uv run python -m elsinore.analyze

@@ -5,6 +5,7 @@ only these results, so every not_pay has a reason a person can verify.
 """
 
 import re
+from decimal import Decimal
 
 from . import company
 
@@ -35,6 +36,8 @@ def run_all(x):
     iban = company.norm_iban(x.payment.iban)
     vendor = db["vendor_by_uid"].get(uid)
     a = x.issuer.address
+    total = Decimal(str(x.total)) if x.total is not None else None
+    subtotal = Decimal(str(x.subtotal)) if x.subtotal is not None else None
     r = {
         "iban_valid": iban_valid(x.payment.iban),
         "uid_valid": uid_valid(x.issuer.uid),
@@ -45,10 +48,13 @@ def run_all(x):
             or db["black_name"].get(company.norm_text(x.issuer.name))
         ),
         "dates_ok": (x.due_on >= x.issued_on) if x.issued_on and x.due_on else None,
-        "totals_ok": (x.total >= x.subtotal - 0.005)
+        "has_total": total is not None,
+        "totals_ok": (total >= subtotal - Decimal("0.005"))
         if x.total is not None and x.subtotal is not None
         else None,
-        "vat_rate": round(x.total / x.subtotal - 1, 4) if x.total and x.subtotal else None,
+        "vat_rate": float(round(total / subtotal - 1, 4))
+        if total is not None and subtotal
+        else None,
     }
     if vendor:
         r["iban_matches"] = (
@@ -79,9 +85,11 @@ def run_all(x):
         r["currency_matches_history"] = (
             (x.currency in {p["currency"] for p in history}) if history and x.currency else None
         )
-        totals = [p["total"] for p in history]
+        totals = [Decimal(str(p["total"])) for p in history if p["total"] is not None]
         r["total_vs_history"] = (
-            round(x.total / (sum(totals) / len(totals)), 2) if totals and x.total else None
+            float(round(total * len(totals) / sum(totals), 2))
+            if totals and total and sum(totals)
+            else None
         )
         r["paid_count"] = len(history)
     return r

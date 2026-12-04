@@ -5,6 +5,8 @@ out exactly, where reading them from a photo is error-prone. Decoding is plain c
 Apache-2.0), not a model: it checks and corrects what Apertus read.
 """
 
+import re
+
 import zxingcpp
 
 
@@ -15,21 +17,27 @@ def decode_images(images):
             for result in zxingcpp.read_barcodes(variant):
                 text = result.text or ""
                 if text.startswith(("SPC", "BCD")):
-                    return parse(text)
+                    payload = parse(text)
+                    if payload:
+                        return payload
     return None
 
 
 def parse(text):
     lines = text.replace("\r\n", "\n").split("\n")
-    if lines[0] == "SPC":
+    if lines[0] == "SPC" and len(lines) >= 29:
         return _parse_spc(lines)
-    if lines[0] == "BCD":
+    if lines[0] == "BCD" and len(lines) >= 7:
         return _parse_bcd(lines)
     return None
 
 
 def _at(lines, i):
     return lines[i].strip() if i < len(lines) and lines[i].strip() else None
+
+
+def _amount(value):
+    return float(value) if value and re.fullmatch(r"\d{1,12}(?:\.\d{1,2})?", value) else None
 
 
 def _parse_spc(lines):
@@ -44,7 +52,7 @@ def _parse_spc(lines):
         out.update(address_line1=_at(lines, 6), address_line2=_at(lines, 7))
     out["country"] = _at(lines, 10)
     amount = _at(lines, 18)
-    out["total"] = float(amount) if amount else None
+    out["total"] = _amount(amount)
     out["currency"] = _at(lines, 19)
     out["reference_type"] = _at(lines, 27)
     out["reference"] = _at(lines, 28)
@@ -60,7 +68,7 @@ def _parse_bcd(lines):
         "name": _at(lines, 5),
         "iban": _at(lines, 6),
         "currency": amount[:3] or None,
-        "total": float(amount[3:]) if amount[3:] else None,
+        "total": _amount(amount[3:]),
         "reference": _at(lines, 9) or None,
         "message": _at(lines, 10),
     }

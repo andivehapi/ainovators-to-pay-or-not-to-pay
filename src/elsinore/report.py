@@ -1,55 +1,52 @@
-"""Per-field accuracy, by invoice kind, and the decision errors of the last train run.
+"""Evaluate a saved training export with the official scorer and field-level diagnostics."""
 
-    uv run python -m elsinore.report
-Reads cache/results/train.jsonl (written by `elsinore.run --split train`) and data/train.csv.
-"""
-
+import argparse
 import json
-from collections import defaultdict
+from collections import Counter
 
 import pandas as pd
 
-from utils.metric import Scorer
-from utils.models import InvoiceExtraction
+from utils.metric import Scorer, SubmissionReader
 
 from . import config
 
 
 def main():
-    truth = pd.read_csv(config.DATA / "train.csv", dtype=str).set_index("id")
-    rows = [
-        json.loads(line)
-        for line in (config.CACHE / "results" / "train.jsonl").read_text().splitlines()
-        if line
-    ]
-    fields, kinds, errors = defaultdict(list), defaultdict(list), []
-    for r in rows:
-        true_x = InvoiceExtraction.model_validate_json(truth.loc[r["id"], "extraction"])
-        score = Scorer.score_extraction(true_x, InvoiceExtraction.model_validate(r["extraction"]))
-        for field, value in score.field_scores.items():
-            fields[field.value].append(value)
-        right = r["disposition"] == truth.loc[r["id"], "disposition"]
-        kinds[(r.get("kind"), bool(r.get("qr")))].append((score.weighted_mean, right))
-        if not right:
-            errors.append(
-                (
-                    r["id"],
-                    truth.loc[r["id"], "disposition"],
-                    r["disposition"],
-                    ",".join(r.get("reasons") or []),
-                )
-            )
-    print("field accuracy (worst first):")
-    for name, values in sorted(fields.items(), key=lambda kv: sum(kv[1]) / len(kv[1])):
-        print(f"  {name:18s} {sum(values) / len(values):.2f}")
-    print("\nby kind (kind, has QR): n, extraction, decisions right")
-    for key, values in sorted(kinds.items(), key=str):
-        print(
-            f"  {key}: n={len(values)} extraction={sum(v for v, _ in values) / len(values):.3f} right={sum(r for _, r in values)}/{len(values)}"
+    parser = argparse.ArgumentParser()
+    parser.add_argument("predictions", nargs="?", default=config.ROOT / "train_submission.csv")
+    args = parser.parse_args()
+    predictions = SubmissionReader.read_predictions(pd.read_csv(args.predictions, dtype=str))
+    refs = SubmissionReader.read_ground_truths(pd.read_csv(config.DATA / "train.csv", dtype=str))
+    score = Scorer.run(refs, predictions, only_submitted=True)
+    refs = {r.id: r for r in refs}
+    fields, missed, wrong = Counter(), Counter(), Counter()
+    decision_errors = 0
+    for row in predictions:
+        truth = refs[row.id]
+        decision_errors += row.disposition != truth.disposition
+        metrics = Scorer.score_extraction(truth.extraction, row.extraction)
+        for field, acc in metrics.field_scores.items():
+            fields[field.value] += acc
+            if acc < 1:
+                value = row.extraction
+                for part in field.value.split("."):
+                    value = getattr(value, part, None)
+                if value is None:
+                    missed[field.value] += 1
+                else:
+                    wrong[field.value] += 1
+    print(
+        json.dumps(
+            {
+                **score.model_dump(),
+                "decision_errors": decision_errors,
+                "field_accuracy": {k: round(v / len(predictions), 4) for k, v in fields.items()},
+                "missing_fields": dict(missed),
+                "incorrect_or_partial_fields": dict(wrong),
+            },
+            indent=2,
         )
-    print(f"\ndecision errors: {len(errors)}")
-    for e in errors:
-        print("  ", *e)
+    )
 
 
 if __name__ == "__main__":

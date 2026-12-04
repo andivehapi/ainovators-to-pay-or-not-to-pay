@@ -7,6 +7,7 @@ never converted by the model.
 
 import re
 from datetime import date
+from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 
 MONTHS = {
     # de
@@ -182,9 +183,16 @@ def to_amount(raw):
     if raw is None:
         return None
     if isinstance(raw, (int, float)):
-        return round(float(raw), 2)
+        try:
+            value = Decimal(str(raw)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            return float(value) if value.is_finite() else None
+        except InvalidOperation:
+            return None
     s = str(raw).replace(" ", " ").replace("’", "'")
-    negative = "-" in s.split(".")[0] and re.search(r"-\s*\d", s) is not None
+    s = re.sub(r"(?:CHF|EUR|SFr\.|Fr\.|€)", "", s, flags=re.IGNORECASE).strip().replace("−", "-")
+    if not re.fullmatch(r"-?\s*\d+(?:[ ,.’']\d{3})*(?:[.,](?:\d+|[-–]))?", s):
+        return None
+    negative = s.startswith("-")
     s = re.sub(r"[^\d.,' ]", "", s).strip().replace("'", "").replace(" ", "")
     if not s:
         return None
@@ -202,8 +210,8 @@ def to_amount(raw):
         s = head.replace(".", "") + ("." + tail if len(tail) in (1, 2) else tail)
     s = s.rstrip(".")
     try:
-        value = round(float(s), 2)
-    except ValueError:
+        value = float(Decimal(s).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+    except (ValueError, InvalidOperation):
         return None
     return -value if negative else value
 

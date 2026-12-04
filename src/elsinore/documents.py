@@ -1,15 +1,19 @@
 """An invoice PDF as text when it has a text layer, otherwise as page images (scans, photos)."""
 
 import base64
+import hashlib
 import io
+import json
 import os
 import threading
 
 import pypdfium2 as pdfium
 import pytesseract
+from PIL import Image, ImageOps, ImageSequence
 from pypdf import PdfReader
 
-from . import qrcode
+from . import config, qrcode
+from .storage import write_atomic
 
 # pdfium (and pypdf on the same file) is not thread-safe: PDF work runs one at a time,
 # while the model calls still run in parallel.
@@ -40,27 +44,57 @@ OCR_LANGS = "deu+fra+ita+eng"
 
 def ocr_cached(path, images):
     """OCR once per file content; later runs read cache/ocr/ (same text, so the same submission)."""
-    import hashlib
-
-    from . import config
-
     key = hashlib.sha256(path.read_bytes()).hexdigest()[:24]
     target = config.CACHE / "ocr" / f"{key}.txt"
     if target.exists():
-        return target.read_text()
-    text = ocr(images)
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(text)
+        text = target.read_text(errors="replace")
+        if "�" not in text and any(
+            ch.isalnum()
+            for line in text.splitlines()
+            if not line.startswith("--- page")
+            for ch in line
+        ):
+            return text
+    texts, layout = [], []
+    for number, image in enumerate(images, 1):
+        gray = image.convert("L")
+        words, quality = recognize(gray, 6)
+        if quality < 60:
+            alternate, score = recognize(ImageOps.autocontrast(gray), 3)
+            if score > quality:
+                words = alternate
+        lines = {}
+        for word in words:
+            lines.setdefault(tuple(word["line"]), []).append(word["text"])
+        page_text = "\n".join(" ".join(line) for line in lines.values())
+        texts.append(f"--- page {number} ---\n{page_text}")
+        layout.append(words)
+    text = "\n".join(texts)
+    write_atomic(target.with_suffix(".json"), json.dumps(layout, ensure_ascii=False))
+    write_atomic(target, text)
     return text
 
 
-def ocr(images):
-    """Tesseract (open weights, Apache-2.0) on every page: exact characters for Apertus to read."""
-    texts = []
-    for number, image in enumerate(images, 1):
-        text = pytesseract.image_to_string(image.convert("L"), lang=OCR_LANGS, config="--psm 6")
-        texts.append(f"--- page {number} ---\n{text.strip()}")
-    return "\n".join(texts)
+def recognize(image, segmentation):
+    data = pytesseract.image_to_data(
+        image,
+        lang=OCR_LANGS,
+        config=f"--psm {segmentation}",
+        output_type=pytesseract.Output.DICT,
+        timeout=120,
+    )
+    words = [
+        {
+            "text": word,
+            "confidence": float(data["conf"][i]),
+            "line": [data[k][i] for k in ("block_num", "par_num", "line_num")],
+            "box": [data[k][i] for k in ("left", "top", "width", "height")],
+        }
+        for i, word in enumerate(data["text"])
+        if word.strip()
+    ]
+    quality = sum(w["confidence"] for w in words) / max(1, len(words))
+    return words, quality if len(words) >= 12 else 0
 
 
 def to_data_url(image):
@@ -73,18 +107,37 @@ def to_data_url(image):
 
 def load(path):
     """{"kind": "text"|"image", "text": str, "images": [data urls]}"""
-    with _PDF_LOCK:
-        text = read_text(path)
-        pages = render(path)
+    mode = os.getenv("MODE", "ocr")
+    key = hashlib.sha256(path.read_bytes()).hexdigest()
+    cached = config.CACHE / "documents-v1" / f"{key}.json"
+    if mode != "image" and cached.exists():
+        try:
+            doc = json.loads(cached.read_text())
+            if doc["text"].strip() and doc["pages"] > 0:
+                return doc
+        except (ValueError, KeyError, TypeError):
+            pass
+    if path.suffix.lower() == ".pdf":
+        with _PDF_LOCK:
+            text = read_text(path)
+            pages = render(path)
+    else:
+        text = ""
+        with Image.open(path) as source:
+            pages = [
+                ImageOps.exif_transpose(frame).convert("RGB")
+                for frame in ImageSequence.Iterator(source)
+            ]
     qr = qrcode.decode_images(pages)
-    if len(text) >= MIN_TEXT_CHARS:
-        return {"kind": "text", "text": text, "images": [], "qr": qr, "pages": len(pages)}
-    # MODE=ocr (default): Apertus reads the Tesseract transcript. MODE=image: the page images too.
-    with_images = os.getenv("MODE", "ocr") == "image"
-    return {
-        "kind": "image" if with_images else "ocr",
-        "text": ocr_cached(path, pages),
+    scanned = len(text) < MIN_TEXT_CHARS
+    with_images = scanned and mode == "image"
+    doc = {
+        "kind": ("image" if with_images else "ocr") if scanned else "text",
+        "text": ocr_cached(path, pages) if scanned else text,
         "images": [to_data_url(p) for p in pages] if with_images else [],
         "qr": qr,
         "pages": len(pages),
     }
+    if not with_images:
+        write_atomic(cached, json.dumps(doc, ensure_ascii=False))
+    return doc
