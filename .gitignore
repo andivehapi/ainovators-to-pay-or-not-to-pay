@@ -31,3 +31,7 @@ build/
 
 # The log files of your runs
 /logs/
+
+# Model answers and results of our runs (reproducible from data/)
+/cache/
+/train_submission.csv

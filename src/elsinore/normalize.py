@@ -1,0 +1,247 @@
+"""Turn values as printed (any of DE/FR/IT/EN) into the formats the scoring expects.
+
+Apertus copies what the invoice prints; this code does the conversions, so they are exact
+and testable. Example found in testing: models read 03.11.2026 as 2026-03-11, so dates are
+never converted by the model.
+"""
+
+import re
+from datetime import date
+
+MONTHS = {
+    # de
+    "januar": 1,
+    "jan": 1,
+    "jänner": 1,
+    "februar": 2,
+    "feb": 2,
+    "märz": 3,
+    "maerz": 3,
+    "mär": 3,
+    "april": 4,
+    "apr": 4,
+    "mai": 5,
+    "juni": 6,
+    "jun": 6,
+    "juli": 7,
+    "jul": 7,
+    "august": 8,
+    "aug": 8,
+    "september": 9,
+    "sep": 9,
+    "sept": 9,
+    "oktober": 10,
+    "okt": 10,
+    "november": 11,
+    "nov": 11,
+    "dezember": 12,
+    "dez": 12,
+    # fr
+    "janvier": 1,
+    "janv": 1,
+    "février": 2,
+    "fevrier": 2,
+    "févr": 2,
+    "fevr": 2,
+    "mars": 3,
+    "avril": 4,
+    "avr": 4,
+    "juin": 6,
+    "juillet": 7,
+    "juil": 7,
+    "août": 8,
+    "aout": 8,
+    "septembre": 9,
+    "octobre": 10,
+    "oct": 10,
+    "novembre": 11,
+    "décembre": 12,
+    "decembre": 12,
+    "déc": 12,
+    "dec": 12,
+    # it
+    "gennaio": 1,
+    "gen": 1,
+    "febbraio": 2,
+    "marzo": 3,
+    "mar": 3,
+    "aprile": 4,
+    "maggio": 5,
+    "mag": 5,
+    "giugno": 6,
+    "giu": 6,
+    "luglio": 7,
+    "lug": 7,
+    "agosto": 8,
+    "ago": 8,
+    "settembre": 9,
+    "set": 9,
+    "ottobre": 10,
+    "ott": 10,
+    "dicembre": 12,
+    "dic": 12,
+    # en
+    "january": 1,
+    "february": 2,
+    "march": 3,
+    "may": 5,
+    "june": 6,
+    "july": 7,
+    "october": 10,
+    "december": 12,
+}
+
+COUNTRIES = {
+    "switzerland": "CH",
+    "schweiz": "CH",
+    "suisse": "CH",
+    "svizzera": "CH",
+    "liechtenstein": "LI",
+    "germany": "DE",
+    "deutschland": "DE",
+    "allemagne": "DE",
+    "germania": "DE",
+    "austria": "AT",
+    "österreich": "AT",
+    "autriche": "AT",
+    "france": "FR",
+    "frankreich": "FR",
+    "francia": "FR",
+    "monaco": "MC",
+    "belgium": "BE",
+    "belgien": "BE",
+    "belgique": "BE",
+    "belgio": "BE",
+    "luxembourg": "LU",
+    "luxemburg": "LU",
+    "lussemburgo": "LU",
+    "netherlands": "NL",
+    "niederlande": "NL",
+    "pays-bas": "NL",
+    "paesi bassi": "NL",
+    "italy": "IT",
+    "italien": "IT",
+    "italie": "IT",
+    "italia": "IT",
+    "san marino": "SM",
+    "ireland": "IE",
+    "irland": "IE",
+    "irlande": "IE",
+    "irlanda": "IE",
+    "spain": "ES",
+    "spanien": "ES",
+    "espagne": "ES",
+    "spagna": "ES",
+    "portugal": "PT",
+    "portogallo": "PT",
+    "finland": "FI",
+    "finnland": "FI",
+    "finlande": "FI",
+    "finlandia": "FI",
+    "malta": "MT",
+    "malte": "MT",
+    "greece": "GR",
+    "griechenland": "GR",
+    "grèce": "GR",
+    "grecia": "GR",
+}
+COUNTRY_CODES = set(COUNTRIES.values())
+
+
+def to_date(raw):
+    """'03.11.2026', '3/11/2026', '2026-11-03', '3. November 2026', '3 nov. 2026' -> '2026-11-03'."""
+    if not raw:
+        return None
+    s = str(raw).strip().lower()
+    m = re.search(r"(\d{4})-(\d{1,2})-(\d{1,2})", s)
+    if m:
+        y, mo, d = int(m[1]), int(m[2]), int(m[3])
+        return _iso(y, mo, d)
+    m = re.search(r"(\d{1,2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{2,4})", s)
+    if m:  # day first: European invoices
+        d, mo, y = int(m[1]), int(m[2]), int(m[3])
+        return _iso(y + 2000 if y < 100 else y, mo, d)
+    m = re.search(r"(\d{1,2})\.?\s*(?:er\s+)?([a-zäéûè]+)\.?\s+(\d{4})", s)
+    if m and m[2] in MONTHS:
+        return _iso(int(m[3]), MONTHS[m[2]], int(m[1]))
+    m = re.search(r"([a-zäéûè]+)\.?\s+(\d{1,2}),?\s+(\d{4})", s)  # 'November 3, 2026'
+    if m and m[1] in MONTHS:
+        return _iso(int(m[3]), MONTHS[m[1]], int(m[2]))
+    return None
+
+
+def _iso(y, mo, d):
+    try:
+        return date(y, mo, d).isoformat()
+    except ValueError:
+        return None
+
+
+def to_amount(raw):
+    """ "CHF 1'205.32", '1.205,32 €', '1 205,32', '1,205.32', '1205.-' -> 1205.32"""
+    if raw is None:
+        return None
+    if isinstance(raw, (int, float)):
+        return round(float(raw), 2)
+    s = str(raw).replace(" ", " ").replace("’", "'")
+    negative = "-" in s.split(".")[0] and re.search(r"-\s*\d", s) is not None
+    s = re.sub(r"[^\d.,' ]", "", s).strip().replace("'", "").replace(" ", "")
+    if not s:
+        return None
+    if "," in s and "." in s:
+        s = (
+            s.replace(".", "").replace(",", ".")
+            if s.rfind(",") > s.rfind(".")
+            else s.replace(",", "")
+        )
+    elif "," in s:
+        head, _, tail = s.rpartition(",")
+        s = head.replace(",", "") + ("." + tail if len(tail) in (1, 2) else tail)
+    elif s.count(".") > 1:
+        head, _, tail = s.rpartition(".")
+        s = head.replace(".", "") + ("." + tail if len(tail) in (1, 2) else tail)
+    s = s.rstrip(".")
+    try:
+        value = round(float(s), 2)
+    except ValueError:
+        return None
+    return -value if negative else value
+
+
+def to_currency(raw):
+    if not raw:
+        return None
+    s = str(raw).upper()
+    if "CHF" in s or "FR." in s or "SFR" in s:
+        return "CHF"
+    if "EUR" in s or "€" in s:
+        return "EUR"
+    return None
+
+
+def to_country(raw):
+    if not raw:
+        return None
+    s = str(raw).strip()
+    if s.upper() in COUNTRY_CODES:
+        return s.upper()
+    return COUNTRIES.get(s.lower())
+
+
+def split_street(street, house_number):
+    """'Bahnhofstrasse 12' -> ('Bahnhofstrasse', '12') when the model left them together."""
+    if street and not house_number:
+        m = re.match(r"^(.*?\D)\s+(\d+\s?[a-zA-Z]?(?:[-/]\d+[a-zA-Z]?)?)$", street.strip())
+        if m:
+            return m[1].strip().rstrip(","), m[2]
+        m = re.match(r"^(\d+\s?[a-zA-Z]?),?\s+(.*)$", street.strip())  # French: '12, rue de ...'
+        if m:
+            return m[2].strip(), m[1]
+    return street, house_number
+
+
+def clean_text(raw):
+    if raw is None:
+        return None
+    s = " ".join(str(raw).split())
+    return s or None

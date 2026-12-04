@@ -1,4 +1,4 @@
-.PHONY: help uv install download-data lint format test score
+.PHONY: help uv install download-data lint format test score run-train run-test analyze
 export PATH := $(HOME)/.local/bin:$(PATH)
 COMPETITION ?= hackapertus-artificialy
 GROUND_TRUTHS ?= data/train.csv
@@ -30,3 +30,13 @@ test: # run the tests of utils/, and yours if you add them to tests/
 
 score: # score your train PREDICTIONS, against train's GROUND_TRUTHS; ONLY_SUBMITTED=true leaves out the invoices you did not predict
 	uv run python -m utils.score "$(PREDICTIONS)" "$(GROUND_TRUTHS)" $(if $(filter true,$(ONLY_SUBMITTED)),--only-submitted)
+
+run-train: # run the pipeline on train (LIMIT=40 for a quick try) and score it
+	uv run python -m elsinore.run --split train $(if $(LIMIT),--limit $(LIMIT))
+	$(MAKE) score ONLY_SUBMITTED=$(if $(LIMIT),true,false)
+
+run-test: # run the pipeline on test and write submission.csv for Kaggle
+	uv run python -m elsinore.run --split test
+
+analyze: # which checks predict not_pay on train
+	uv run python -m elsinore.analyze
