@@ -49,6 +49,11 @@ IBAN_LENGTH = {
     "GR": 27,
 }
 IBAN_IN_TEXT = re.compile(r"\b[A-Z]{2}\s?[0-9OSIBZ]{2}(?:\s?[A-Z0-9]{2,4}){3,8}\b")
+# Looser, for the second look only: OCR may read the I of IT as 1, or split off the last digit
+# ("CH64 1724 1806 3538 6979 1"). The candidate is cut to its country's length and repaired.
+IBAN_LOOSE = re.compile(
+    r"\b(?:[A-Z]{2}|[0-9][A-Z]|[A-Z][0-9])\s?[0-9OSIBZ]{2}(?:\s?[A-Z0-9]{1,4}){3,9}"
+)
 _TO_DIGIT = str.maketrans({"O": "0", "S": "5", "I": "1", "L": "1", "B": "8", "Z": "2"})
 _NUMBER_TOKEN = re.compile(r"[A-Za-z]{0,4}[-/]?\d[\w/\-.]*\d|\d+")
 
@@ -117,6 +122,14 @@ def repair_iban(value):
     return out if plausible_iban(out) else None
 
 
+def _repair_cut(match):
+    """repair_iban on a loose match cut to the length of its (repaired) country code."""
+    s = re.sub(r"\s", "", match)
+    country = "".join(_TO_LETTER_MAP.get(c, c) for c in s[:2])
+    length = IBAN_LENGTH.get(country)
+    return repair_iban(s[:length]) if length and len(s) >= length else None
+
+
 _IBAN_CANDIDATE = re.compile(r"\b([A-Z]{2}\d{2}(?:\s?[A-Z0-9]){10,30})")
 
 
@@ -180,12 +193,10 @@ def apply(extraction, texts, results, raw):
     if results.get("iban_valid") is not True:
         ibans = collections.Counter()
         for text in texts:
+            upper = text.upper().replace("IBAN", " ")
             ibans.update(
-                {
-                    c
-                    for m in IBAN_IN_TEXT.findall(text.upper().replace("IBAN", " "))
-                    if (c := repair_iban(m))
-                }
+                {c for m in IBAN_IN_TEXT.findall(upper) if (c := repair_iban(m))}
+                | {c for m in IBAN_LOOSE.findall(upper) if (c := _repair_cut(m))}
             )
         if ibans:
             fixed.payment.iban = ibans.most_common(1)[0][0]

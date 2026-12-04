@@ -104,3 +104,30 @@ def test_damaged_dates(raw, expected):
 def test_due_date_from_payment_terms():
     raw = {"issued_on": "15.12.2025", "due_on": None}
     assert extract.due_from_terms(raw, "Zahlbar innert 30 Tagen netto")["due_on"] == "2026-01-14"
+
+
+@pytest.mark.parametrize(
+    "line, expected",
+    [
+        # OCR read the I of IT as 1.
+        (
+            "Via Milano, 150 E-mail 1T37H9320287526839284227463 CHE-130.686.112 IVA",
+            "IT37H9320287526839284227463",
+        ),
+        # The last digit split off and read as a dotless i.
+        (
+            "Biel buchhaltung@sutter. CH64 1724 1806 3538 6979 ı CHE-873.935.379",
+            "CH6417241806353869791",
+        ),
+        # A real misread (3 -> 2) fails mod-97 and is not "repaired".
+        ("CH64 1724 1806 2538 6979 ı CHE-873.935.379", None),
+        # An RF reference is no IBAN.
+        ("RF18 5390 0754 7034", None),
+    ],
+)
+def test_second_look_loose_iban(line, expected):
+    from elsinore import second_look
+
+    upper = line.upper().replace("IBAN", " ")
+    found = {c for m in second_look.IBAN_LOOSE.findall(upper) if (c := second_look._repair_cut(m))}
+    assert found == ({expected} if expected else set())
