@@ -131,3 +131,27 @@ def test_second_look_loose_iban(line, expected):
     upper = line.upper().replace("IBAN", " ")
     found = {c for m in second_look.IBAN_LOOSE.findall(upper) if (c := second_look._repair_cut(m))}
     assert found == ({expected} if expected else set())
+
+
+@pytest.mark.parametrize(
+    "printed_uid, text, footer, kept",
+    [
+        # A known vendor's UID is kept, even if the OCR text lost it.
+        ("CHE-003.709.767 MWST", "Rechnung", None, True),
+        # An unknown UID printed on the page is kept (fakes one digit off a vendor are evidence).
+        ("CHE-111.222.334", "UID CHE-111.222.334 MWST", None, True),
+        # The footer pass read it from the page image.
+        ("CHE-111.222.334", "Rechnung", "CHE-111.222.334", True),
+        # Elsinore's own number is the customer's, never the vendor's.
+        ("CHE-030.006.295", "Customer UID: CHE-030.006.295", None, False),
+        # Digits nowhere in the text: made up.
+        ("CHE-111.222.334", "Rechnung Nr. 5", None, False),
+        # Not a Swiss UID: phone numbers, foreign VAT numbers, "null".
+        ("T +41 76 215 37 48", "T +41 76 215 37 48", None, False),
+        ("IE8329912A", "VAT IE8329912A", None, False),
+        ("null", "", None, False),
+    ],
+)
+def test_clean_uid(printed_uid, text, footer, kept):
+    cleaned = extract.clean_uid({"issuer_uid": printed_uid}, text, footer)["issuer_uid"]
+    assert cleaned == (printed_uid if kept else None)

@@ -317,8 +317,9 @@ def labelled_number(raw, text):
 
 def clean_uid(raw, text, footer):
     """Only a Swiss UID that is printed counts (Gresa's review): no CHE pattern means none (a foreign
-    VAT number, an IBAN, "null"); a known vendor's UID is kept; any other UID is dropped when its
-    digits are not on the page (invented by the model)."""
+    VAT number, an IBAN, "null"); Elsinore's own number is the customer's, so none; a known
+    vendor's UID is kept; any other UID is dropped when its digits are not on the page (invented
+    by the model)."""
     from . import company
 
     value = raw.get("issuer_uid")
@@ -328,6 +329,10 @@ def clean_uid(raw, text, footer):
     if not match:
         return {**raw, "issuer_uid": None}
     digits = "".join(match.groups())
+    # Elsinore's own number (or a one-digit misread of it) is the customer's, printed on every
+    # invoice as "Customer UID" / "N° TVA client"; it is never the vendor's.
+    if sum(a != b for a, b in zip(f"CHE{digits}", uid.ELSINORE_UID)) <= 1:
+        return {**raw, "issuer_uid": None}
     if company.norm_uid(f"CHE{digits}") in company.tables()["vendor_by_uid"]:
         return raw
     page = (text or "") + "\n" + (footer or "")
