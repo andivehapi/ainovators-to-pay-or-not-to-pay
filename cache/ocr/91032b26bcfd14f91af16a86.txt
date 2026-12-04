@@ -1,0 +1,36 @@
+--- page 1 ---
+Hofer IT Solutions GmbH
+INVOICE # 2025-0001 ;
+INVOICE DATE 17.01.2025 Elsinore Research AG
+PAY BY 16.02.2025 Austrasse 39
+CUSTOMER NUMBER 21632 4052 ste
+ORDER DATE 27.12.2024 D :
+CUSTOMER VAT NO.: CHE- 295 MWST
+YOUR ORDER B-78227 E
+Invoice
+Thank you for your order. We invoice you as follows:
+TAX
+LINE CODE SERVICE Qty. RATE mare LINE TOTAL
+——
+1 HOF-926 CAD workstation licence 50 lic. 180.00 8.1% CHF 9'000.00
+TAX SUMMARY TOTAL EXCL. VAT 9000.00
+8.1% 9*000.00 729.00 ——
+AMOUNT DUE CHF 97'290.00
+Please pay within 30 days of the invoice date
+Thank you for your business.
+vID
+--- page 2 ---
+Receipt ! Payment part Account / Payable to
+; E ; CH83 1695 2459 2906 4975 7
+CH83 1695 2459 2906 4975 7 ; ID) a3 Oe 10] Hofer IT Solutions GmbH
+Hofer IT Solutions GmbH x D Arabo so: cage piene fg
+Gewerbestrasse 117 A tn SE + +3 8902 Ur
+Reterence i RE oe 4 ee RF94 5547 6245 0663
+RF94 5547 6245 0663 ; ha eh Te
+È ® ; 3V Pie a [BÈ Additional information
+Elsinore Research AG | CRETE Liste fe invoice 2025-0001
+Austrasse 39 pra hor, ant
+CH-4052 Basel ; qe aris: A li Elsinore Research AG
+0A i» avi WET Austrasse 39
+} E “MX Wet tpg CH+-1052 Basel
+CHF 97290.00 ; CHF 9729000

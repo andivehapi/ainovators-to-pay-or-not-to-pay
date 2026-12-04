@@ -1,0 +1,27 @@
+--- page 1 ---
+Golay & Junod SA T +41 (0)10 537 90 97
+Avenue des Alpes 143 Courriel admin@golay-junod.com
+® 3960 Sierre Web www.golay-junod.com
+Suisse
+TVA: CHE-609.170.930
+Date de prestation 2024-11-06 Golay & Junod SA - Avenue des Alpes 143 - 3960 Sierre
+Commande du 2024-10-10 Elsinore Research AG
+N° de livraison BL519914 Comptabilité fournisseurs
+Austrasse 39
+4052 Basel
+Suisse
+Facture
+Date de facturation 2024-11-18 Facture n° 00001
+Date d'échéance 2024-12-08
+Madame, Monsieur,
+Nous vous remercions de votre commande et vous facturons :
+Prestation Qté Prix unit. Taux Total
+PC industriel 36 pc 1000.00 81% 36'000.00
+Alimentation 24 V CC, 10A 15 pc 165.00 81% 2475.00
+Montant net 38'475.00 CHF
+TVA 8.1% sur 38'475.00 3116.48
+Total TTC 41591.48 CHF
+Paiement à 20 jours date de facture.
+Coordonnées de paiement
+N° de compte (IBAN): CH73 2308 7508 5737 9589 1
+Nous vous remercions de votre confiance.

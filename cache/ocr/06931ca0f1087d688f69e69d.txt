@@ -1,0 +1,35 @@
+--- page 1 ---
+Rodrigues & Alves Unipessoal Lda.
+Rua da Igreja, 13
+1990-207 Lisboa
+Portugal
+T +351 211 416 650
+E-mail info@rodrigues-alves.com
+W www.rodrigues-alves.com
+INVOICE NO: 0012/2024 | Eleinore Research AO
+care Austrasse 39
+4052 Basel
+Switzerland
+Lisboa, 26-06-2024
+Tax Invoice
+Thank you for your order. We invoice you as follows:
+SERVICE PERIOD 01-05-2024 - 31-05-2024 - ORDERED ON 15-06-2024
+# PARTICULARS PART NO. QTY UOM RATE AMOUNT
+1 Brass rod CuZn39Pb3, @ 20 mm ROD-725 500,00 m 17,50 EUR 8.750,00
+2 Stainless steel sheet 1.4301, 3 mm ROD-920 112,50 kg 6,80 EUR 765,00
+3 Cut to size ROD-234 1,00 flat 105,00 EUR 105,00
+4 Cut to size ROD-234 1,00 flat 105,00 EUR 105,00
+VAT SUMMARY NET AMOUNT 9.725,00
+TAX RATE BASE VAT AMOUNT VAT AMOUNT 787,73
+81% 9.725,00 787,73
+INVOICE TOTAL EUR 10.512,73
+DUE BY:16-07-2024
+BANKING
+ACCOUNT: PT50433646783337692308526
+SWIFT/BIC: HNJNPTQK
+I
+DI Re + "
+Y ie ;
+A MTA
+Para +
+ERO Fui

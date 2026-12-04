@@ -1,0 +1,65 @@
+--- page 1 ---
+Transports Fortinbras SA SEA nola
+CH-1196 Gland as
+TVA: CHE-160.320.294 TVA
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Facture
+DATE DE PRESTATION CONTACT BL N COMMANDE DU DATE D'ÉMISSION ÉCHÉANCE
+10.09.2025 R. Pittet LS-468920 04.08.2025 14.09.2025 28.09.2025
+NUMÉRO DE FACTURE
+2025-0001
+Nous vous remercions de votre commande et vous facturons
+PRIX % MONTANT
+POS. DESCRIPTION RÉF. QTÉ. UNITÉ mm TA sn.
+i Envoi de groupage TRA-114 2480 kg LIO 8.1% 4216.00
+2 Envoi de groupage TRA-114 2368 kg 1.70 8.1% 402.56
+3 Envoi de groupage TRA-114 2480 kg 1.70 8.1% 4216.00
+4 Envoi de groupage TRA-114 125 kg 1.70 8.1% 21.25
+5 Stockage par emplacement de palette et mois TRA-465 30 pces 3500 8.1% 1050.00
+6 Stockage par emplacement de palette et mors TRA-465 2 pees 35.00 8.1% 70.00
+7 Stockage par emplacement de palette et mois TRA-465 3 pces 3500 8.1% 105.00
+8 Supplément RPLP TRA-197 1 fort 6250 8.1% 62.50
+9 Supplément RPLP TRA-197 1 fort 6250 8.1% 62.50
+10 Supplément RPLP TRA-197 1 fort 6250 8.1% 62.50
+M Supplément RPLP TRA-197 1 fort 6250 8.1% 62.50
+12 Supplément RPLP TRA-197 1 fort 6250 8.1% 62.50
+13 Supplément RPLP TRA-197 1 fort 6250 8.1% 62.50
+14 Livraison express TRA-255 8 pces 3100 8.1% 248.00
+15 Livraison express TRA-255 4 pces 3100 8.1% 124.00
+--- page 2 ---
+16 Livraison express TRA-255 36 pces 3100 86.1% 1 116.00
+17 Livraison express TRA-255 8 pces 3100 8.1% 248.00
+18 Livraison express TRA-255 250 pces 3100 8.1% 7 750.00
+19 Dédouanement TRA-548 1 fort 96.00 81% 96.00
+20 Dédouanement TRA-548 1 fort 96.00 6.1% 96.00
+21 Dédouanement TRA-548 1 fort 96.00 8.1% 96.00
+22 Dédouanement TRA-548 1 fort 96.00 8.1% 96.00
+23 Dédouanement TRA-548 1 fort 96.00 8.1% 96.00
+24 Dédouanement TRA-548 1 fort 96.00 8.1% 96.00
+25 Dédouanement TRA-548 1 fort 96.00 81% 96.00
+26 Dédouanement TRA-548 1 fort 96.00 81% 96.00
+27 Dédouanement TRA-548 1 fort 96.00 81% 96.00
+ROCAPITULATIE TUA SOUS-TOTAL 20 805.81
+ba non ef és de MONTANT TVA 1685.27
+8.1% 20 805.81 1 685.27 EL
+TOTAL Fr. 22 491.08
+Meilleures salutations
+--- page 3 ---
+Récépissé ! Section paiement Compte / Payabie à
+ho: CH65 3176 3740 9215 9775 3
+CH65 3176 3740 9215 9775 3 } m we he’ ATE: DÌ rs cg ag
+Transports Fortinbras SA ÿ AMV OR LT rane ome 02
+Avenue de la Poste 52 x è LES HSE: DU CH-1196Giand
+CH-1196 Gland | 45 n n LR x
+Reterence ; A RS} 2 09 71235 95486 21700 44574 24854
+09 71235 95486 21700 44574 24854 | Me ra) LE
+
+i TE EI)
+
+; NP: LUE À! Payable par
+CH-4052 Basel 5 ? ES Lt Dn Elsinore Research AG
+
+; NAS: DE CH-4052 Basel
+CHF 2249108 i CHF 2249108

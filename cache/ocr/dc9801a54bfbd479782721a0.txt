@@ -1,0 +1,45 @@
+--- page 1 ---
+13
+ea i Austrasse 39
+ea 4052 Basel
+switzerland
+a Invoice
+90 Date of issue 17.04.2025 invoice number 0008/2025
+00 Due by 27.04.2025
+i... V Customer number 590517
+zi: # SKU Details Units
+DER 1 DOR-324 Temporary worker, electronics technician 42.50 hr 84.50 8.1% 3591 25
+es ae 95.04.2025 - Dispatch note 2632210
+Cae 2 DOR:324 Temporary worker, electronics technician 3200 hr 8450 8.1% 2704.00
+SA n S 05.04.2025 - Dispatch note 4920120
+i 3. DOR:795 Temporary worker, mechanic 32.00 hr 81.00 81% 2592.00
+He 03.04.2025 - Dispatch note 1113237
+A DOR-795 Temporary worker, mechanic 12.00 hr 8100 8.1% 972.00
+25,03.2025 - Dispatch note 2169227
+VAT RENNES Net amount CHF 9859.25
+8.1% 985925 798.60
+nce oe pa Total due CHF 10°657.85
+Dorsaz Talent Sart Telephone +41 41 676 36 34 UID/VAT: CHE-667.635.896 VAT Place of jurisdiction: Genève.
+Rue de l'industrie 20 E-mail invoices@dorsaz-talent.ch
+1202 enève Website www.dorsaz-talent.ch
+--- page 2 ---
+23
+Kind regards
+Dorsaz Talent Sart Telephone +41 41 676 36 34 UID/VAT: CHE-667.635.896 VAT Place of jurisdiction: Genève.
+Rue de l'industrie 20 E-mail invoices@dorsaz-talent.ch
+1202 enève Website www.dorsaz-talent.ch
+--- page 3 ---
+S
+D Li
+cie i CH81 3173 1164 5413 6524 3 Tr
+CH81 3173 1164 5413 6524 3 i Erre a] eee Si
+Dorsaz Talent Sarl x HE tha AE fue de indio 20 LAI
+62 32018 89082 66240 95185 59921 i boats ALI
+i fiele Luo:
+Payable by 1 Re + eek Additional information
+Elsinore Research AG | Co = n Leb Invoice 0008/2025
+{ alfine Ta LE Elsinore Research AG
+; E A TT Austrasse 39
+Currency Amount } Currency Amount
+CHF 10 657.85 i CHF 10 657.85
+oo pr

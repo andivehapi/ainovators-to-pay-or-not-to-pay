@@ -1,0 +1,56 @@
+--- page 1 ---
+Arnold RRevision AG
+Arnold RRevision Oberdorfstrasse 136
+8840 Einsiedeln
+Schweiz
+Tel. 096 964 43 82
+E-Mail rechnungen@arnold-rrevision.ch
+W www.arnold-rrevision.ch
+Arnold RRevision AG - Oberdorfstrasse 136 - $840 Einsiedeln d
+Elsinore Research AG
+z. Hd. Kreditorenbuchhaltung
+Austrasse 39
+4052 Basel
+Schweiz
+Rechnung 0011/2026
+Beleg-Nr. Rechnungsdatum Fällig am Ihre Bestellung Kontakt Periode
+0011/2026 10.02.26 20.02.26 43609/27 D. Graf 01.01.26 — 31.01.26
+Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
+Pos. Bezeichnung Code Mng. Preis MWST Summe
+1 Revisionshonorar eingeschränkte Revision ARN-657 1.00 13 000.00 / 8.1 % CHF 13 000.00
+Psch.
+2 MWST-Abrechnung Quartal ARN-341 1.00 665.00 / 8.1 % CHF 665.00
+Psch.
+Mehrwertsteuer
+__MWST Netto Steuerbetrag
+8.1% 13 665.00 1 106.87
+Total netto 13 665.00
+Steuerbetrag 1 106.87
+Total CHF 14 771.87
+Freundliche Griisse
+LLL Sean
+Arnold RRevision AG : Oberdorfstrasse 136 8840 Einsiedeln - Tel. 096 964 43 82 - E-Mail rechnungen@arnold-rrevision.ch + W wwwarnold-rrevision.ch MWST-Nr.:
+CHE-017.290.527 - Gerichtsstand ist Einsiedeln.
+--- page 2 ---
+....„......}(.-.....„..........-.......„......_....:....4_........-........__........-...-.._.___v.......-.-...„___v.....--...„.4_._„.„.-......„.__v..„.-....-....„._....-....-.
+Empfangsschein i Zahlteil Konto / Zahlbar an
+Keiko} Zalibir an CH15 2423 1161 6218 03199
+CH15 2423 1161 6218 03199 [a] .. . - T [a] Arnold RRevision AG
+Arnold RRevision AG + ILE E Oberdorfstrasse 136
+Oberdorfstrasse 136 ; = IF 4 CH-8840 Einsiedeln
+CH-8840 Einsiedeln ; TEA TL a SET 7 elerens
+Referenz ; Lu $i elt det RF23 8381 4814 2837
+RF23 8381 4814 2837 : LE i TEL
+Zanes durch ; È tr T [ic 10 5 Zusätzliche Informationen
+Elsinore Research AG ; c he ac Pee 1 Rechnung 0011/2026
+Austrasse 39 ; È pon + au a." er durch
+CH-4 | : ck Pr oe 1 urc
+052 Base : n Æ ¥ FI “ur He Elsinore Research AG
+
+: "ni o uf RATE = Austrasse39
+
+i PI ‘] CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 14 771.87 ! CHF 14 771.87
+
+Annahmestelle

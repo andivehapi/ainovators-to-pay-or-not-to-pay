@@ -32,6 +32,9 @@ build/
 # The log files of your runs
 /logs/
 
-# Model answers and results of our runs (reproducible from data/)
-/cache/
+# Model answers and run results stay local; the OCR transcripts are committed, so every
+# teammate and a rerun by the judges read exactly the same text (it takes ~25 min to redo).
+/cache/llm/
+/cache/results/
+/cache/*.csv
 /train_submission.csv

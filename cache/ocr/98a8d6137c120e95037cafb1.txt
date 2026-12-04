@@ -1,0 +1,35 @@
+--- page 1 ---
+Fratelli Ramelli SA
+Via alla Stazione 48
+6932 Breganzona
+Svizzera
+Elsinore Research AG
+Alla c.a. contabilità fornitori
+Austrasse 39
+4052 Basel
+Svizzera
+Breganzona, 2025-10-19
+Fattura 00152
+ORD-858299 2025-09-01 - 2025-09-30 T. Cattaneo
+Gentili Signori
+Vi fatturiamo le seguenti prestazioni
+Prezzo unitario
+Prestazione Quantità va ’MPonibile
+CHF CHF
+Pannello touch 10 pollici 50 485.00 / pz. 8.10 24'250
+Modulo PLC 500 300.00 / pz. 8.10 150'000
+Servomotore 1,5 kW ns
+> ore 1,5 KW 24 700.00 / pz. 8.10 16 800
+--- page 2 ---
+Prezzo unitario Imponibile
+Prestazione uantità IVA
+Q CHF CHF
+Manuale tecnico degli azionamenti 1 57.50 / pz. 2.60 57.50
+Totale netto 191'107.50
+IVA Netto Imposta Imposta 15'476.55
+7 Le Importo totale CHF 206'584.05
+2025-11-18
+Dati bancari
+FR76 5052 1558 8963 6537 3228 648
+LWDSFRIQ
+Distinti saluti

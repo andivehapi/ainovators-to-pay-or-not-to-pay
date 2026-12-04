@@ -1,0 +1,37 @@
+--- page 1 ---
+Page tof1
+T 087 885 64 96
+ie Ruchet Precision Sarl SERIE ac
+à E invoices@ruchet-precision.com
+Rue du Simplon 86 W www.ruchet-precision.com
+2016 Cortaillod
+Switzerland
+Client ID 90462 Elsinore Research AG
+Billing period 0103.2025 - 3103.2025 Accounts Payable
+9
+Handled by R. Barras Austrasse 30
+è neil 4052 Basel
+Order date 16.03.2025 Switzerland
+Issue date 24.04.2025
+Invoice no 0027/2025
+Tax Invoice 0027/2025
+We are pleased to invoice you for the following
+Item Price Tax Amount
+Item . Unit
+code ary CHF rate CHF
+— e e e e eee
+RUC-229 3D measurement report 100 LS 270.00 A 270.-
+RUC-229 3D measurement report 100 LS 270.00 A 270.-
+RUC-891 Powder coating RAL 7035 45.00 m* 38.50 A 1732.50
+RUC-891 Powder coating RAL 7035 18000 m 38.50 \ 6 930.-
+RUC-268 Black anodising 200 pc 14.00 A 28.-
+RUC-268 Black anodising 120.00 pc 14.00 A 1 680.
+RUC-234 Wire EDM 20.00 hours 110.00 A 2 200.-
+RUC-413 5-axis CNC milling 100 hours 130.00 A 130
+RUC-165 Milled aluminium part to drawing 800 pc 130.00 A 1040
+RUC-165 Milled aluminium part to drawing 400 pc 130.00 A 520
+Total excl. VAT 14 800.50
+Tax 1 198.84 Tax rate Base Tax
+810% 1480050 1198.84
+Balance due CHF 15 999.34
+23.06.2025
