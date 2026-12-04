@@ -235,3 +235,33 @@ def test_repair_uid_letters_keeps_a_valid_uid():
     assert extract.repair_uid_letters({"issuer_uid": None}, "UID:CHE-26L535.751")["issuer_uid"] == (
         "CHE-261.535.751"
     )
+
+
+def test_footer_iban_of_the_known_vendor_read_once():
+    from elsinore import second_look
+
+    extraction = extract.to_extraction({"issuer_uid": "CHE-873.935.379", "iban": None})
+    footer = ["Sutter Folien GmbH  IBAN: CH64 1724 1806 3538 6979 1  UID-Nr.: CHE-873.935.379", ""]
+    assert second_look.apply_footer(extraction, footer).payment.iban == "CH6417241806353869791"
+
+
+def test_footer_other_iban_needs_two_readings():
+    from elsinore import second_look
+
+    extraction = extract.to_extraction({"issuer_uid": "CHE-873.935.379", "iban": None})
+    once = ["IBAN: CH93 0076 2011 6238 5295 7", "nothing"]
+    assert second_look.apply_footer(extraction, once).payment.iban is None
+    twice = ["IBAN: CH93 0076 2011 6238 5295 7", "IBAN CH9300762011623852957"]
+    assert second_look.apply_footer(extraction, twice).payment.iban == "CH9300762011623852957"
+
+
+def test_footer_uid_not_taken_next_to_a_more_frequent_near_miss():
+    """A fake printed one digit off a vendor's UID, read three times, and two misreads of it into the
+    real UID: the real UID is not taken."""
+    from elsinore import second_look
+
+    extraction = extract.to_extraction({"issuer_uid": None})
+    footer = ["UID CHE-003.709.787"] * 3 + ["UID CHE-003.709.767"] * 2
+    assert second_look.apply_footer(extraction, footer).issuer.uid is None
+    clean = ["UID CHE-003.709.767"] * 2 + ["unreadable"]
+    assert second_look.apply_footer(extraction, clean).issuer.uid == "CHE-003.709.767"

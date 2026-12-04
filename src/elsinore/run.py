@@ -38,6 +38,9 @@ def process(path, model=None):
             pages = documents.render(path)
         texts = second_look.variant_texts(path, pages)
         extraction = second_look.apply(extraction, texts, results, raw)
+        if results.get("iban_valid") is not True or results.get("vendor_known") is not True:
+            footer = second_look.footer_texts(path, pages)
+            extraction = second_look.apply_footer(extraction, footer)
         results = checks.run_all(extraction, doc.get("text", ""))
     results["vat_not_added"] = arithmetic.vat_not_added(
         doc, extraction.subtotal, extraction.total, model

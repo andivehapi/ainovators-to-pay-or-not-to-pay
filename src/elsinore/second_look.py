@@ -178,6 +178,93 @@ def variant_texts(path, pages):
     return texts
 
 
+def _footer_variants(page):
+    """The bottom 28% of a page, enlarged 3x: grey, unsharp-masked, and black-and-white at 150.
+
+    Some vendors print their IBAN and UID only in a small light-grey footer line ("IBAN: CH64 1724
+    1806 3538 6979 1  UID-Nr.: CHE-873.935.379") that the page OCR and the 1.5x variants skip.
+    """
+    width, height = page.size
+    gray = ImageOps.autocontrast(
+        page.crop((0, int(height * 0.72), width, height)).convert("L"), cutoff=2
+    )
+    big = gray.resize((gray.width * 3, gray.height * 3), Image.LANCZOS)
+    yield big
+    yield big.filter(ImageFilter.UnsharpMask(3, 200, 2))
+    yield big.point(lambda v: 255 if v > 150 else 0)
+
+
+def footer_texts(path, pages):
+    """OCR texts (page modes 6 and 11) of the footer variants of every page, cached per file."""
+    key = hashlib.sha256(path.read_bytes()).hexdigest()[:24]
+    target = config.CACHE / "ocr" / f"{key}.footer.json"
+    if target.exists():
+        return json.loads(target.read_text())
+    texts = [
+        pytesseract.image_to_string(v, lang=OCR_LANGS, config=f"--psm {psm}")
+        for page in pages
+        for v in _footer_variants(page)
+        for psm in (6, 11)
+    ]
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(texts, ensure_ascii=False))
+    return texts
+
+
+def _digits_apart(a, b):
+    da, db = re.sub(r"\D", "", a), re.sub(r"\D", "", b)
+    return sum(x != y for x, y in zip(da, db)) if len(da) == len(db) else len(da)
+
+
+def apply_footer(extraction, footer):
+    """IBAN and UID from the footer texts, when the page and the variants gave none that counts.
+
+    UID: a known vendor's UID read at least twice and more often than any UID within two digits
+    of it (a fake is one digit off a real vendor's); otherwise a UID with a valid check digit read
+    at least three times. IBAN: the known vendor's own IBAN read once, or one IBAN read at least
+    twice and more often than any other. Train: Sutter Folien's doc-48a40faeba6f no longer refused,
+    no refused invoice paid, no UID or IBAN of the 163 footer-read invoices wrong because of it.
+    Test: 3 UIDs corrected (T23 and T29 confirmed on paper by Gresa, doc-a79dbd48bc1f on the
+    image), no decision changed.
+    """
+    fixed = extraction.model_copy(deep=True)
+    vendors = company.tables()["vendor_by_uid"]
+    if company.norm_uid(fixed.issuer.uid) not in vendors:
+        votes = collections.Counter()
+        for text in footer:
+            votes.update(set(uid.printed_uids(text)) | set(uid.letter_repaired_uids(text)))
+        ranked = votes.most_common()
+        chosen = None
+        for u, n in ranked:
+            if company.norm_uid(u) in vendors and n >= 2:
+                rival = max(
+                    (m for v, m in ranked if v != u and _digits_apart(u, v) <= 2), default=0
+                )
+                if n > rival:
+                    chosen = u
+                    break
+        if chosen is None:
+            chosen = next((u for u, n in ranked if n >= 3 and checks.uid_valid(u)), None)
+        if chosen:
+            fixed.issuer.uid = chosen
+    if not checks.iban_valid(fixed.payment.iban):
+        votes = collections.Counter()
+        for text in footer:
+            upper = text.upper().replace("IBAN", " ")
+            votes.update(
+                {c for m in IBAN_IN_TEXT.findall(upper) if (c := repair_iban(m))}
+                | {c for m in IBAN_LOOSE.findall(upper) if (c := _repair_cut(m))}
+            )
+        vendor = vendors.get(company.norm_uid(fixed.issuer.uid))
+        own = company.norm_iban(vendor["iban"]) if vendor and vendor.get("iban") else None
+        top = votes.most_common(2)
+        if own and votes.get(own):
+            fixed.payment.iban = own
+        elif top and top[0][1] >= 2 and (len(top) == 1 or top[0][1] > top[1][1]):
+            fixed.payment.iban = top[0][0]
+    return fixed
+
+
 def _one_digit_apart(a, b):
     """Two UIDs (CHE-ddd.ddd.ddd) whose 9 digits differ in exactly one place."""
     da, db = re.sub(r"\D", "", a), re.sub(r"\D", "", b)
