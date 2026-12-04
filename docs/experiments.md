@@ -19,7 +19,7 @@ How we measured progress, every step we kept, and every idea we measured and dro
 - **A trace per invoice.** `cache/results/train.jsonl` holds, for every invoice, the QR code, what
   Apertus read, the final fields, every check and the reasons. The review panel (`make panel`)
   shows the same next to the invoice.
-- **Kaggle only at milestones.** Seven uploads so far, one of them diagnostic. The public
+- **Kaggle only at milestones.** Nine uploads so far, one of them diagnostic. The public
   leaderboard was a sanity check, never the target.
 
 ## Steps we kept
@@ -49,7 +49,9 @@ Train 400 is the leaderboard score (extraction × balanced accuracy) on the 400 
 | 17 | `8fee78e` | Elsinore's own UID (`CHE-030.006.295`) is never the vendor's (v9) | 0.946 | 0.928 |
 | 18 | `97f804b` | Second look: one reading of a known vendor's valid UID is enough when the first pass found no UID and no variant read one a digit away | 0.952 | not uploaded |
 | 19 | `0b64c9e` | A total equal to the net needs a line that names a total (R12); UID letters repaired (`CHE-26L535.751`) | 0.955 | not uploaded |
-| 20 | `3c55e3b` | Second look reads the footer at 3x for the IBAN and UID (v11) | 0.958 | not uploaded |
+| 20 | `3c55e3b` | Second look reads the footer at 3x for the IBAN and UID (v11) | 0.958 | 0.930 |
+| 21 | `933e850` | PaddleOCR (open PP-OCRv6 models) instead of Tesseract for the text of the 540 scans, lines rebuilt from the word boxes | 0.985 | |
+| 22 | `c08f1e7` | Field repairs found on the new text, see below (v12) | 0.9999 | 0.9997 |
 
 Step 17 (v9) in detail: extraction 0.981, balanced accuracy 0.964. Of 168 invoices to pay, 158 are
 paid; of 232 to refuse, 229 are refused. Step 18 adds 2 more paid invoices (160 of 168) and
@@ -70,6 +72,83 @@ Per field on train at step 17:
 | address | 2 | 0.977 |
 | issue date | 1 | 0.930 |
 | subtotal | 1 | 0.960 |
+
+## PaddleOCR (steps 21 and 22)
+
+At step 20 most of the remaining errors were reading errors on tilted scans and phone photos: an
+amount on another line than its label, a digit misread in an IBAN or a UID, a date taken from the
+wrong column. We replaced Tesseract with PaddleOCR 3.8 and its open PP-OCRv6 medium models
+(Apache-2.0) for the text of every scan. It runs on the CPU, with no outside service, on the same
+pages as before (at most 4, rendered at 200 DPI).
+
+PaddleOCR returns words with their boxes, not lines. `elsinore.paddle_lines` builds the lines:
+
+1. it measures the tilt of the page (the median angle of the top edges of the wide boxes) and
+   removes it;
+2. it puts each word on the line whose centre lies within half a word height of its own;
+3. it keeps a value printed between the two lines of its label with that label ("DATA" /
+   "11 giugno 2025" / "EMISSIONE" becomes "DATA EMISSIONE 11 giugno 2025");
+4. it pairs a row of headings with the row of values under it, column by column
+   ("Date of issue: 2026-01-18; Pay by: 2026-01-28").
+
+The transcripts go to `cache/ocr/` in the format of the Tesseract transcripts, so the rest of the
+pipeline is unchanged. Tesseract still reads the footer and does the second look.
+
+Train 400, the share of each field the scorer counts as right:
+
+| Field | Step 20, Tesseract | Step 21, PaddleOCR text | Step 22, plus the repairs |
+|---|---|---|---|
+| IBAN | 0.990 | 0.988 | 1.000 |
+| total | 0.995 | 1.000 | 1.000 |
+| currency | 0.995 | 0.998 | 1.000 |
+| reference | 0.988 | 0.995 | 1.000 |
+| issuer name | 0.983 | 0.993 | 1.000 |
+| number | 0.995 | 0.998 | 1.000 |
+| due date | 0.963 | 0.998 | 1.000 |
+| UID | 0.973 | 1.000 | 1.000 |
+| issue date | 0.930 | 0.998 | 0.998 |
+| subtotal | 0.960 | 0.978 | 1.000 |
+| address | 0.977 | 0.998 | 1.000 |
+| **Extraction** | 0.983 | 0.995 | 0.9999 |
+| **Balanced accuracy** | 0.975 | 0.990 | 1.000 |
+| **Score** | 0.958 | 0.985 | 0.9999 |
+
+The better text alone (step 21) gave +0.027. The repairs of step 22 were each found on an error in
+the new text. Each was measured by switching it off alone in the full step 22; no repair costs a
+right train value:
+
+| Repair | What it does | Train fields it fixes |
+|---|---|---|
+| Net after its label (`labelled_net`) | The net is the one amount printed right after "Subtotal", "Total exkl. MWST", "Imponibile", ..., not a VAT base | 5 subtotals and 1 decision |
+| Number must be printed (`require_printed_number`) | An invoice number that is not in the QR code must appear in the text; Apertus once built one from the date | 1 number and 1 decision |
+| Impossible IBAN emptied (`drop_impossible_iban`) | An IBAN with the wrong length for its country, or text not shaped like an IBAN, becomes empty | 5 IBANs |
+| City with its canton (`city_with_canton`) | "1024 Ecublens VD" keeps "VD", which Apertus tends to drop | 2 addresses |
+| "S.r.I." to "S.r.l." (`repair_legal_form`) | OCR reads the l of a legal form as a capital I | 2 names |
+| RF reference over two lines (`reference.wrapped_rf`) | The end of an RF reference on the next line, kept only if the check digits pass | 2 references |
+| Postcode from the text (`zip_from_text`) | A postcode without digits is replaced by the number printed before the city | 1 address |
+| Final dot of "e.K." (`complete_abbreviation`) | A name that ends in an abbreviation with inner dots gets its final dot back when the page prints it | 1 name |
+| "I'" to "l'" (`repair_l_apostrophe`) | OCR reads the l of "l'" as a capital I; the true values hold "l'" 19 times and "I'" never | 1 address |
+| Currency from the text (`currency_from_text`) | Without a QR code, the currency is the only one the page names | 1 currency |
+| Dates (`normalize.to_date`) | "15février2026" is 15 février 2026, and "30/o1/2026" is 30/01/2026 | 1 due date |
+| Net that balances (`net_from_label`) | When net + a printed VAT amount does not give the total, a labelled amount that does | none alone: the net-after-label repair covers its cases |
+| IBAN from the page (`iban_from_page`) | An empty IBAN becomes the one valid IBAN the page prints, if it prints exactly one | none on train: no invoice left without an IBAN prints a valid one |
+| "Fr." beside an amount (`normalize.to_amount`) | "11'654.50 Fr." is 11654.50, not 1165450, and "Fr. 2,556.57" is no longer empty | none on train |
+
+The same repairs on the Tesseract text of step 20 give 0.962 instead of 0.958: most of the gain is
+the text. One error is left on train: an issue date that Apertus read as 13.09.25 where the page
+prints "DATA 17.09.25".
+
+On test (200 invoices), against v11: 108 fields and 6 decisions change, all six from not_pay to
+pay. Each traces back to a Tesseract misreading: a UID not read (the vendor looked unknown), three
+nets misread into an impossible VAT rate, a lost net line ("Total HT 4 758,75") that made the
+total look as if no VAT had been added, and an IBAN with one wrong digit. The repairs alone (step
+22 against step 21) change 7 test fields and 1 decision: an invoice with two VAT rates, refused at
+step 21 and paid by v11, is paid again. The public leaderboard went from 0.930 (v11) to 0.9997.
+
+**Cost.** On a laptop CPU (Apple M3 Pro) PaddleOCR needs about 80 seconds per scan and worker
+(median 73 s, 90 % within 127 s), and a worker grows to almost 4 GB of memory. With 18 GB, 3 workers
+were the fastest setting: 4 or 5 made the machine swap and finish later. The 540 scans took several
+hours; on a GPU this should be far faster, but we did not measure that.
 
 ## The diagnostic upload
 
@@ -123,6 +202,8 @@ Three of her suggestions we measured and did not follow:
 | Fill a missing value from the registry | Not built | The truth is what the invoice prints; a missing value must stay missing |
 | Invoice number from a label ("Invoice no.", "Rechnungs-Nr."), replacing what Apertus read | 0.9372 to 0.9363 | It overwrote 3 correct numbers with a reference or a misread; its due-date and total parts changed nothing on train |
 | Step 18 without its guards: one reading of a known valid UID always enough | Same train score | Unsafe: when the page shows a fake UID one digit off, one variant could misread that digit and land on the real vendor's UID. Kept only where the first pass found no UID and no variant read a UID one digit away |
+| The issue date after an issue-date label always wins over Apertus's (step 22) | 0 fixed, 5 broken on train | On 5 invoices the label search took a neighbouring date |
+| 4 or 5 PaddleOCR workers instead of 3 | Slower | Each worker grows to almost 4 GB; the laptop swapped |
 
 ## Reproducibility check
 
@@ -134,6 +215,4 @@ On 4 December we cloned `88abe3c` fresh and ran it with fresh Apertus calls (emp
 
 ## Open ideas, not measured
 
-- A subtotal label fallback ("Zwischensumme", "Totale netto", "Imponibile", "Net total").
-- More issue-date labels ("Fakturadatum", "Place, dd.mm.yy").
 - A currency fallback when it is empty, and Italian month names in dates.

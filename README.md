@@ -11,11 +11,11 @@ The submission must comply with the [HackApertus T&C](https://hackapertus.ch/ter
 
 ## AInovators: how to reproduce our submission
 
-**Pipeline** (`src/elsinore/`): PDF → its text layer, or Tesseract OCR of every page (plus a footer
-pass and a second look for failing IBANs/UIDs) → the payment QR code (zxing-cpp) → **Apertus v1.5 70B**
-(Keera gateway) copies the fields as printed → code converts and checks them (QR values, check
-digits, Elsinore's records) → `pay` / `not_pay` by the rules in `src/elsinore/decide.py`, each with
-its reason.
+**Pipeline** (`src/elsinore/`): PDF → its text layer, or PaddleOCR (open PP-OCRv6 models) of every
+page of a scan, with Tesseract for a footer pass and a second look at failing IBANs/UIDs → the
+payment QR code (zxing-cpp) → **Apertus v1.5 70B** (Keera gateway) copies the fields as printed →
+code converts and checks them (QR values, check digits, Elsinore's records) → `pay` / `not_pay` by
+the rules in `src/elsinore/decide.py`, each with its reason.
 
 **Requirements:** `make`, `curl`, [uv](https://docs.astral.sh/uv/) (installed by `make install`),
 and Tesseract 5 with German, French, Italian and English:
@@ -25,8 +25,18 @@ and Tesseract 5 with German, French, Italian and English:
 | Debian, Ubuntu | `sudo apt install tesseract-ocr tesseract-ocr-deu tesseract-ocr-fra tesseract-ocr-ita` |
 | macOS | `brew install tesseract`, then put `deu`, `fra`, `ita` from [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast) into `$(brew --prefix)/share/tessdata` |
 
-The OCR results of all 600 invoices are committed in `cache/ocr/`, so a rerun reads exactly our text
-and Tesseract only runs for invoices that are not there.
+The OCR results are committed: `cache/ocr/` holds the transcript of each of the 540 scans and the
+Tesseract readings of the footer pass and the second look, and `cache/paddle/` holds PaddleOCR's raw
+word boxes. A rerun therefore reads exactly our text. For a scan without a transcript the pipeline
+falls back to Tesseract, so run `make ocr-paddle` first for new scans.
+
+**PaddleOCR for new scans** (optional, not needed for the competition data): `make ocr-paddle` OCRs
+every scan in `data/train` and `data/test` that has no result in `cache/paddle/` yet. PaddlePaddle has
+no wheels for Python 3.14, so uv runs it in its own Python 3.12 environment (PaddlePaddle 3.3.1,
+PaddleOCR 3.8.0, see `ocr/requirements.txt`); the models are downloaded on first use. On a laptop CPU
+(Apple M3 Pro) a scan takes about 80 seconds per worker, and each worker needs up to 4 GB of memory,
+so 3 workers fit in 18 GB. `make transcripts` rebuilds the transcripts from the stored word boxes in
+seconds.
 
 **Steps:**
 
