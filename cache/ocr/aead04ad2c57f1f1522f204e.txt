@@ -2,10 +2,9 @@
 Seite 1 von 1
 Engineering Muller S.à r.l. Tel +352 64 00 80-7
 E-Mail verkauf@engineering-muller.com
-16, Rue de la Montagne ; .
-2163 Luxemburg Internet www.engineering-muller.com
-tre MwsSt.-Nr. LU58244731
-5 RCS Luxemburg B793132
+EM 2163 Luxemburg 16, Rue de la Montagne Internet www.engineering-muller.com
+MwSt.-Nr. LU58244731
+Luxemburg RCS Luxemburg B793132
 UID: CHE-763.298.240
 Elsinore Research AG
 Buchhaltung
@@ -14,20 +13,19 @@ Austrasse 39
 Schweiz
 UID Kunde: CHE-030.006.295
 Faktura
-Datum: 15/08/2025 Rechnung Nr.: 0002/2025
+Datum: 15/08/2025 RechnungNr.: 0002/2025
 Fälligkeit: 14/09/2025
-Sachbearbeiter S. Reuter - Periode 01/07/2025 — 31/07/2025 - Lieferschein-Nr. BL262806
+Sachbearbeiter S. Reuter·Periode 01/07/2025 - 31/07/2025·Lieferschein-Nr. BL262806
 Position Artikel Leistung Anz. Einzelpreis Gesamtpreis
 1 ENG-429 Datenanalyse Junior Consultant 6 125,00 / Std 750,00
-USt-Übersicht Summe netto 750,00 €
-Steuersatz Bemessungsgrundlage __USt. USt. 60,75
-8,1% 750,00 60,75 ——
-È RENE: Rechnungsbetrag 810,75 €
+USt.-Übersicht Summe netto 750,00 €
+Steuersatz Bemessungsgrundlage USt. USt. 60,75
+8,1% 750,00 60,75
+Rechnungsbetrag 810,75 €
 Kontoverbindung
 Kontonummer (IBAN): LU58 4826 7340 7974 9107
 SWIFT: IJVFLURR
-RA a Bequem bezahlen per
-reed ao Banking-App
-Res
+Bequem bezahlen per
+Banking-App
 Sitz: Luxembourg
 Gesellschaftskapital: 31 000 €

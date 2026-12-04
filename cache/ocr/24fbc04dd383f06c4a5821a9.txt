@@ -1,26 +1,29 @@
 --- page 1 ---
-Kartonagen Tösstal AG
-Unterdorfstrasse 91
+Seite 1/1
+Kartonagen Tösstal AG Telefon +41 (0)20 781 79 82
+E office@kartonagen-toesstal.ch
+Unterdorfstrasse 91 www.kartonagen-toesstal.ch
 8404 Winterthur
 Schweiz
-MWST-N CHE-890.808.836 MWST
-Leistungsdatun 21. Juni 2025
+MWST-Nr.:CHE-890.808.836 MWST
+Leistungsdatum: 21.Juni 2025 Kartonagen Tösstal AG-Unterdorfstrasse 91-8404 Winterthur
 Elsinore Research AG
 Austrasse 39
-4052 Base!
+4052 Basel
 Schweiz
 Faktura 00028
-Belegdatum 23. Juni 2025 Zahibar bis 7. juli 2025
+Belegdatum: 23. Juni 2025 Zahlbar bis: 7. Juli 2025
 Sehr geehrte Damen und Herren
-Besten Dank für Ihren Auftrag Wir verrechnen ihnen
-- € Einzelpreis Summe
-Nr. Leistung Artikelnummer Anzahl Steuersatz
-CHF CHF
-| Klebeband PP braun, 36 KAR-169 50 45.50 / 8.1 2275.00
-Rollen Stuck
+Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
+Einzelpreis Summe
+Nr. Leistung Artikelnummer Anzahl CHF Steuersatz CHF
+1 Klebeband PP braun, 36 KAR-169 50 45.50/ 8.1% 2275.00
+Rollen Stück
+MWST-Zusammenstellung
 Steuersatz Basis Steuerbetrag
-8.1% 2275.0 18428
+8.1% 2275.00 184.28
 Total netto 2275.00
 Steuerbetrag 184.28
 Rechnungsbetrag CHF 2459.28
-Zahibar innert 14 Tagen netto
+Zahlbar innert 14 Tagen netto.
+Gerichtsstand ist Winterthur.

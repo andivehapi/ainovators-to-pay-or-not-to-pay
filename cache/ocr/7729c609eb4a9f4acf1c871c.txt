@@ -1,10 +1,9 @@
 --- page 1 ---
-12
-Telefono 052 495 49 84
-Fontana Sagl E-mail ufficio@fontana.ch
-F = roy 8 www.fontana.ch
+1/2
+Fontana Sagl E-mail ufficio@fontana.ch Telefono 052 495 49 84
+F 6780 Airolo Via al Fiume 8 www.fontana.ch
 Svizzera
-Fontana Sag! - Via al Flume 8 - 6780 Airolo
+Fontana Sagl·Via al Fiume 8·6780 Airolo
 Elsinore Research AG
 Ufficio contabilità
 Austrasse 39
@@ -15,39 +14,54 @@ Fattura 00069
 Scadenza pagamento 24 agosto 2025
 Gentili Signori,
 Vi fatturiamo le seguenti prestazioni:
-Periodo di riferimento 1 giugno 2025 — 30 giugno 2025 - Codice cliente D227171 - Pratica gestita da T. Solari - DDT n.
+Periodo di riferimento 1 giugno 2025 - 30 giugno 2025· Codice cliente D227171 · Pratica gestita da T. Solari· DDT n.
 36330-2
 Descrizione Quantità Prezzo un. CHF IVA Importo CHF
-7 nee orto C
 Sdoganamento 1 a corpo 53.50 8.1% 53.50
 FON-124
-Sdoganamento 1 a corpo 53.50 8.1% 53.50
-Sdoganamento 1 a corpo 53.50 8.1% 53.50
-FON-124
+29 giugno 2025·DDT n. 36767-8
 Sdoganamento 1 a corpo 53.50 8.1% 53.50
 FON-124
+5 luglio 2025· DDT n. 52933-9
 Sdoganamento 1 a corpo 53.50 8.1% 53.50
 FON-124
-Trasporto pallet 500 pz 69.50 8.1% 34750 .-
-Trasporto pallet 1 pz 69.58 8.1% 69.50
+1 luglio 2025· DDT n. 31055-9
+Sdoganamento 1 a corpo 53.50 8.1% 53.50
+FON-124
+2 luglio 2025· DDT n. 16090-3
+Sdoganamento 1 a corpo 53.50 8.1% 53.50
+FON-124
+30 giugno 2025· DDT n. 56403-8
+Trasporto pallet 500 pz 69.50 8.1% 34750.-
 FON-152
-Trasporto pallet 48 pz 69.50 8.1% 3336 .-
-Trasporto pallet 2 pz 69.58 8.1% 139.-
+7 luglio 2025 · DDT n. 90845-1
+Trasporto pallet 1 pz 69.50 8.1% 69.50
 FON-152
+28 giugno 2025 · DDT n. 73219-0
+Trasporto pallet 48 pz 69.50 8.1% 3336.-
+FON-152
+6 luglio 2025· DDT n. 55041-2
+Trasporto pallet 2 pz 69.50 8.1% 139.-
+FON-152
+30 giugno 2025 · DDT n. 86695-5
+Fontana Sagl·Via al Fiume 8·6780 Airolo·Telefono 052 495 49 84·E-mail ufficio@fontana.ch·www.fontana.ch·IDI/IVA:
+CHE-794.515.516 IVA·Foro competente: Airolo.
 --- page 2 ---
 2/2
 Descrizione Quantità Prezzo un. CHF IVA Importo CHF
 Trasporto pallet 2 pz 69.50 8.1% 139.-
 FON-152
-1 luglio 2025: DDT n. 86018 5
+1 luglio 2025·DDT n. 86018-5
 Trasporto pallet 2 pz 69.50 8.1% 139.-
 FON-152
-9 luglio 2025 - DDT n. 74042-3
+9 luglio 2025· DDT n. 74042-3
 Riepilogo IVA Imponibile 38840.-
 IVA Netto Importo IVA Importo IVA 3146.04
-8.1% 38840.- 3146.04 ——
+8.1% 38840.- 3146.04
 Totale da pagare CHF 41986.04
 Coordinate bancarie
-IBAN: CH5113803295841607489
-Causale: RF93 3719 4236 2221
+IBAN:CH5113803295841607489
+Causale:RF93 3719 4236 2221
 Ringraziando per la fiducia, porgiamo distinti saluti.
+Fontana Sagl·Via al Fiume 8·6780 Airolo·Telefono 052 495 49 84·E-mail ufficio@fontana.ch·www.fontana.ch·IDI/IVA:
+CHE-794.515.516 IVA·Foro competente: Airolo.

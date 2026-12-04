@@ -1,11 +1,11 @@
 --- page 1 ---
-° sla a+ 29412
-Beffa & Nessi SA Telephone #1 99 122 94 1
+Beffa & Nessi SA Telephone +41 99 122 94 12
 Email sales@beffa-nessi.ch
 Via ai Ronchi 43 Website www.beffa-nessi.ch
 6963 Pregassona
 Switzerland
 UID/VAT: CHE-392.800.406 VAT
+Beffa & Nessi SA · Via ai Ronchi 43 - 6963 Pregassona
 Elsinore Research AG
 Austrasse 39
 4052 Basel
@@ -13,49 +13,42 @@ Switzerland
 YOUR VAT NO.: CHE-030.006.295 VAT
 Pregassona, 21.09.2025
 Invoice 0065/2025
-YOUR ORDER CUSTOMER NUMBER CONTACT PAY BY
-23160/30 D157935 W. Solari 20.11.2025
+YOUR ORDER: 23160/30; CUSTOMER NUMBER: D157935; CONTACT: W. Solari; PAY BY: 20.11.2025
 Thank you for your order. We invoice you as follows:
-Brown PP packing tape, 36 rolls 4 45.50 / ea 8.1% 182.00
-Double-wall folding box 600 x 400 x 400 500 2.50 / ea 8.1% 1250.00
+ITEM QUANTITY RATE FR. VAT % LINE TOTAL FR.
+Brown PP packing tape, 36 rolls 4 45.50/ea 8.1% 182.00
+BEF-765
+Double-wall folding box 600 × 400 × 400 500 2.50/ea 8.1% 1250.00
 mm
-Seaworthy wooden crate 8 16000/ea 8.1% 1280.00
-VCI anti-corrosion bags, pack of 250 3 18000/ea 8.1% 540.00
-New EPAL euro pallet 120 18.50 / ea 8.1% 2220.00
+BEF-967
+Seaworthy wooden crate 160.00/ea 8.1% 1280.00
+BEF-796
+VCI anti-corrosion bags, pack of 250 3 180.00/ea 8.1% 540.00
+BEF-526
+New EPAL euro pallet 120 18.50/ea 8.1% 2220.00
+BEF-153
 TAX SUMMARY SUBTOTAL 5472.00
 VAT % NET AMOUNT VAT AMOUNT VAT AMOUNT 443.23
-B.1% 54720 443.23
-4 4 4 nn
+8.1% 5472.00 443.23
 AMOUNT DUE Fr. 5915.23
 Kind regards
+Place of jurisdiction: Pregassona.
 --- page 2 ---
-de “
-Receipt Payment part Account / Payabie to
+Receipt Payment part Account / Payable to
 CH72 3125 5012 0901 2398 9
-
-Account! Payable to Betta & Nessi SA
-
-CH72 3125 5012 0901 2398 9 OFS, k" fato. 40} Via al Ronchi 43
-
-Befla & Nessi SA LUE or 1! potra S
-
-Via ai Ronchi 43 x Lo < ee as CH-6963 Pregassona
-
-CH-6963 Pregassona 4 Priest DA AR v Reterence
-
-Reference D En A Er <5 05 81377 58834 45183 38231 78317
-05 81377 58834 45183 38231 78317 CA “a x LES
-
-Re O: ti | He CL Additional information
-Elsinore Research AG 3. Tar TE CAES — invoice 0065; 2025
-Austrasse 39 LAN RE A Er
-
-CH-4052 Basel : Athy Payable by
-
-«Jar aT? 4 My a Elsinore Research AG
-% L CA » H—
-.. telo" ® Vo Austrasse 39
-ID PAT ee CH-4052 Basel
+Account / Payable to Beffa & Nessi SA
+CH72 3125 5012 0901 2398 9 Via ai Ronchi 43
+Beffa & Nessi SA CH-6963 Pregassona
+Via ai Ronchi 43
+CH-6963 Pregassona Reference
+Reference 05 81377 58834 45183 38231 78317
+05 81377 58834 45183 38231 78317
+Payable by Additional information
+Elsinore Research AG Invoice 0065/2025
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 591523 : CHF 591523
-Acceptance Pont :
+CHF 5 915.23 CHF 5 915.23
+Acceptance point

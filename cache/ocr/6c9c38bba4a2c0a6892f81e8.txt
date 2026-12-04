@@ -4,98 +4,95 @@ Almeida Connect Unipessoal Lda.
 Rua da Zona Industrial, 70
 3000-150 Coimbra
 Portugal
-T 235 767771
-E-mail accounts@almeida-connect pt
-Web www. almeida-connect pt
+T235767771
+E-mailaccounts@almeida-connect.pt
+Web www.almeida-connect.pt
 Elsinore Research AG
 Finance Department
 Austrasse 39
 4052 Basel
 Switzerland
 Invoice
-Issue date | Document no. Date of supply
+Issue date Document no. Date of supply
 5 April 2025 00001 4 April 2025
-# Item Quantity UoM Rate€ VAT Linetotal€
-1 Site-to-site VPN 1 month(s) 220.00 81% 220.00
+# Item Quantity UoM Rate € VAT Line total €
+1 Site-to-site VPN 1 month(s) 220.00 8.1% 220.00
 ALM-395
-"27 March 2025 Delivery no. BL774390 : è E :
-2 Site-to-site VPN 6 month(s) 220.00 81% 1,320.00
+27 March 2025 · Delivery no. BL774390
+2 Site-to-site VPN 6 month(s) 220.00 8.1% 1,320.00
 ALM-395
-23 March 2025 Delivery no BL375362 a
-3 Site-to-site VPN 12 month(s) 220.00 81% 2,640.00
+23 March 2025 · Delivery no. BL375362
+3 Site-to-site VPN 12 month(s) 220.00 8.1% 2,640.00
 ALM-395
-31 March 2025 - Delivery no. BL205147 ;
-4 Site-to-site VPN 6 month(s) 220.00 81% 1,320.00
+31 March 2025 · Delivery no. BL205147
+4 Site-to-site VPN 6 month(s) 220.00 8.1% 1,320.00
 ALM-395
-29 March 2025 Delivery no. BL774717
-5 10 Gbit/s fibre internet 1 month(s) 395.00 81% 395.00
+29 March 2025 · Delivery no. BL774717
+5 10 Gbit/s fibre internet 1 month(s) 395.008.1% 395.00
 ALM-650
-2 April 2025 - Delivery no BL706502
-6 10 Gbit/s fibre internet 1 month(s) 395.00 81% 395.00
+2 April 2025 · Delivery no. BL706502
+6 10 Gbit/s fibre internet 1 month(s) 395.008.1% 395.00
 ALM-650
-31 March 2025 - Delivery no. BL723349 i î
-7 10 Gbit/s fibre internet 1 month(s) 395.00 81% 395.00
+31 March 2025 · Delivery no. BL723342
+7 10 Gbit/s fibre internet 1 month(s) 395.00 8.1% 395.00
 ALM-650
-24 March 2025 Delivery no. BL352616 i
-ro, Zoo) TISANA CEE REY DERE
-Almeida Connect Unipessoal Lda. T235 767771 Swiss VAT No. CHE-621.442.370 NIPC PT236531948
-Rua da Zona Industrial, 70 E-mail accounts@almeida-connect pt Share capital EUR 50,000
-3000-150 Coimbra Web www.almeida-connect pt Registered office Coimbra
+24 March 2025 · Delivery no. BL352616
+Almeida Connect Unipessoal Lda. T 235 767 771 Swiss VAT No.: CHE-621.442.370 NIPC PT236531948
+Rua da Zona Industrial, 70 E-mail accounts@almeida-connect.pt Share capital EUR 50,000
+3000-150 Coimbra Web www.almeida-connect.pt Registered office: Coimbra
 --- page 2 ---
 Page 2/3
-# Item Quantity UoM Rate€ VAT Linetotal€
-8 Activation fee 1 flat 50.00 81% 50.00
+# Item Quantity UoM Rate € VAT Line total €
+8 Activation fee 1 flat 50.00 8.1% 50.00
 ALM-301
-30 March 2025 - Delivery no. BL247261 ;
-9 Activation fee 1 flat 50.00 81% 50.00
+30 March 2025 · Delivery no. BL247261
+9 Activation fee 1 flat 50.00 8.1% 50.00
 ALM-301
-10 Activation fee 1 flat 50.00 81% 50.00
+31 March 2025 · Delivery no. BL732356
+10 Activation fee 1 flat 50.00 8.1% 50.00
 ALM-301
-29 March 2025 - Delivery no BL981182
-n Activation fee 1 flat 50.00 81% 50.00
+29 March 2025· Delivery no. BL981182
+11 Activation fee 1 flat 50.00 8.1% 50.00
 ALM-301
-31 March 2025 Delivery no. BL365827
-12 Activation fee 1 flat 50.00 81% 50.00
+31 March 2025 · Delivery no. BL365827
+12 Activation fee 1 flat 50.00 8.1% 50.00
 ALM-301
-31 March 2025 - Delivery no. BL387041 3 RIO
-13 Activation fee 1 fiat 50.00 81% 50.00
+31 March 2025 · Delivery no. BL387041
+13 Activation fee 1 flat 50.00 8.1% 50.00
 ALM-301
-24 March 2025 - Delivery no. BL459077 Cu ®
-14 Activation fee 1 flat 50.00 81% 50.00
+24 March 2025 · Delivery no. BL459077
+14 Activation fee 1 flat 50.00 8.1% 50.00
 ALM-301
-30 March 2025 - Delivery no. BL155872 : acne
-15 EU roaming charges 1 flat 99.50 81% 99.50
+30 March 2025 · Delivery no. BL155872
+15 EU roaming charges 1 flat 99.50 8.1% 99.50
 ALM-618
-2 April 2025 - Delivery no. BL187398 S SO
-16 EU roaming charges 1 fiat 99.50 81% 99.50
+2 April 2025 · Delivery no. BL187398
+16 EU roaming charges 1 flat 99.50 8.1% 99.50
 ALM-618
-24 March 2025 - Delivery no. BL919866 — CR ne RER
-17 EU roaming charges 1 flat 99.50 81% 99.50
+24 March 2025 · Delivery no. BL919866
+17 EU roaming charges 1 flat 99.50 8.1% 99.50
 ALM-618
-_ 24 March 2025 - Delivery no. BL927678 BUE e 2 Sain tas A e
-18 EU roaming charges 1 flat 99.50 81% 99.50
+24 March 2025 · Delivery no. BL927678
+18 EU roaming charges 1 flat 99.50 8.1% 99.50
 ALM-618
-26 March 2025 - Delivery no. BL309448 — ae ee sae
+26 March 2025 · Delivery no. BL309448
 Tax summary
-_VAT_Netamount VAT
-81% __ 7,433.00 282.45
+VAT Net amount VAT
+8.1% 7,433.00 282.45
 Total before VAT 7,433.00
 VAT 282.45
-Balance due 8,035.07 €
-Rua da Zona Industrial, 70 E-mail accounts@almeida-connect.pt Share capital EUR 50,000
+Balance due 8,035.07€
+Almeida Connect Unipessoal Lda. T 235 767 771 SwissVAT No.: CHE-621.442.370 NIPC PT236531948
+Rua da Zona Industrial, 70 E-mailaccounts@almeida-connect.pt Share capital EUR 50,000
 3000-150 Coimbra Web www.almeida-connect.pt Registered office: Coimbra
 --- page 3 ---
 Page 3/3
 Payment due: 5 May 2025
 Bank details
 IBAN: PT50 8825 5468 9699 2357 4526 7
-SWIFT/BIC: FLUJPTWE
-tr er de
-ie i Sconto pay
-i B «\Iﬁ se
-n° (
-[el SE
+SWIFT/BIC:FLUJPTWE
+Scan to pay
 Kind regards
-Almeida Connect Unipessoal Lda. T235 767771 Swiss VAT No.: CHE-621 442.370 NIPC PT236531948
-Rua da Zona Industrial, 70 E-mail accounts@almeida-connect pt Share capital EUR 50,000
-3000-150 Coimbra Web www.almeida-connect pt Registered office: Coimbra
+Almeida Connect Unipessoal Lda. T 235 767 771 Swiss VAT No.: CHE-621.442.370 NIPC PT236531948
+Rua da Zona Industrial, 70 E-mail accounts@almeida-connect.pt Share capital EUR 50,000
+3000-150 Coimbra Web www.almeida-connect.pt Registered office: Coimbra

@@ -1,7 +1,7 @@
 --- page 1 ---
-siesta: Gruyére Equipment SA
-E invoices@gruyere-equipment.ch Rue du Village 116 ©
-Web www.gruyere-equipment.ch 1630 Bulle
+Tel.+41 30 372 00 34 Gruyère Equipment SA
+Einvoices@gruyere-equipment.ch
+Web www.gruyere-equipment.ch Rue du Village 116 1630 Bulle GE
 Switzerland
 UID/VAT: CHE-353.619.903 VAT
 Elsinore Research AG
@@ -9,58 +9,58 @@ Accounts Payable
 Austrasse 39
 4052 Basel
 Switzerland
-Bulle, 2025-01-09
+Bulle,2025-01-09
 Invoice
 Payment due 2025-01-23 Invoice number 2025-0001
-Dear Siror Madam,
-Delivery note 94465-9 - Service period 2024-12-01 - 2024-12-31
-Line Description Peut Quantity Unit pil pe
-1 HSS-Co twist drill @ 8.5 mm GRU-981 48 ea 12.00 A 576-
-2025-01-05 - Delivery note 57302-9
-2 HSS-Co twist drill @ 8.5 mm GRU-981 2 ea 12.00 A 24-
-2025-01-04 - Delivery note 77525-7
-3 Hex bolt M10 x40, 8.8 zinc-plated, pack of 100 GRU-211 10 ea 17.50 A 175-
-2024-12-26 - Delivery note 57544-3
-4 Hex bolt M10 x 40, 8.8 zinc-plated, pack of 100 GRU-211 1 ea 17.50 A 17.50
-2024-12-28 - Delivery note 21154-9
+DearSirorMadam,
+Delivery note 94465-9· Service period 2024-12-01 - 2024-12-31
+Line Description Product Quantity Unit Price Tax Total
+code CHF rate CHF
+1 HSS-Co twist drill Ø 8.5 mm GRU-981 48 ea 12.00 A 576.-
+2025-01-05· Delivery note 57302-9
+2 HSS-Co twist drill Ø 8.5 mm GRU-981 2 ea 12.00 A 24.-
+2025-01-04 · Delivery note 77525-7
+3 Hex bolt M10 x 40, 8.8 zinc-plated, pack of 100 GRU-211 10 ea 17.50 A 175.-
+2024-12-26· Delivery note 57544-3
+4 Hex bolt M10 x 40, 8.8 zinc-plated, pack of 100 GRU-211 ea 17.50 A 17.50
+2024-12-28·Delivery note 21154-9
 5 Torque wrench 20-100 Nm GRU-383 1 ea 140.00 A 140.-
-2024-12-26 Delivery note 67171-5
+2024-12-26· Delivery note 67171-5
 6 Torque wrench 20-100 Nm GRU-383 10 ea 140.00 A 1'400.-
-2025-01-02 - Delivery note 38382-1
+2025-01-02· Delivery note 38382-1
 7 Torque wrench 20-100 Nm GRU-383 24 ea 140.00 A 3'360.-
-2024-12-27 - Delivery note 55924-6
+2024-12-27·Delivery note 55924-6
 8 125 mm inox cutting discs, pack of 25 GRU-933 5 ea 48.00 A 240.-
-2024-12-30 - Delivery note 68603-0
-9 Cut-resistant gloves, pair GRU-114 5 ea 11.00 A 55.-
-2025-01-05 - Delivery note 92522-6
-10 Cut-resistant gloves, pair GRU-114 12 ea 11.00 A 132-
-2024-12-29 Delivery note 67258-8
+2024-12-30 · Delivery note 68603-0
+9 Cut-resistant gloves, pair GRU-114 5 11.00 A 55.-
+2025-01-05 · Delivery note 92522-6
+10 Cut-resistant gloves, pair GRU-114 12 ea 11.00 A 132.-
+2024-12-29 · Delivery note 67258-8
 11 Cut-resistant gloves, pair GRU-114 5 ea 11.00 A 55.-
-2024-12-29 Delivery note 69111-3
-A=VAT81%
+2024-12-29· Delivery note 69111-3
+A=VAT8.1%
 --- page 2 ---
-VAT branldoum Nettotal 6'174.50
-Taxrate Taxable amount VAT VAT 500.13
-81% 6174.50 500.13 ——
-Total CHF 6'674.63
-Net 14 days
+VAT breakdown Net total 6'174.50
+Tax rate Taxable amount VAT VAT 500.13
+8.1% 6'174.50 500.13
+Total CHF6'674.63
+Net14 days
 Receipt Payment part Account / Payable to
-; CH44 3049 0559 6808 0663 3
-Pag E ; Gruyère Equipment SA
-CH44 3049 0559 6808 0663 3 : w 1 ‘ike. a
-Gruyére Equipment SA Xx Ok ” Ls va Bs res [n] nee as
-cengia) bi 116 f L"-' BR ree Ù # “a, i ulle
-- ulle : = ELLE: Dr
-: "= = Ele ot tot ml Reference
-Reference ; '*"l"a." n er 35 83830 04654 99761 74245 40146
-35 83830 04654 99761 74245 40146 ; 3F} Hat
-Payabıl ; COR à ; t: we O's Additional information
-yable by ! m n aaı r =
-Elsinore Research AG ; _._ wil’ ares let Invoice 2025-0001
-A ; lie N "ug
-: pa Fu, Dia Æ ae Elsinore Research AG
-; Pro FOoLE a CE Austrasse 39
-i ee a ey CH-4052 Basel
+Account / Payable to CH44 3049 0559 6808 0663 3
+CH44 3049 0559 6808 0663 3 Gruyère Equipment SA
+Gruyère Equipment SA Rue du Village 116
+Rue du Village 116 CH-1630 Bulle
+CH-1630 Bulle
+Reference
+Reference 35 83830 04654 99761 74245 40146
+35 83830 04654 99761 74245 40146
+Payable by Additional information
+Elsinore Research AG Invoice 2025-0001
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 6 674.63 ! CHF 6 674.63
-Acceptance point :
+CHF 6 674.63 CHF 6 674.63
+Acceptance point

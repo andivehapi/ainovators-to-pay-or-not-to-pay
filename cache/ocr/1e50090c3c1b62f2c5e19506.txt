@@ -1,50 +1,48 @@
 --- page 1 ---
-Pag. 1/2
+Pag.1/2
 Bianchi & Zanetti SA
->. Via San Gottardo 138
+Via San Gottardo 138
 6807 Taverne
 Svizzera
-+41 (0)11 876 2495 E ufficio@bianchi-zanetti.com Web www.bianchi-zanetti.com
-B
+T +41 (0)11 876 24 95 E ufficio@bianchi-zanetti.com Web www.bianchi-zanetti.com
 Elsinore Research AG
 Austrasse 39
 4052 Basel
 Svizzera
 N. IVA cliente: CHE-030.006.295
 Fattura
-Num. fattura 00015 - Data documento 19 settembre 2025 - Scadenza pagamento 9 ottobre 2025
-Periodo fatturato 1 agosto 2025 - 31 agosto 2025 - Rif. ordine 563833 - Contatto R. Respini
-i È Prezzo Aliquota Importo
-Codice Prestazione Q.tà UM diano Be IVA Fr.
-ee n ‘| n |’ cz
+Num. fattura 00015 · Data documento 19 settembre 2025 · Scadenza pagamento 9 ottobre 2025
+Periodo fatturato 1 agosto 2025 - 31 agosto 2025 · Rif. ordine 563833 · Contatto R. Respini
+Prezzo Aliquota Importo
+Codice Prestazione Q.tà UM unitario Fr. IVA Fr.
 BIA-400 Servomotore 1,5 kW 1 pezzi 715.00 8.1% 715.00
 BIA-494 Pannello touch 10 pollici 2 pezzi 970.00 8.1% 1940.00
-BIA-789 Cavo di comando 5 x 1,5 mm? 6 ml 3.35 8.1% 20.10
+BIA-789 Cavo di comando 5 x 1,5 mm² 6 ml 3.35 8.1% 20.10
 BIA-137 Lettore di codici a barre 2 pezzi 325.00 8.1% 650.00
 BIA-117 Sensore di prossimità induttivo 60 pezzi 85.50 8.1% 5130.00
 Totale escl. IVA 8455.10
 IVA 8.1% su 8455.10 684.86
 Totale IVA incl. Fr. 9139.96
-ae
+Bianchi & Zanetti SA T +41 (0)11 876 24 95 Foro competente: Taverne.
+Via San Gottardo 138 E ufficio@bianchi-zanetti.com
+6807 Taverne Web www.bianchi-zanetti.com
 --- page 2 ---
-ricadere e SRI
 Ricevuta Sezione pagamento Conto / Pagabile a
-CHS1 3015 1131 2650 8873 4
-r ; Bianchi & Zanetti SA
-CH51 3015 1131 2650 8873 4 4 se LP ar A
-Bianchi & Zanetti SA $ [a] Lo à ate: [a] “ = Gottardo 138
-Via San Gottardo 138 * LES Ags GE ah ir E  CH-6807 Taverne
-CH-6807 Taverne : ooo Ti ie de. à
-: Ida: Y Riferimento
-Riferimento > pit Ar f i 00 13777 21021 83155 61803 11172
-00 13777 21021 83155 61803 11172 Hi Pr 4 Le
-Pagabile da o nr; el " cr 3 Informazioni supplementari
-Elsinore Research AG reas RT ete ls Ps Fattura 00015
-Austrasse 39 | n 1 nd i
-CH-4052 Basel i Naz HS hu pn de
-; ped. — =" ue Elsinore Research AG
-: att ha of: no! Austrasse 39
-; [a]: eed ele CH-4052 Basel
+CH51 3015 1131 2650 8873 4
+Conto / Pagabile a
+CH51 3015 1131 2650 8873 4 Bianchi & Zanetti SA
+Bianchi & Zanetti SA Via San Gottardo 138
+Via San Gottardo 138 CH-6807 Taverne
+CH-6807 Taverne Riferimento
+Riferimento 00 13777 21021 83155 61803 11172
+00 13777 21021 83155 61803 11172
+Pagabile da Informazioni supplementari
+Elsinore Research AG Fattura 00015
+Austrasse 39
+CH-4052 Basel Pagabile da
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Valuta Importo Valuta Importo
-CHF 9 139.96 : CHF 9 139.96
-Punto di accettazione 3
+CHF 9 139.96 CHF 9 139.96
+Punto di accettazione

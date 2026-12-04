@@ -3,37 +3,43 @@ Christen Management AG
 Breitenstrasse 135
 8004 Zürch
 Schweiz
-Unternehmens-Nr.: CHE-014.506.955
-To860936335 E-Mail buchhaltung@christen-management.ch www.christen-management.ch
-Christen Management AG - Breitenstrasse 135 -8004 Zürch
-io Lei AIAR, PRIA
+Unternehmens-Nr.:CHE-014.506.955
+T 086 093 63 35 E-Mail buchhaltung@christen-management.ch www.christen-management.ch
+Christen Management AG-Breitenstrasse 135-8004 Zürch
 Elsinore Research AG Auskunft N. Rohner
-Kreditorenbuchhaltung Abrechnungsperiode 01.03.2026 — 31.03.2026
-Austrasse 39 Lieferschein-Nr.  BL781731
+Kreditorenbuchhaltung Abrechnungsperiode 01.03.2026-31.03.2026
+Austrasse 39 Lieferschein-Nr. BL781731
 4052 Basel Auftragsdatum 08.03.2026
 Schweiz Datum 13.04.2026
 Rechnungsnummer 00135
 Rechnung 00135
 Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
-Du [iste | jende | mu] amate] rovi]
-|: | Beratung Senior Consultant [curser | 32.00 sta. | 225.00 7200.00
+Nr. Artikelbezeichnung Code Anzah1 Ansatz Total
+1 Beratung Senior Consultant CHR-367 32.00 Std. 225.00 7200.00
 Mehrwertsteuer Zwischentotal Fr. 7200.00
-art Lea Bitte begleichen Sie den Betrag innert 30 Tagen. Se La
-CE FES Bitte überweisen Sie Fr. 7783.20 bis 13.05.2026 auf unser Konto CH6031768691892862795. age eee i
-se rae Mit freundlichen Griissen D 2
-Gerichtsstand ist Zürich. a SE
-Empfangsschein i Zahlteil Konto / Zahlbar an x
-agri i CH60 3176 8691 8928 6279 5 ;
-CH60 3176 8691 8928 6279 5 i ASE PEUT T Christen Management AG
-i dA! rh Breitenstrasse 135
-Christen Management AG Au oy 1 os que
-Ö X e EN ra CH-8004 Zürch
-Breitenstrasse 135 Ö u;*‚ sl di ET aS. fr
-Referenz i ows = pra y 5785476 51933 61242 74232 37960
-57 85476 51933 61242 74232 37960 og ir) ara (8
-__ Zahlbar durch i F -': Ty Zusätzliche Informationen
-Elsinore Research AG i ni EE mir ae erate! Rechnung 00135
-i fa =P fina Austrasse 39
-i [a] rg Mea = CH-4052 Basel
-CHF 7783.20 i CHF 7783.20
-Annahmestelle i
+MWST Basis MWST-Betrag MWST-Betrag 583.20
+8.1 % 7200.00 583.20
+Total Fr. 7783.20
+Bitte begleichen Sie den Betrag innert 3o Tagen.
+Bitte überweisen Sie Fr. 7783.20 bis 13.05.2026 auf unser Konto CH6031768691892862795.
+Mit freundlichen Grüssen
+Gerichtsstand ist Zürich.
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH60 3176 8691 8928 6279 5
+Konto / ZahIbar an Christen Management AG
+CH60 3176 8691 8928 6279 5
+Christen Management AG Breitenstrasse 135
+Breitenstrasse 135 CH-8004 Zürch
+CH-8004 Zürch Referenz
+Referenz 57 85476 51933 61242 74232 37960
+57 85476 51933 61242 74232 37960
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 00135
+Austrasse 39
+Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 7 783.20 CHF 7 783.20
+Annahmestelle

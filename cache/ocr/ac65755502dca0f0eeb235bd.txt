@@ -1,66 +1,60 @@
 --- page 1 ---
-13
-Dorsaz Talent Sàrl de
-Dorsaz Talent Sarl - Rue de l'Industrie 20 - 1202 Genève
+1/3
+Dorsaz Talent Sàrl Telephone +41 41 676 36 34
+Rue de l'Industrie 20 E-mail invoices@dorsaz-talent.ch
+1202 Genève Website www.dorsaz-talent.ch
+Switzerland
+Dorsaz Talent Sàrl · Rue de I'Industrie 20 · 1202 Genève
 Elsinore Research AG
 Attn: Accounts Payable
 Austrasse 39
-; 4052 Basel
-) S Switzerland
-SA Invoice
+4052 Basel
+Switzerland
+Invoice
 Date of issue 17.11.2025 Invoice number 0057/2025
-CR Due by 27.11.2025
-È a Customer number 590517
-Feel # SKU Details Qty Units
-dici cost rate total
-e ev cb
-SEC 1 DOR-324 Temporary worker, electronics technician 8.00 hr 84.50 8.1% 676.00
-TE È di 12.11.2025 - Dispatch note 8072588 È Lae 0
-e 2 DOR-324 Temporary worker, electronics technician 2.50 hr 8450 8.1% 211.25 B Ris
-si I 12.11.2025 - Dispatch note 7243725 E
-‘@”m 3 DOR-324 Temporary worker, electronics technician 8.00 hr 84.50 8.1% 676.00
-Lo ÉD NS 15.11.2025 - Dispatch note 8214097
-EA 4 DOR-324 Temporary worker, electronics technician 12.00 hr 84.50 8.1% 1014.00
-os 15.11.2025 - Dispatch note 1305229
-VAT summary Net amount CHF 2577.25 AU
-ee ee E vga 208.76 A
-8.1% 2577.25 208.76 ee nod
-Total due CHF 2786.01 (Cn
-Dorsaz Talent Sarl Telephone +41 41 676 36 34 UID/VAT: CHE-667.635.896 VAT Place of jurisdiction: Genève. E ;
-Rue de l'Industrie 20 E-mail invoices@dorsaz-talent.ch i n
-1202 Genève Website www.dorsaz-talent.ch one ae
-e
-SC
-IT
-= 4 TARE
+Due by 27.11.2025
+Customer number 590517
+Unit VAT Line
+# SKU Details Qty Units cost rate total
+1 DOR-324 Temporary worker, electronics technician 8.00 hr 84.50 8.1% 676.00
+12.11.2025·Dispatch note 8072588
+2 DOR-324 Temporary worker, electronics technician 2.50 hr 84.50 8.1% 211.25
+12.11.2025·Dispatch note 7243725
+3 DOR-324 Temporary worker, electronics technician 8.00 hr 84.50 8.1% 676.00
+15.11.2025·Dispatch note 8214097
+4 DOR-324 Temporary worker, electronics technician 12.00 hr 84.50 8.1% 1'014.00
+15.11.2025·Dispatch note 1305229
+VAT summary Net amount CHF 2'577.25
+VAT rate Net amount Tax Tax 208.76
+8.1% 2'577.25 208.76
+Total due CHF 2'786.01
+Dorsaz Talent Sàrl Telephone +41 41 676 36 34 UID/VAT: CHE-667.635.896 VAT Place of jurisdiction: Genève.
+Rue de l'Industrie 20 E-mail invoices@dorsaz-talent.ch
+1202 Genève Website www.dorsaz-talent.ch
 --- page 2 ---
 2/3
 Kind regards
-SIP ANA IAT
-EREDE pe
-TELE Rsa z
-= aie Telephone +41 41 676 36 34 UID/VAT: CHE-667.635.896 VAT Place of jurisdiction: Geneve.
-| Rue de l'industrie 20 E-mail invoices@dorsaz-talent.ch
-E Spello
-1202 Genève © Website www.dorsaz-talent.ch
+Dorsaz Talent Sàrl Telephone +41 41 676 36 34 UID/VAT: CHE-667.635.896 VAT Place of jurisdiction: Genève.
+Rue de l'Industrie 20 E-mail invoices@dorsaz-talent.ch
+1202 Genève Website www.dorsaz-talent.ch
 --- page 3 ---
-........--k...-.--.-.-.--.----.--------------------'.------............................................................................................................„...........-..
 Receipt Payment part Account / Payable to
-i CH81 3173 1164 5413 6524 3
-Account / Payable to 3
-CH81 3173 1164 5413 6524 3 ; PE TTL. , Dorsaz Talent Sarl
-Dorsaz Talent Sarl ; [n] UE AG [BY rue de rindustrie 20
-Rue de l'Industrie 20 x rhe LE ETES  Ct}1202 Genève
-CH-1202 Genève Pond re fan n
-Reference i TE EE D vd 06 51888 65350 78925 38130 69573
-06 51888 65350 78925 38130 69573 i FRE + STE
-: Oa . MAIL EL Additional information
-Payable by i AE ko Hr
-Elsinore Research AG { & x ars ares cS Invoice 0057/2025
-Austrasse 39 ; 4 Y n
-CH-4052 Basel i JhRTE «ur Payabie by
-iu dore at DE Elsinore Research AG
-: e MI TI Austrasse 39
-Currency Amount i Currency Amount
-CHF 278601 i CHF 278601
-Acceptance point i
+CH81 3173 1164 5413 6524 3
+Account / Payable to
+CH81 3173 1164 5413 6524 3 Dorsaz Talent Sàrl
+Dorsaz Talent Sàrl Rue de l'Industrie 20
+CH-1202 Genève
+Rue de l'Industrie 20
+CH-1202 Genève Reference
+Reference 06 51888 65350 78925 38130 69573
+06 51888 65350 78925 38130 69573
+Payable by Additional information
+Elsinore Research AG Invoice 0057/2025
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 2 786.01 CHF 2 786.01
+Acceptance point

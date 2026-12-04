@@ -1,42 +1,56 @@
 --- page 1 ---
 Vlachos Security S.A.
-. Vlachos Security Papanikoli Street 52
+Vlachos Security Papanikoli Street 52
 570 22 Sindos
 Greece
+Phone 211 965 9423 Email accounts@vlachos-security.gr Website www.vlachos-security.gr
+Vlachos Security S.A.· Papanikoli Street 52·570 22 Sindos
 Elsinore Research AG
 Finance Department
 Austrasse 39
 4052 Basel
 Switzerland
-t CHE-030.006.295
+Customer UID: CHE-030.006.295
 Sindos, 2 February 2026
 VAT Invoice
+Pay by Invoice no.
 3 April 2026 0004/2026
 Dear Sir or Madam,
 Thank you for your order. We invoice you as follows:
-t 41529: A t A. Alexiou te LS-241918
+Client ID 41.529· Account manager A. Alexiou·Delivery note LS-241918
 Item Unit VAT
-# Item Qty. ä Amount
-code price %
-1 Commercial waste disposal VLA-170 3,15 t 380, 00 A 1.197,00 €
-2 Commercial waste disposal VLA-170 0,85 t 380, 00 A 323,00 €
-3 Commercial waste disposal VLA-170 12,40 t 380,00 A 4.712,08 €
-4 Caretaking flat fee VLA-976 3,00 mo. 2.000, 00 A 6.000,00 €
+# Item code Qty. price % Amount
+1 Commercial waste disposal VLA-170 3,15 t 380,00 A 1.197,00 €
+19 January 2026· Delivery note LS-686074
+2 Commercial waste disposal VLA-170 0,85 t 380,00 A 323,00 €
+17 January 2026 · Delivery note LS-917871
+3 Commercial waste disposal VLA-170 12,40 t 380,00 A 4.712,00 €
+19 January 2026·Delivery note LS-734035
+4 Caretaking flat fee VLA-976 3,00 mo. 2.000,00 A 6.000,00 €
+20 January 2026· Delivery note LS-924121
+Vlachos Security S.A. Phone 211 965 9423 UID (CH): CHE-162.405.323 VAT No. EL845163646
+Papanikoli Street 52 Email accounts@vlachos-security.gr GEMI No. 929414395473
+570 22 Sindos Website www.vlachos-security.gr
 --- page 2 ---
-Item Unit VAT
-ty. Amount
-# Item Z ety price %
-5 Caretaking flat fee VLA-976 12,00 mo. 2.900, 00 A 24.000,00 €
-6 Night patrol security service VLA-505 24,00 hrs 56,00 A 1.344,00 €
+Item Qty. Unit VAT Amount
+# Item code price %
+5 Caretaking flat fee VLA-976 12,00 mo. 2.000,00 A 24.000,00 €
+26 January 2026· Delivery note LS-772343
+6 Night patrol security service VLA-505 24,00 hrs 56,00 1.344,00 €
+24 January 2026· Delivery note LS-123377
 7 Night patrol security service VLA-505 4,00 hrs 56,00 A 224,00 €
-de Net total 37.800,00
-VAT % Taxable amount VAT
-VAT 3.061, 80
-8,1% 37.800,00 3.061,80 eee eee)”
+26 January 2026·Delivery note LS-517925
+A =VAT8,1%
+VAT breakdown Net total 37.800,00
+VAT % Taxable amount VAT VAT 3.061,80
+8,1 % 37.800,00 3.061,80
 Total 40.861,80 €
 Net 60 days
 Banking
-BAN:GR58 0912 7758 1424 0279 5784 281
-: UGTMGRBQ
-F t ef : RF616758 0629 6090
+IBAN: GR58 0912 7758 1424 0279 5784 281
+BIC:UGTMGRBQ
+Remittance reference: RF61 6758 0629 6090
 Kind regards
+Vlachos Security S.A. Phone 211 965 9423 UID (CH): CHE-162.405.323 VAT No. EL845163646
+Papanikoli Street 52 Email accounts@vlachos-security.gr GEMI No.929414395473
+570 22 Sindos Website www.vlachos-security.gr

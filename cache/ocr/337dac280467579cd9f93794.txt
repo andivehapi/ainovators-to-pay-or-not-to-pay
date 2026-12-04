@@ -1,9 +1,11 @@
 --- page 1 ---
+1/2
 Pedrazzini Service Sagl
 Pedrazzini Service Via Cantonale 26
 6834 Morbio Inferiore
 Switzerland
-PO NUMBER  PO-842549 Elsinore Research AG
+Telephone +41 63 033 75 86 E-mail accounts@pedrazzini-service.ch www.pedrazzini-service.ch
+PO NUMBER PO-842549 Elsinore Research AG
 ORDERED ON 12 January 2026 Attn: Accounts Payable
 Austrasse 39
 4052 Basel
@@ -13,40 +15,57 @@ Invoice
 INVOICE NO PAY BY
 00051 23 March 2026
 Dear Sir or Madam,
-VAT ner
-CODE SERVICE ary.  UOM PRICE % AMOUNT
-CHF CHF
-PED-954 | Service technician labour 4 | hr 130.00 A 520.00
-PED-773 | Electrician labour 0.25 | hr 135.00 A 33.75
-PED-773 | Electrician labour 0.5 | hr 135.00 A 67.50
-PED-773 | Electrician labour 1'hr 135.00 A 135.00
-PED-536 | Hydraulic oil HLP 46, 20 | 1 ea 89.00 A 89.00
-PED-507 | Emergency call-out surcharge 1! lump sum 325.00 A 325.00
-PED-507 | Emergency call-out surcharge 1. lump sum 325.00 À 325.00
-PED-507 | Emergency call-out surcharge 1 lump sum 325.00 A 325.00
-ese e+ 6 UD C Piace of t Mort te
+UNIT NET
+CODE SERVICE QTY. UOM PRICE VAT AMOUNT
+CHF % CHF
+PED-954 Service technician labour 4 hr 130.00 A 520.00
+PED-773 Electrician labour 0.25 hr 135.00 A 33.75
+9 February 2026 - Delivery note BL934272
+PED-773 Electrician labour 0.5 hr 135.00 A 67.50
+9 February 2026 - Delivery note BL888340
+PED-773 Electrician labour 1 hr 135.00 A 135.00
+12 February 2026 - Delivery note BL773499
+PED-536 Hydraulic oil HLP 46, 20 1 1 ea 89.00 A 89.00
+PED-507 Emergency call-out surcharge 1 lump sum 325.00 A 325.00
+17 February 2026 - Delivery note BL881282
+PED-507 Emergency call-out surcharge 1 lump sum 325.00 A 325.00
+13 February 2026 - Delivery note BL511163
+PED-507 Emergency call-out surcharge lump sum 325.00 A 325.00
+Pedrazzini Service Sag! Telephone +41 63 033 75 86 UID: CHE-005.891.743 VAT Place of jurisdiction: Morbio Inferiore.
+Via Cantonale 26 E-mail accounts@pedrazzini-service.ch
+6834 Morbio Inferiore www.pedrazzini-service.ch
 --- page 2 ---
-| CHF CHF
-Ft Febr ary À 26 - Detrvery te Bi S64 G : S
-A © VAT 8.30%
-SUBTOTAL 1°820.25
-VAT AT 8.10% ON 1°820.25 147.44
-AMOUNT DUE CHF 1967.69
+2/2
+UNIT NET
+CODE SERVICE QTY. UOM PRICE VAT AMOUNT
+%
+CHF CHF
+14 February 2026 - Delivery note BL864370
+A = VAT 8.10%
+SUBTOTAL 1'820.25
+VAT AT 8.10% ON 1'820.25 147.44
+AMOUNT DUE CHF 1'967.69
 Payment terms: 30 days net
 We appreciate your business.
-vcra ere Sa ‘ . uo
-Receipt ; Payment Account | Payabie to
-i PeR CH49 3012 6236 3619 7034 1
-Accourt | Payabie to : A me Pedr Service S
-CH49 3012 6236 3619 7034 1 . Deo gi [a] ae ON
-Pedrazzini Service Sagi X IA ER LE CH-6834 Morbio inferiore
-CH-6834 Morbio intenore Depp: AE SE
-Reterence 2} Fr is Wane à 017311055286 00988 54306 21062
-01 73110 55286 00988 54306 21062 i at + {":'??;n
-LI ag Addrbona invio mabon
-Payabie by Ds eg I mit; invoice 00051
-rie ; Lang ose re ZI Payable by
-CH-4052 Basel : RE fr pen Elsinore Research AG
-; f=) i CAR PURE CH-4052 Basel
-Currency Amount : Currency Amount
-CHF 1967.69 i CHF 196769
+Pedrazzini Service Sagi Telephone +41 63 033 75 86 UID: CHE-005.891.743 VAT Place of jurisdiction: Morbio Inferiore.
+Via Cantonale 26 E-mail accounts@pedrazzini-service.ch
+6834 Morbio Inferiore www.pedrazzini-service.ch
+Receipt Payment part Account / Payable to
+CH49 3012 6236 3619 7034 1
+Account / Payable to Pedrazzini Service Sagl
+CH49 3012 6236 3619 7034 1 Via Cantonale 26
+Pedrazzini Service Sagl CH-6834 Morbio Inferiore
+Via Cantonale 26
+CH-6834 Morbio Inferiore Reference
+Reference 01 73110 55286 00988 54306 21062
+01 73110 55286 00988 54306 21062
+Additional information
+Payable by Invoice 00051
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 1 967.69 1 967.69
+Acceptance point

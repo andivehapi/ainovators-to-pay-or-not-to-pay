@@ -1,40 +1,51 @@
 --- page 1 ---
-172
-Ani (0)55 525 45 89 vs Merceir & Rossier SA
-Rue du Village 134
-www.merceir-rossier.ch 2720T i +
+1/2
+Phone +41 (0)55 525 45 89 Merceir & Rossier SA
+Einvoices@merceir-rossier.ch Rue du Village 134
+www.merceir-rossier.ch 2720 Tramelan
 Switzerland
-3 DATE OF ISSUE 14.05.2026 Attn: Accounts Payable
-VAT Invoice ii
+Elsinore Research AG
+DATE OF ISSUE 14.05.2026 Attn: Accounts Payable
+PAYMENT DUE 13.06.2026 Austrasse 39
+INVOICE NO 00038 4052 Basel
+Switzerland
+VAT Invoice
+Dear Sir or Madam,
 We are pleased to invoice you for the following:
-ORDER DATE 07.05.2026 - ORDER NO. 805618 a
-1 New EPAL euro pallet 8.00 pe 17.00 8.1 % 136.- ee
-2 Edge protectors, pack of 100 500.00 pe 51.00 8.1 % 25'500.- Po
-3 Printing plate costs 1.00 lump sum 415.00 8.1%  415.-
-4 Double-wall folding box 600 x 400 x 400 mm 25.00 pc 2.60 8.1% 65.- si
+ORDER DATE 07.05.2026 · ORDER NO. 805618
+PRICE TAX TOTAL
+# PARTICULARS QTY FR. RATE FR.
+1 New EPAL euro pallet 8.00 pc 17.00 8.1 % 136.-
+MER-245
+2 Edge protectors, pack of 100 500.00 pc 51.00 8.1 % 25'500.-
+MER-867
+3 Printing plate costs 1.00 lump sum 415.00 8.1 % 415.-
+MER-353
+4 Double-wall folding box 600 x 400 x 400 mm 25.00 pc 2.60 8.1 % 65.-
 MER-897
 VAT BREAKDOWN NET AMOUNT 26'116.-
-"en e“ e ee TAX 2'115.40
-8.1% 26'116.- 2°115.40
+TAX RATE TAXABLE AMOUNT TAX TAX 2'115.40
+8.1% 26'116.- 2'115.40
+TOTAL Fr. 28'231.40
 Please pay within 30 days of the invoice date.
 We appreciate your business.
-| Merceir & Rossier SA Phone +41 (0)55 525 45 89 UID: CHE-778 893.888 Piace of junsdiction Tramelan
-Rue du Village 134 E invoices@mercem rossier ch
-ee
+Merceir & Rossier SA Phone +41 (0)55 525 45 89 UID:CHE-778.893.888 Place of jurisdiction: Tramelan
+Rue du Village 134 Einvoices@merceir-rossier.ch
+2720 Tramelan www.merceir-rossier.ch
 --- page 2 ---
--«...,.......................................-..........................
-| 2. } ; Payment part Account / Payable to
-e. CH20 2590 9685 2869 9959 5
-n ae ; - > qu am Merceir & Rossier SA
-Rue du 134 X: tuer LS re
-| dope | SIMS ST Additional information
-ne cu je Er Ka TE VAT Invoice 00038
-CH-4052 Basel Rap PATES E
-Austrasse ky af L re Payable by
-ira ace ti Elsinore Research AG
-E z n Rf Austrasse 39
-| epee: 405 onu
+Receipt Payment part Account / Payable to
+CH20 2590 9685 2869 9959 5
+Account / Payable to Merceir & Rossier SA
+CH20 2590 9685 2869 9959 5 Rue du Village 134
+Merceir & Rossier SA CH-2720 Tramelan
+Rue du Village 134
+CH-2720 Tramelan Additional information
+Payable by VAT Invoice 00038
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 2823140
-CHF 2823140
+CHF 28 231.40 28 231.40
 Acceptance point

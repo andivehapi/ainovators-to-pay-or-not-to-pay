@@ -1,37 +1,45 @@
 --- page 1 ---
-Page tof1
+Page 1 of 1
 T 087 885 64 96
-ie Ruchet Precision Sarl SERIE ac
-à E invoices@ruchet-precision.com
+Ruchet Precision Sàrl Einvoices@ruchet-precision.com
 Rue du Simplon 86 W www.ruchet-precision.com
 2016 Cortaillod
 Switzerland
 Client ID 90462 Elsinore Research AG
-Billing period 0103.2025 - 3103.2025 Accounts Payable
-9
-Handled by R. Barras Austrasse 30
-è neil 4052 Basel
+Billing period 01.03.2025- 31.03.2025 Accounts Payable
+Austrasse 39
+Handled by R. Barras 4052 Basel
 Order date 16.03.2025 Switzerland
 Issue date 24.04.2025
-Invoice no 0027/2025
+Invoice no. 0027/2025
 Tax Invoice 0027/2025
-We are pleased to invoice you for the following
-Item Price Tax Amount
-Item . Unit
-code ary CHF rate CHF
-— e e e e eee
-RUC-229 3D measurement report 100 LS 270.00 A 270.-
-RUC-229 3D measurement report 100 LS 270.00 A 270.-
-RUC-891 Powder coating RAL 7035 45.00 m* 38.50 A 1732.50
-RUC-891 Powder coating RAL 7035 18000 m 38.50 \ 6 930.-
-RUC-268 Black anodising 200 pc 14.00 A 28.-
-RUC-268 Black anodising 120.00 pc 14.00 A 1 680.
+We are pleased to invoice you for the following:
+Item Item Qty. Unit Price Tax Amount
+code CHF rate CHF
+RUC-229 3D measurement report 1.00 LS 270.00 A 270.-
+13.04.2025· Delivery note LS-962534
+RUC-229 3D measurement report 1.00 LS 270.00 A 270.-
+12.04.2025· Delivery note LS-997045
+RUC-891 Powder coating RAL 7035 45.00 m² 38.50 A 1732.50
+23.04.2025 - Delivery note LS-368131
+RUC-891 Powder coating RAL 7035 180.00 m2 38.50 A 6 930.-
+15.04.2025 - Delivery note LS-293644
+RUC-268E Black anodising 2.00 pc 14.00 A 28.-
+20.04.2025 · Delivery note LS-720331
+RUC-268 Black anodising 120.00 pc 14.00 A 1680.-
+14.04.2025· Delivery note LS-765606
 RUC-234 Wire EDM 20.00 hours 110.00 A 2 200.-
-RUC-413 5-axis CNC milling 100 hours 130.00 A 130
-RUC-165 Milled aluminium part to drawing 800 pc 130.00 A 1040
-RUC-165 Milled aluminium part to drawing 400 pc 130.00 A 520
-Total excl. VAT 14 800.50
-Tax 1 198.84 Tax rate Base Tax
-810% 1480050 1198.84
+RUC-413 5-axis CNC milling 1.00 hours 130.00 A 130.-
+RUC-165 Milled aluminium part to drawing 8.00 pc 130.00 A 1040.-
+12.04.2025 · Delivery note LS-523782
+RUC-165 Milled aluminium part to drawing 4.00 pc 130.00 A 520.-
+22.04.2025 - Delivery note LS-325898
+A = VAT 8.10%
+Total excl. VAT 14 800.50 VAT breakdown
+Tax rate Base Tax
+Tax 1198.84 8.10% 14 800.50 1198.84
 Balance due CHF 15 999.34
-23.06.2025
+Due date: 23.06.2025
+Ruchet Precision Sàrl T 087 885 64 96 Company UID: CHE-261.535.751 Place of jurisdiction: Cortaillod.
+Rue du Simplon 86 E invoices@ruchet-precision.com
+2016 Cortaillod Wwww.ruchet-precision.com

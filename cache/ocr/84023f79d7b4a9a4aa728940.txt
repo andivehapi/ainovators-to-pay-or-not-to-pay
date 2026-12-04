@@ -1,9 +1,10 @@
 --- page 1 ---
+1/2
 Eergie Quadri Sagl
 Via Prati 32
 6942 Savosa
 Svizzera
-Telefono +41 (0342 6786411 E-mail nfo@eergie Quadri.ch W www eergie-quadri.ch
+Telefono +41 (0)42 678 64 11 E-mail info@eergie-quadri.ch W www.eergie-quadri.ch
 Elsinore Research AG
 Ufficio contabilità
 Austrasse 39
@@ -14,37 +15,49 @@ FATTURA N. 00068 DOCUMENTO DI TRASPORTO BL582747
 CODICE CLIENTE 80.613 DATA 17.10.25
 CONSEGNATO IL 05.10.25 SCADENZA 27.10.25
 Con la presente vi addebitiamo quanto segue:
-| CODICE | ARTICOLO | __ Q7TA/UM | PREZZOUN.| IMPONIBILE |
-E + | tn mis =
-ENE-446 | Tassa di base contatore 1.00 | mese 75.50 75.50 Fr.
-| ENE-446 | Tassa di base contatore 3.00 | mese 75.50 226.50 Fr.
-ENE-272 Energia tariffa bassa 24300.00 | kWh 0.23 5589.- Fr
-+ A i L i 4 4
-ENE-272 Energia tariffa bassa 24300.00 | kWh 0.23 5589.- Fr
-ENE-457 | Garanzia di origine energia verde 3250.00 | kWh 0.012 39.- Fr
-| ENE-457 Garanzia di Origine energia verde 48250.00 | kWh 0.012 579.- Fr
-DETTAGLIO Iva TOTALE ESCL. IVA 12098. -
-ALIQUOTA IVA IMPONIBILE IMPORTO IVA
-M TI
-81% 12098. Di IMPORTO IVA 979.94
-TOTALE IVA INCL. 13077.94 Fr
-59 .4 4 864 IDI: CH ‘ ‘
+CODICE ARTICOLO Q.TÀ UM PREZZO UN. IMPONIBILE
+ENE-446 Tassa di base contatore 1.00 mese 75.50 75.50 Fr.
+25.09.25 · Documento di trasporto BL718125
+ENE-446 Tassa di base contatore 3.00 mese 75.50 226.50 Fr.
+02.10.25 - Documento di trasporto BL363613
+ENE-272 Energia tariffa bassa 24300.00 kWh 0.23 5589.-Fr.
+23.09.25 - Documento di trasporto BL219839
+ENE-272 Energia tariffa bassa 24300.00 kWh 0.23 5589.-Fr.
+01.10.25 - Documento di trasporto BL396030
+ENE-457 Garanzia di origine energia verde 3250.00 kWh 0.012 39.-Fr.
+29.09.25 - Documento di trasporto BL907918
+ENE-457 Garanzia di origine energia verde 48250.00 kWh 0.012 579.-Fr.
+23.09.25 - Documento di trasporto BL280802
+DETTAGLIO IVA TOTALE ESCL. IVA 12098.-
+ALIQUOTA IVA IMPONIBILE IMPORTO IVA IMPORTO IVA 979.94
+8.1 % 12098.- 979.94
+TOTALE IVA INCL. 13077.94 Fr.
+Eergie Quadri Sagl Telefono +41 (0)42 678 64 11 IDI: CHE-673.345.573 IVA
+Via Prati 32 E-mail info@eergie-quadri.ch
+6942 Savosa W www.eergie-quadri.ch
 --- page 2 ---
-272
+2/2
 Termine di pagamento: 10 giorni netti
 Cordiali saluti
-Eergie Quad 41 (0)42 678 64 1 IDI: CHE-673.345.573 IVA
-~seeneenre GpiB-rnrenensenceensvaceserssonsnsoncasescespesnewscnssrsnenavarcsessesccsesensnnsousnecnonenscnensvedterasensensesscesacensenenasavesssasesenesuesueceessoeneonenusonseseoees
-Ricevuta i Sezione pagamento Conto / Pagabile a
-; 7 207 1526 3
-> È ; gmmuasn;; 1526
-CH90 3097 6488 3207 1526 3 ; E AS He eA [a] rn honey
-ere X pegs AN ELEC cou Savosa
-Rtenmento i paré rs * 35 62831 56915 94675 22758 80554
-35 62831 56915 94675 22758 80554 i Ads rs Erra
-Elsinore Research AG EC: a ipl Je Fattura 00068
-Austrasse 39 i man ta HE 3 Pagabile da
-CH-4052 Basel ; Tr D Pee EEE Eisnore Research AG
-; 1% Res CR Austrasse 39
-: ORS _ SAVERY CH-4052 Basel
-CHF 13077.94 i CHF 13077.94
+Eergie Quadri Sagl Telefono +41 (0)42 678 64 11 IDI: CHE-673.345.573 IVA
+Via Prati 32 E-mail info@eergie-quadri.ch
+6942 Savosa W www.eergie-quadri.ch
+Ricevuta Sezione pagamento Conto / Pagabile a
+CH90 3097 6488 3207 1526 3
+Conto / Pagabile a Eergie Quadri Sagl
+CH90 3097 6488 3207 1526 3
+Eergie Quadri Sagl Via Prati 32
+Via Prati 32 CH-6942 Savosa
+CH-6942 Savosa Riferimento
+Riferimento 35 62831 56915 94675 22758 80554
+35 62831 56915 94675 22758 80554
+Pagabile da Informazioni supplementari
+Elsinore Research AG Fattura 00068
+Austrasse 39
+CH-4052 Basel Pagabile da
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Valuta Importo Valuta Importo
+CHF 13 077.94 CHF 13 077.94
+Punto di accettazione

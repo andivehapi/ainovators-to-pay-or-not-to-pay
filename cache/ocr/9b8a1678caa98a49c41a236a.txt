@@ -1,55 +1,47 @@
 --- page 1 ---
-Tanner Systems AG Tel. +41 (0)23 192 92 62
-E verkauf@tanner-systems.ch
-Austrasse 11
-Internet www.tanner-systems.ch
+Tel. +41 (0)23 192 92 62
+Tanner Systems AG E verkauf@tanner-systems.ch
+Austrasse 11 Internet www.tanner-systems.ch
 CH-4051 Basel
 Elsinore Research AG
 Kreditorenbuchhaltung
 Austrasse 39
 CH-4052 Basel
 Rechnung 0015/2025
-Rechnungs-Nr.: 0015/2025 Falligkeitsdatum: 24. Dezember 2025
+Rechnungs-Nr.: 0015/2025 Fälligkeitsdatum: 24. Dezember 2025
 Datum: 10. Dezember 2025
 Sehr geehrte Damen und Herren
 Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
-Bestellnummer 785838 - Leistungsdatum 6. Dezember 2025 - Kontakt J. Blaser
-Pe A es BEI — +
-Support Level 2 12h 125.00 8.1% 1500.00
+Bestellnummer 785838 · Leistungsdatum 6. Dezember 2025 · Kontakt J. Blaser
+Pos. Beschreibung Anz. Preis Steuersatz Betrag
+1 Support Level 2 12 h 125.00 8.1% 1'500.00
 TAN-620
-a Zwischensumme CHF 1'500.00
-Steuersatz Bemessungsgrundlage Steuer
-— —— Steuer 121.50
-8.1% 1500.00 121.50
-EL
-Tanner Systems AG Tel. +41 (0)23 192 92 62 MWST: CHE-225.799.685 MWST Gerichtsstand ist Basel.
+Steuerbeträge Zwischensumme CHF1'500.00
+Steuersatz Bemessungsgrundlage Steuer Steuer 121.50
+8.1% 1'500.00 121.50
+Tanner Systems AG Tel. +41 (0)23 192 92 62 MWST:CHE-225.799.685 MWST Gerichtsstand ist Basel.
 Austrasse 11 E verkauf@tanner-systems.ch
 4051 Basel Internet www.tanner-systems.ch
 --- page 2 ---
-._v........}(_....v.......„......................_..:....................._‚......_„..-............„....„‚......._......_.v.-...._v.-..„..-....4..-.......-.........-....„........-
-
-Empfangsschein i Zahlteil Konto / Zahlbar an
-Konto / Zahlbar an CH47 3164 6859 8835 2939 8
-CH47 3164 6859 8835 2939 8 ; E ae CE oe [a] nisi A
-Tanner Systems AG zxa nr Li ss a: F " CH-4051 Basel
-Austrasse 11 â TA Ag Ed
-
-8 "n n Moe
-CH-4051 Basel . J{q_ PE 1" Referenz
-Referenz , A LL “| 56 57268 37412 56355 84534 49696
-56 57268 37412 56355 84534 49696 : ÉTÉ char
-Zahlbar durch 4 J t= HE: a 2 Zusätzliche Informationen
-Elsinore Research AG ; a Lek: Es HT ae aa Rechnung 0015/2025
-fe ny el ar Mu det ry xt I Zahibar durch
-
-dé : g L o + a ee RTE Elsinore Research AG
-
-: eee a DI LA PE :E Austrasse39
-
-; E Sir Da a: CH-4052 Basel
-Währung Betrag TUR 74 Währung Betrag
-CHF : CHF BE I
-
-ka dadi
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH47 3164 6859 8835 2939 8
+Konto / Zahlbar an
+CH47 3164 6859 8835 2939 8 Tanner Systems AG
+Austrasse 11
+Tanner Systems AG
+CH-4051 Basel
+Austrasse 11
+CH-4051 Basel Referenz
+Referenz 56 57268 37412 56355 84534 49696
+56 57268 37412 56355 84534 49696
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 0015/2025
+Austrasse 39
+Zahlbar durch
+CH-4052 Basel
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF CHF
 Annahmestelle
-; [ie $

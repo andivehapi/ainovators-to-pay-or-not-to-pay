@@ -1,32 +1,34 @@
 --- page 1 ---
-E Tel. +4192 998 0147 2
-FE Lepori Custodia SA E contatto@lepori-custodia.ch
-eo Via Vela 137 W wwwlepori-custodia.ch
-at » 6814 Lamone È
-N. fattura 0016/2024 Lepori Custodia SA - Via Vela 137 - 6814 Lamone ee È ;
-He. Periodo 2024-10-01 - 2024-10-31 Elsinore Research AG ee
-fe e = Referente T. Jelmini Contabilità fornitori FRENO
-SS A Ordine del 2024-10-17 Spain = eee
-aoe Datadocumento 2024-11-26 en {
-ASE Svizzera
-MST Re Scadenza 2024-12-26
+Lepori Custodia SA Tel. +41 92 998 01 47
+E contatto@lepori-custodia.ch
+Via Vela 137 W www.lepori-custodia.ch
+6814 Lamone
+Svizzera
+N.fattura 0016/2024 Lepori Custodia SA·Via Vela 137· 6814 Lamone
+Periodo 2024-10-01-2024-10-31 Elsinore Research AG
+Referente T. Jelmini Contabilità fornitori
+Ordine del 2024-10-17 Austrasse 39
+4052 Basel
+Data documento 2024-11-26
+Svizzera
+Scadenza 2024-12-26
 Fattura 0016/2024
 Ringraziandovi per l'ordine, vi addebitiamo:
-P Rif Da at Prezzo un. Ali te Importo
-‘Os. [LA escrizione , Ta CHF iquota CHF
+Pos. Rif. Descrizione Q.tà Prezzo un. Aliquota Importo
+CHF CHF
 1 LEP-129 Asciugamani di carta, cartone 24 pezzi 42.00 8.1% 1'008.-
-2024-11-12 - Documento di trasporto LS-383251
-i i 2 LEP-129 Asciugamani di carta, cartone 100 pezzi 42.00 8.1% 4'200.-
-not is de ee 2024-11-16 - Documento di trasporto LS-376791
-bre ae a à 3 LEP-129 Asciugamani di carta, cartone 2pezzi 42.00 81% 84.-
-mre 2024-11-14 - Documento di trasporto LS-874647
-ft 4 LEP-129 Asciugamani di carta, cartone 60 pezzi 4200 81%  2'520-
-SAT SAS) 2024-11-06 - Documento di trasporto LS-977303
+2024-11-12· Documento di trasporto LS-383251
+2 LEP-129 Asciugamani di carta, cartone 100 pezzi 42.00 8.1% 4'200.-
+2024-11-16·Documento di trasporto LS-376791
+3 LEP-129 Asciugamani di carta, cartone 2 pezzi 42.00 8.1% 84.-
+2024-11-14· Documento di trasporto LS-874647
+4 LEP-129 Asciugamani di carta, cartone 60 pezzi 42.00 8.1% 2'520.-
+2024-11-06· Documento di trasporto LS-977303
 Imponibile 6'804.-
 IVA al 8.1% su 7'812.- 632.77
 Importo totale CHF 8'444.77
 Coordinate bancarie
 IBAN: CH93 1161 3689 6768 9110 7
-Lepori Custodia SA Tel. +41 92 998 01 47 IDI/IVA: CHE-801.129.095 Foro competente: Lamone. 2
-Via Vela 137 E contatto@lepori-custodia.ch pr
-6814 Lamone W www.lepori-custodia.ch È =
+Lepori Custodia SA Tel. +41 92 998 01 47 IDI/IVA: CHE-801.129.095 Foro competente: Lamone.
+Via Vela 137 E contatto@lepori-custodia.ch
+6814 Lamone W www.lepori-custodia.ch

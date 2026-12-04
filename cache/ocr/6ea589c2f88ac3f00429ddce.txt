@@ -1,7 +1,9 @@
 --- page 1 ---
-i T 065 261 92 56
-OE Klettgau Instandhaltung AG E buchhaltung@klettgau-instandhaltung.ch
-Kiettgau Instandhaltung AG - Gartenstrasse 81 - 8212 Neuhausen am
+Klettgau Instandhaltung AG T 065 261 92 56
+E buchhaltung@klettgau-instandhaltung.ch
+KI Gartenstrasse 81 8212 Neuhausen am Rheinfall Internet www.klettgau-instandhaltung.ch
+Schweiz
+Klettgau Instandhaltung AG· Gartenstrasse 81 - 8212 Neuhausen am
 Rheinfall
 Elsinore Research AG
 Buchhaltung
@@ -10,33 +12,43 @@ Austrasse 39
 Schweiz
 Rechnung 0033/2026
 Rechnungsdatum: 19.05.26
-Falligkeit: 18.06.26
+Fälligkeit: 18.06.26
 Beleg-Nr.: 0033/2026
 Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
-Leistungsdatum 11.05.26 - Lieferung Nr. 5681889
-Pos. Leistung Mng. Einh. Stückpreis ign Gesamtpreis
-7 Filterset Kompressor 12.00 Stk. 52.50 61%  630.-CHF
+Leistungsdatum 11.05.26· Lieferung Nr. 5681889
+Pos. Leistung Mng. Einh. Stückpreis MWST- Gesamtpreis
+Satz
+1 Filterset Kompressor 12.00 Stk. 52.50 8.1% 630.-CHF
 KLE-936
-08.05.26 - Lieferung Nr. 2719777 A
-2 Filterset Kompressor 500.00 Stk. 52.50 81% 26'250.-CHF Seo
-KLE-936 Sa
-; 02.05.26 - Lieferung Nr. 1871961 SR
-sa 3 Filterset Kompressor 150.00 Stk. 52.50 81% 7'875.- CHF CES)
-Sl ME sii
-RARA 07.05.26 - Lieferung Nr. 9363384 SI
-G MWST 8.1% von 34'755.- 2'815.16
+08.05.26· Lieferung Nr. 2719777
+2 Filterset Kompressor 500.00 Stk. 52.50 8.1% 26'250.-CHF
+KLE-936
+02.05.26· Lieferung Nr. 1871961
+3 Filterset Kompressor 150.00 Stk. 52.50 8.1% 7'875.-CHF
+KLE-936
+07.05.26· Lieferung Nr. 9363384
+Zwischensumme 34'755.-
+MWST 8.1% von 34'755.- 2'815.16
 Totalbetrag 37'570.16 CHF
 Mit freundlichen Grüssen
 --- page 2 ---
-Fa A > ww _——————__e__et_e!eda_a_my.mereeeone és ese I a RE
-ai i CH23 1517 4510 5593 0820 8 Se
-CH23 1517 4510 5593 0820 8 [O] IE ; (DÌ eee Pie ie
-Gartenstrasse 81 a rt: e e png am S
-i di ee #4,
-Raterena i Mette E i af RFO3 6686 9980 7377
-Zahibar durch sell Itri EP Zusitziiche Informationen
-Austrasse 39 : . T en L}
-H eci TE fs HL Austrasse
-CHF 3757016 È CHF 3757016
-Annahmestelle i
-Co “ati Co.
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH23 1517 4510 5593 0820 8
+Konto / Zahlbar an
+CH23 1517 4510 5593 0820 8 Klettgau Instandhaltung AG
+Klettgau Instandhaltung AG Gartenstrasse 81
+CH-8212 Neuhausen am Rheinfall
+Gartenstrasse 81
+CH-8212 Neuhausen am Rheinfall Referenz
+Referenz RF03 6686 9980 7377
+RF03 6686 9980 7377
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 0033/2026
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 37 570.16 CHF 37 570.16
+Annahmestelle

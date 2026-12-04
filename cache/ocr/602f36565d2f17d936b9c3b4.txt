@@ -1,33 +1,32 @@
 --- page 1 ---
 Hermans Data Systems NV
-@ Hermans Data Systems Stationsstraat 71
+Hermans Data Systems Stationsstraat 71
 3001 Heverlee
 Belgium
 Tel. +32 5 310 93 09
-E info@hermans-data-systems.be
+Einfo@hermans-data-systems.be
 Website www.hermans-data-systems.be
 Elsinore Research AG
 Finance Department
 Austrasse 39
 4052 Basel
 Switzerland
-.
 VAT Invoice
 Document no. 00004 Issue date 06/02/2026
-Delivery date 31/01/2026 Payment due 07/04/2026
+Delivery date31/01/2026 Payment due07/04/2026
 SKU Description Qty Units Unit price € VAT rate Total €
 HER-278 ERP base module licence 10 seats 140.00 A 1,400.00
-HER-634  Usertraining 0.25 hr 120.00 A 30.00
-A=VAT 8.1%
+HER-634 User training 0.25 hr 120.00 A 30.00
+A = VAT 8.1%
 VAT breakdown Subtotal 1,430.00
-VAT rate = Net — Tax Tax 115.83
-81% 1,430.00 115.83 ——
+VAT rate Net Tax
+Tax 115.83
+8.1% 1,430.00 115.83
 Invoice total 1,545.83 €
 Net 60 days
 Payment details
 Bank account: BE46 7091 1739 7836
 SWIFT code: AXABBE22
 We appreciate your business.
-eee
-Hermans Data Systems NV - Stationsstraat 71 - 3001 Heverlee - Tel. +32 5 310 93 09 - E info@hermans-data-systems.be - Website www. hermans-data-systems.be - VAT No.
-(CH): CHE-836.199.966 VAT - Enterprise No. BE0132218819 - Register of legal entities Heverlee - Late payment incurs statutory interest. - Registered office: Heverlee
+Hermans Data Systems NV · Stationsstraat 71· 3001 Heverlee · Tel. +32 5 310 93 09· E info@hermans-data-systems.be· Website www.hermans-data-systems.be · VAT No.
+(CH): CHE-836.199.966 VAT · Enterprise No. BEO132218819 · Register of legal entities Heverlee · Late payment incurs statutory interest. · Registered office: Heverlee

@@ -14,59 +14,58 @@ ORDINE DEL: 07/03/2026 Austrasse 39
 Svizzera
 N. IVA CLIENTE: CHE-030.006.295 IVA
 Fattura
-DATA EMISSIONE 29/03/2026 - DATA DI SCADENZA 28/05/2026 * NUMERO FATTURA
+DATA EMISSIONE 29/03/2026 · DATA DI SCADENZA 28/05/2026 · NUMERO FATTURA
 00163
 Gentili Signori,
-à eU. AL A TOTALE
-POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM nh 2 vita:
-EUR IVA EUR
-af TEL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00
-15/03/2026 - Bolla n. BL401480
-2 TEL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00
-10/03/2026 - Bolla n. BL467086
+P.U. ALIQUOTA TOTALE
+POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM EUR IVA EUR
+1 TEL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00
+15/03/2026 · Bolla n. BL401480
+2 TEL-456Costi di attivazione 1,00 forf. 165,00 A 165,00
+10/03/2026 · Bolla n. BL467086
 3 TEL-456 Costi di attivazione 1,00 forf. 165,00 A 165,00
-09/03/2026 - Bolla n. BL961109
-4 TEL-593 Abbonamento mobile 1,00 mese 31,90 A 37,50
+09/03/2026 · Bolla n. BL961109
+4 TEL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50
 Business illimitato
-21/03/2026 - Bolla n. BL294345
+21/03/2026 · Bolla n. BL294345
 5 TEL-593 Abbonamento mobile 3,00 mese 37,50 A 112,50
 Business illimitato
-11/03/2026 - Bolla n. BL125549
+11/03/2026 · Bolla n. BL125549
 6 TEL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50
 Business illimitato
-15/03/2026 - Bolla n. BL863092
-TA n ws ra condi TN, IVA SVIZZERA: P. IVA
+15/03/2026 · Bolla n. BL863092
+Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: N. IVA SVIZZERA: P. IVA
 Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-130.686.112 IVA IT17400050914
-23900 Lecco amministrazione@telecom CODICE BIC/SWIFT: REA AY-645292
+23900 Lecco amministrazione@telecom- CODICE BIC/SWIFT: REA AY-645292
 bianchi.it PLKLITNP Sede legale:
-Web www.telecom Lecco
+Web www.telecom- Lecco
 bianchi.it
 --- page 2 ---
 Pagina 2 di 2
-POS. ARTICOLO DESCRIZIONE ARTICOLO UANTITÀ UM io pol i) dina
-i Q EUR IVA EUR
-T TEL-579 Smartphone 128 GB 36,00 n. 335,00 A 12.060,00
+P.U. ALIQUOTA TOTALE
+POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM EUR IVA EUR
+7 TEL-579 Smartphone 128 GB 36,00 n. 335,00 A 12.060,00
 8 TEL-535 SIM dati IoT 3,00 mese 4,05 A 12,15
 macchine
-13/03/2026 - Bolla n. BL238688
+13/03/2026· Bolla n. BL238688
 9 TEL-535 SIM dati IoT 1,00 mese 4,05 A 4,05
 macchine
-17/03/2026 - Bolla n. BL459945
+17/03/2026· Bolla n. BL459945
 10 TEL-535 SIM dati IoT 2,00 mese 4,05 A 8,10
 macchine
-14/03/2026 + Bolla n. BL437055
-11  TEL-535 SIM dati IoT 1,00 mese 4,05 A 4,05
+14/03/2026· Bolla n. BL437055
+11 TEL-535 SIM dati IoT 1,00 mese 4,05 A 4,05
 macchine
-10/03/2026 - Bolla n. BL920324
-A = IVA 8,1
+10/03/2026· Bolla n. BL920324
+A = IVA 8,1%
 IMPONIBILE 12.770,85
 IVA 8,1% DI 12.770,85 1.034,44
 TOTALE EUR 13.805,29
 Termini di pagamento: 60 giorni netto
 Distinti saluti
-Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: ; i (NL EVA SVIZZERA: P. IVA RE
-Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-130.686.112 IVA 1717400050914
-23900 Lecco amministrazione@telecom CODICE BIC/SWIFT: REA AY-645292
+Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: N. IVA SVIZZERA: P. IVA
+Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-130.686.112 IVA IT17400050914
+23900 Lecco amministrazione@telecom- CODICE BIC/SWIFT: REA AY-645292
 bianchi.it PLKLITNP Sede legale:
-Web www.telecom Lecco
+Web www.telecom- Lecco
 bianchi.it

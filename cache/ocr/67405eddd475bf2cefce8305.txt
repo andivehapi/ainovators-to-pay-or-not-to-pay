@@ -5,9 +5,9 @@ Poststrasse 84
 9100 Herisau
 Schweiz
 T +41 36 311 55 64
-E info@landolt-beratung.ch
+Einfo@landolt-beratung.ch
 W www.landolt-beratung.ch
-Landolt Beratung GmbH - Poststrasse 84 - 9100 Herisou Lieferung Nr 65966-6
+Landolt Beratung GmbH· Poststrasse 84- 9100 Herisau Lieferung Nr. 65966-6
 Elsinore Research AG
 z.H. Finanzabteilung
 Austrasse 39
@@ -15,7 +15,7 @@ Austrasse 39
 Schweiz
 Herisau, 16.02.2026
 Rechnung
-Beleg-Nr Fälligkeit
+Beleg-Nr. Fälligkeit
 00018 17.04.2026
 Beschreibung Anz. Preis EUR MWST-Satz Betrag EUR
 Datenanalyse Junior Consultant 4 Std 145.00 8.10% 580.00
@@ -27,24 +27,26 @@ MWST 8.10% von 2 455.00 198.86
 Zu bezahlen EUR 2 653.86
 Bitte begleichen Sie den Betrag innert 60 Tagen.
 Mit freundlichen Grüssen
-Landolt Beratung GmbH - Poststrasse 84 9100 Herisau - T +41 36 311 55 64 E info@landolt-beratung.ch - W www.iar dolt-beratung.ch
-MWST: CHE-883.859.596 MWST - Gerichtsstand ist Herisau
+Landolt Beratung GmbH·Poststrasse 84·9100 Herisau·T +41 36 311 55 64 ·E info@landolt-beratung.ch·W www.landolt-beratung.ch
+MWST: CHE-883.859.596 MWST·Gerichtsstand ist Herisau.
 --- page 2 ---
-Empfangsschein i  Zahiteil Konto / Zahlbar an
-s S ; CHO3 3046 3603 1123 2514 5
-CH03 3046 3603 1123 2514 5 ; Gli i TRA EI eee GmbH
-Landolt Beratung GmbH ti ER pr à pros ne
-CH-9100 Herisau ; ‘gfﬂ. KL Roterenz
-Referenz | pie ite peo (dial E —86 03114 95092 30862 37475 53175
-86 03114 95092 30862 37475 53175 i ET Sura.
-Zahibar durch oF Fae ' à PELI | Zusätzliche Informationen
-Elsinore Research AG ; Ps Bre url Reyes Rechnung 00018
-Austrasse 39 i int Th hore da
-CH-4052 Basel a E, Zahibar durch
-
-: nr TTL Pa f Es Elsinore Research AG
-
-E x oi 430 à Austrasse 39
-
-; @_—r‚ a A Z CH-4052 Basel
-EUR 2653.86 i EUR 265386
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH03 3046 3603 1123 2514 5
+Konto / Zahlbar an Landolt Beratung GmbH
+CH03 3046 3603 1123 2514 5
+Poststrasse 84
+Landolt Beratung GmbH x CH-9100 Herisau
+Poststrasse 84
+CH-9100 Herisau Referenz
+Referenz 86 03114 95092 30862 37475 53175
+86 03114 95092 30862 37475 53175
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 00018
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+EUR 2 653.86 EUR 2 653.86
+Annahmestelle

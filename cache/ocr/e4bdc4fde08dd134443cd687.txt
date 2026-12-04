@@ -1,74 +1,73 @@
 --- page 1 ---
-Tel. 063 559 0193
-Klettgau Insurance GmbH E-mail finance@klettgau-insurance.ch
-Allmendstrasse 80 x Web wwwklettgau-insurance.ch
+Klettgau Insurance GmbH Tel. 063 559 01 93
+E-mail finance@klettgau-insurance.ch
+Allmendstrasse 80 Web www.klettgau-insurance.ch
 8212 Neuhausen am Rheinfall
 Switzerland
-Period 01.01.2026 - 31.01.2026 Elsinore Research AG
-Client ID K-14627 ieee
-Account manager L. Achermann agi ms
+Period 01.01.2026 -31.01.2026 Elsinore Research AG
+Client ID K-14627 Austrasse 39
+4052 Basel
+Account manager L. Achermann
 Switzerland
 VAT Invoice
-Issue date 28.02.2026 - Pay by 29.04.2026 - Invoice No 2026-0010
-Item = Item Qty. Rate VAT Amount
-code
-1 SYR-761 Temporary worker, production assistant 3 hours 4300 81% EUR 12900
-22.02.2026 - Delivery no. BL128454
-2 SYR-761 Temporary worker, production assistant 120 hours 4300 81%  EUR516000
-16.02.2026 - Delivery no. BL866328
-3 SYR-761 Temporary worker, production assistant 8 hours 4300 81% EUR 344.00
-27.02.2026 - Delivery no. BL360091
-4 SYR-761 Temporary worker, production assistant 120 hours 4300 81%  EUR516000
-2702.2026 - Delivery no. BL645083
-5 SYR-761 Temporary worker, production assistant 40 hours 4300 81%  EUR172000
-21.02.2026 - Delivery no. BL210333
-6 SYR-349 Permanent placement fee 1lumpsum 1950000 81% EUR 19'500.00
-27.02.2026 - Delivery no. BL718070
-7 SYR-349 Permanent placement fee 1lumpsum 1950000 81% EUR 19'500.00
-20.02.2026 - Delivery no. BL501425
-8 SYR-349 Permanent placement fee 1lumpsum 1950000 81% EUR 1950000
-15.02.2026 - Delivery no. BL337155
-9 SYR-610 Temporary worker, electronics technician 3 hours 82.50 81% EUR 247.50
-2102.2026 - Delivery no. BL721850
-10  SYR-610 Temporary worker, electronics technician 8 hours 82.50 81% EUR 660.00
-2102.2026 - Delivery no. BL512808
-n SYR-610 Temporary worker, electronics technician 4hours 8250 81% EUR 330.00
-25.02.2026 - Delivery no. BL782920
-Klettgau Insurance GmbH Tel. 063 559 0193 Bank account UID Place ofjurisdiction
-Allmendstrasse 80 E-mail CH10 1200 98169957 00596  CHE-284 421555 VAT  Neuhausen am Rheinfall
-8212 Neuhausen am Rheinfall finance@klettgau- Remittance reference
-insurance. ch RFOS 8687 4381 7007
+Issue date 28.02.2026· Pay by 29.04.2026 ·Invoice No 2026-0010
+Product
+Item code Item Qty. Rate VAT Amount
+1 SYR-761 Temporary worker, production assistant 3 hours 43.00 8.1% EUR 129.00
+22.02.2026 · Delivery no. BL128454
+2 SYR-761 Temporary worker, production assistant 120 hours 43.00 8.1% EUR 5'160.00
+16.02.2026· Delivery no. BL866328
+3 SYR-761 Temporary worker, production assistant 8 hours 43.00 8.1 % EUR 344.00
+27.02.2026 · Delivery no. BL360091
+4 SYR-761 Temporary worker, production assistant 120 hours 43.00 8.1 % EUR 5'160.00
+27.02.2026 · Delivery no. BL645083
+5 SYR-761 Temporary worker, production assistant 40 hours 43.00 8.1% EUR 1'720.00
+21.02.2026 · Delivery no. BL210333
+6 SYR-349 Permanent placement fee 1lump sum 19'500.00 8.1% EUR 19'500.00
+27.02.2026 · Delivery no. BL718070
+7 SYR-349 Permanent placement fee 1lump sum 19'500.00 8.1% EUR 19'500.00
+20.02.2026· Delivery no. BL501425
+8 SYR-349 Permanent placement fee 1lump sum 19'500.00 8.1% EUR 19'500.00
+15.02.2026 · Delivery no. BL337155
+9 SYR-610 Temporary worker, electronics technician 3 hours 82.50 8.1% EUR 247.50
+21.02.2026 · Delivery no. BL721850
+10 SYR-610 Temporary worker, electronics technician 8 hours 82.50 8.1% EUR 660.00
+21.02.2026 · Delivery no. BL512808
+11 SYR-610Temporary worker, electronics technician 4 hours 82.50 8.1 % EUR 330.00
+25.02.2026 · Delivery no. BL782920
+Klettgau Insurance GmbH Tel. 063 559 01 93 Bank account: UID: Place ofjurisdiction:
+Allmendstrasse 80 E-mail CH10 1200 9816 9957 0059 6 CHE-284.421.555 VAT Neuhausen am Rheinfall.
+8212 Neuhausen am Rheinfall finance@klettgau- Remittance reference:
+insurance.ch RF05 8687 43817007
 Web www.klettgau-
 insurance.ch
 --- page 2 ---
-Item Item Qty. Rate VAT Amount
+Item Product Item Qty. Rate VAT Amount
 code
-12 SYR-610 Temporary worker, electronics technician 075 hours 8250 81% EUR 6188
-19.02.2026 - Delivery no. BL639974
-13 SYR-610 Temporary worker, electronics technician 10 hours 82.50 81% EUR 825.00
-22.02.2026 - Delivery no. BL256658
-14 SYR-610 Temporary worker, electronics technician 5 hours 82.50 81% EUR 412.50
-25.02.2026 - Delivery no. BL100463
-15 SYR-881 Overtime surcharge 25% 160 hours 2000 81% EUR 3'200.00
-23.02.2026 - Delivery no. BL974451
-16 SYR-881 Overtime surcharge 25% 40 hours 20.00 81% EUR 800.00
-23.02.2026 - Delivery no. BL998224
-17 SYR-881 Overtime surcharge 25% 15 hours 2000 81% EUR 3000
-18.02.2026 - Delivery no. BL119511
-18 SYR-881 Overtime surcharge 25% 3 hours 20.00 81% EUR 60.00
-21.02.2026 - Delivery no. BL616929
-19 SYR-881 Overtime surcharge 25% 8 hours 20.00 81% EUR 160.00
-19.02.2026 Delivery no. BL937188
-VAT summary Subtotal 77799.88
-_- set Tax Tax 6'30179
-_81% _T779988 _ _6'30179 n i
-Amount due EUR 84’101.67
-HE
-ri sas - 4} Scan to pay
-Aa n
-OS a
-Allmendstrasse 80 E-mail CH10 1200 9816 9957 0059 6 CHE-284.421.555 VAT Neuhausen am Rheinfall
-8212 Neuhausen am Rheinfall finance@klettgau- Remittance reference
-insurance.ch RFOS 8687 4381 7007
+12 SYR-610 Temporary worker, electronics technician 0.75 hours 82.50 8.1% EUR 61.88
+19.02.2026·Delivery no. BL639974
+13 SYR-610 Temporary worker, electronics technician 10 hours 82.50 8.1% EUR 825.00
+22.02.2026· Delivery no. BL256658
+14 SYR-610 Temporary worker, electronics technician 5 hours 82.50 8.1% EUR 412.50
+25.02.2026· Delivery no. BL100463
+15 SYR-881 Overtime surcharge 25 % 160 hours 20.00 8.1% EUR 3'200.00
+23.02.2026 · Delivery no. BL974451
+16 SYR-881 Overtime surcharge 25 % 40 hours 20.00 8.1% EUR 800.00
+23.02.2026· Delivery no. BL998224
+17 SYR-881 Overtime surcharge 25 % 1.5 hours 20.00 8.1% EUR 30.00
+18.02.2026· Delivery no. BL119511
+18 SYR-881 Overtime surcharge 25 % 3 hours 20.00 8.1% EUR 60.00
+21.02.2026 · Delivery no. BL616929
+19 SYR-881 Overtime surcharge 25 % 8 hours 20.00 8.1% EUR 160.00
+19.02.2026· Delivery no. BL937188
+VAT summary Subtotal 77'799.88
+VAT Net Tax Tax 6'301.79
+8.1% 77799.88 6'301.79
+Amount due EUR 84'101.67
+Scan to pay
+Klettgau Insurance GmbH Tel. 063 559 01 93 Bank account: UID: Place of jurisdiction:
+Allmendstrasse 80 E-mail CH10 1200 9816 9957 0059 6 CHE-284.421.555 VAT Neuhausen am Rheinfall.
+8212 Neuhausen am Rheinfall finance@klettgau- Remittance reference:
+insurance.ch RF05 8687 4381 7007
 Web www.klettgau-
 insurance.ch

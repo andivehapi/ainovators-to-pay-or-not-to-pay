@@ -1,11 +1,10 @@
 --- page 1 ---
 1/2
-Baselbiet Food Service AG Cane FARSI
-E invoices@baselbiet-food-service.ch
-Alpenstrasse 4 W www.baselbiet-food-service.ch
-4133 Pratteln i )
+Baselbiet Food Service AG T +41 (0)45 816 85 71
+BF Alpenstrasse 4 Einvoices@baselbiet-food-service.ch W www.baselbiet-food-service.ch
+4133 Pratteln
 Switzerland
-Baselbiet Food Service AG - Alpenstrasse 4 : 4133 Pratteln
+Baselbiet Food Service AG·Alpenstrasse 4·4133 Pratteln
 Elsinore Research AG
 Finance Department
 Austrasse 39
@@ -16,43 +15,41 @@ Tax Invoice
 Invoice #
 0037/2025
 Thank you for your order. We invoice you as follows:
-Billing period 2025-05-01 — 2025-05-31: Order date 2025-05-19
-Details Qty. UoM Rate VAT% Amount
-ET a ir Te NP Me
+Billing period 2025-05-01- 2025-05-31·0rder date 2025-05-19
+Details Qty. UoM Rate VAT % Amount
 Sandwich platter, 20 pieces 2 units 62.50 2.6% 125.00
 BAS-293
-2025-05-27 - Delivery no. 95742-5
+2025-05-27·Delivery no.95742-5
 Gruyère cheese 400 kg 24.50 2.6% 9'800.00
 BAS-249
-2025-06-01 - Delivery no. 46952-1
-Gruyère cheese 750 kg 24.50 2.6%  18'375.00
+2025-06-01·Delivery no. 46952-1
+Gruyère cheese 750 kg 24.50 2.6% 18′375.00
 BAS-249
-2025-05-27 - Delivery no. 63150-4
-Gruyère cheese 12 kg 24.50 2.6% 29.40
+2025-05-27·Delivery no. 63150-4
+Gruyère cheese 1.2 kg 24.50 2.6% 29.40
 BAS-249
-2025-05-29 - Delivery no. 37061-8
+2025-05-29·Delivery no. 37061-8
 Delivery flat fee 1 lump sum 20.00 2.6% 20.00
 BAS-565
-2025-06-03 : Delivery no. 97527-7
+2025-06-03·Delivery no. 97527-7
 Croissants, pack of 50 5 units 38.00 2.6% 190.00
 BAS-207
-2025-06-03 - Delivery no. 25138-6
+2025-06-03·Delivery no. 25138-6
 Croissants, pack of 50 1 units 38.00 2.6% 38.00
 BAS-207
-Z
 Baselbiet Food Service AG T +41 (0)45 816 85 71 VAT No.: CHE-602.113.724 VAT Place of jurisdiction: Pratteln.
 Alpenstrasse 4 E invoices@baselbiet-food-service.ch
 4133 Pratteln W www.baselbiet-food-service.ch
 --- page 2 ---
 2/2
-Details Qty. UoM Rate VAT% Amount
-2025-05-31: Delivery no. 30721-5
-Croissants, pack of 50 50 units 38.00 2.6% 1900.00
+Details Qty. UoM Rate VAT % Amount
+2025-05-31· Delivery no. 30721-5
+Croissants, pack of 50 50 units 38.00 2.6% 1'900.00
 BAS-207
-2025-05-30 - Delivery no. 13034-4
-Event service staff 320r 49.50 8.1% 1'584.00
+2025-05-30·Delivery no.13034-4
+Event service staff 32 hr 49.50 8.1% 1'584.00
 BAS-330
-2025-05-29 : Delivery no. 95842-8
+2025-05-29·Delivery no.95842-8
 Total before VAT CHF 32'061.40
 Plus VAT 2.6% on 30'477.40 792.41
 Plus VAT 8.1% on 1'584.00 128.30
@@ -61,5 +58,5 @@ Due date: 2025-08-11
 Banking
 Bank account: CH82 2846 9938 6367 9442 1
 Baselbiet Food Service AG T +41 (0)45 816 85 71 VAT No.: CHE-602.113.724 VAT Place of jurisdiction: Pratteln.
-Alpenstrasse 4 E invoices@baselbiet-food-service.ch
-4133 Pratteln W www.baselbiet-food-service.ch
+Alpenstrasse 4 Einvoices@baselbiet-food-service.ch
+4133 Pratteln Wwww.baselbiet-food-service.ch

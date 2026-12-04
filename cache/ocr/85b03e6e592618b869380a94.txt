@@ -1,27 +1,34 @@
 --- page 1 ---
-ee LE CORÉEN
-i Phone +41 (0)55 525 45 89
-o E invoices@mercier-rossier.ch Mercier & dipienan’ SA
-www.mercier-rossier.ch dai psi
-“ea PAYMENT DUE 13.09.2024 Austrasse 39
+1/2
+Phone +41 (0)55 525 45 89 Mercier & Rossier SA
+E invoices@mercier-rossier.ch
+www.mercier-rossier.ch Rue du Village 134
+2720 Tramelan
+Switzerland
+Elsinore Research AG
+DATE OF ISSUE 14.08.2024 Attn: Accounts Payable
+PAYMENT DUE 13.09.2024 Austrasse 39
 INVOICE NO 00002 4052 Basel
-Ea Switzerland
-i VAT Invoice os
-doi Dear Sir or Madam,
-li We are pleased to invoice you for the following:
-ORDER DATE 23.07.2024 - ORDER NO. 983114
+Switzerland
+VAT Invoice
+Dear Sir or Madam,
+We are pleased to invoice you for the following:
+ORDER DATE 23.07.2024 · ORDER NO. 983114
 PRICE TAX TOTAL
-# PARTICULARS QTY rn. pare
+# PARTICULARS QTY
+FR. RATE FR.
 1 Printing plate costs 1.00 lump sum 415.00 8.1 % 415.-
 MER-353
-2 Double-wall folding box 600 x 400 x 400 mm 1.00 pc 2.60 8.1 % 2.60
+2 Double-wall folding box 600 × 400 x 400 mm 1.00 pc 2.60 8.1 % 2.60
 MER-897
-3 Edge protectors, pack of 100 10.00 pc 51:00 8.1% 510
+3 Edge protectors, pack of 100 10.00 pc 51.00 8.1 % 510.-
 MER-867
-VAT BREAKDOWN NET AMOUNT 927.60 Re reat
-8.1 % 927.60 75.14 j ESE
-Please pay within 30 days of the invoice date. È si
-We appreciate your business. | *;
+VAT BREAKDOWN NET AMOUNT 927.60
+TAX RATE TAXABLE AMOUNT TAX TAX 75.14
+8.1 % 927.60 75.14
+TOTAL Fr. 1'002.74
+Please pay within 30 days of the invoice date.
+We appreciate your business.
 Mercier & Rossier SA Phone +41 (0)55 525 45 89 UID: CHE-778.893.888 Place of jurisdiction: Tramelan.
 Rue du Village 134 E invoices@mercier-rossier.ch
 2720 Tramelan www.mercier-rossier.ch

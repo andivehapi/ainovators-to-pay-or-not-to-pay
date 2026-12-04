@@ -2,43 +2,52 @@
 Industriegase Bucher GmbH
 Bahnhofstrasse 92
 CH-4500 Solothurn
-—_—
-Faktura-Nr. 0035/2025
+Tel. +41 (0)98 900 88 36 Mail rechnungen@industriegase-bucher.ch W www.industriegase-bucher.ch
+Faktura-Nr. 0035/2025 Industriegase Bucher GmbH - Bahnhofstrasse 92- 4500 Solothum
 Rechnungsdatum 13. November 2025 Elsinore Research AG
 Austrasse 39
 CH-4052 Basel
 Ihre MWST-Nr.: CHE-030.006.295 MWST
 Faktura
 Auftrags-Nr. PO-499300
-MWST-
-Pos. Bezeichnung Mng. Einheit Einzelpreis Pra Gesamtpreis
-EE EEC CINE IEEE SI
-L Stickstoff 5.0, Flaschenbündel 3 Stk 795.00 A 2°385.00
-2 Getriebeòl CLP 220 soo L 13.00 A 19'500.00
-3 Entsorgung Altòl 1 Psch 185.00 A 185.00
-“ Schraubensicherung mittelfest, 50 mi 3 Stk 18.50 A 55.50
-Steuerbeträge Total netto CHF 22°125.50
-MWST-Satz Nettobetrag Steuerbetrag Steuerbetrag 179217
-81% 2225.50 1792.17
+Pos. Bezeichnung Mng. Einheit Einzelpreis MWST- Gesamtpreis
+Satz
+1 Stickstoff 5.0, Flaschenbündel 3 Stk 795.00 A 2'385.00
+IND-806
+2 Getriebeöl CLP 220 1'500 L 13.00 A 19'500.00
+IND-210
+3 Entsorgung Altöl 1 Psch. 185.00 A 185.00
+IND-659
+4 Schraubensicherung mittelfest, 50 ml 3 Stk 18.50 A 55.50
+IND-372
+A =MWST8.1%
+Steuerbeträge Total netto CHF 22'125.50
+MWST-Satz Nettobetrag Steuerbetrag Steuerbetrag 1792.17
+8.1% 22125.50 1792.17
 Zu bezahlen CHF 23'917.67
 Zahlungskonditionen: 20 Tage netto
 Fällig am: 3. Dezember 2025
-Besten Dank für Ihren Auftrag
+Besten Dank für Ihren Auftrag.
+Industriegase Bucher GmbH Tel. +41 (0)98 900 88 36 MWST-Nr.: CHE-503.844.793 MWST
+Bahnhofstrasse 92 Mailrechnungen@industriegase-bucher.ch
+4500 Solothurn W www.industriegase-bucher.ch
 --- page 2 ---
-ne .....
-fang i Zahiteil Konto / Zahibar an
-_- — } CHS1 1024 3387 3119 2345 0
-Komo / Zahlbar an ; N Industriegase Bucher GmbH
-CHS1 1024 3387 3119 2345 0 ; © pos lamas dò
-hey di Bahnhofstrasse
-Industriegase Bucher GmbH X = ee h° ig? take de, — CH-4500 Solothurn
-Bahnhofstrasse 92 ae * 4 * Cas “+r;
-CH-4500 Solothurn S "i ta LT. v A 7 Referenz
-Reterene i “e xr | nid = RF58 6384 7338 4672
-RF58 6384 7338 4672 | ii x :
-Zahibar durch | eee Le ' D rt a ea si
-Elsinore Research AG ; Ret À] Ex „a —
-Austrasse 39 : TRO . dr
-; v ni Zahibar durch
-| CAFE, Me] CH-4052 Basel
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH51 1024 3387 3119 2345 0
+Konto / Zahlbar an Industriegase Bucher GmbH
+CH51 1024 3387 3119 2345 0 Bahnhofstrasse 92
+Industriegase Bucher GmbH CH-4500 Solothurn
+Bahnhofstrasse 92
+CH-4500 Solothurn Referenz
+Referenz RF58 6384 7338 4672
+RF58 6384 7338 4672
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Faktura 0035/2025
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
 CHF 23 917.67 CHF 23 917.67
+Annahmestelle

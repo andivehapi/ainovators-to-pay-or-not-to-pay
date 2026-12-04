@@ -1,58 +1,68 @@
 --- page 1 ---
 Page 1 sur 2
-1290 Versoix phase
+Hôtels Léman SA Tél +41 95 009 29 03
+Courrielinfo@hotels-leman.com
+HL Rue des Moulins 88 W www.hotels-leman.com
+1290 Versoix
 Suisse
-Hôtels Léman SA - Rue des Moulins 88 : 1290 Versoix
-Elsinore Research AG cong oe facture 21.05.2025
-Comptabilité fournisseurs N° de livraison LS-967587
+Hôtels Léman SA· Rue des Moulins 88 · 1290 Versoix
+Date de facture 21.05.2025
+Elsinore Research AG
+N° de livraison LS-967587
+Comptabilité fournisseurs
 Austrasse 39 Date de commande 15.04.2025
 4052 Basel Date de prestation 18.05.2025
 Suisse Réf. client K-42514
-N° facture 0009/2025
+N°facture 0009/2025
 Facture
 Madame, Monsieur,
 Nous nous permettons de vous facturer :
-[espion [té] © pau.] montant ir
-i Forfait séminaire par personne 1.00 | 115.00 / jour(s) EUR 115.00
+N° Description Qté P.U. Montant HT
+1 Forfait séminaire par personne 1.00 115.00 / jour(s) EUR 115.00
 HOT-734
-Forfait séminaire par personne 2.00 | 115.00 / jour(s) EUR 230.00
+10.05.2025·N° de livraison LS-118049
+2 Forfait séminaire par personne 2.00 115.00 / jour(s) EUR 230.00
 HOT-734
-Forfait séminaire par personne 0.50 | 115.00 / jour(s) EUR 57.50
+15.05.2025·N°de livraison LS-523737
+3 Forfait séminaire par personne 0.50 115.00 / jour(s) EUR 57.50
 HOT-734
-4 Dîner menu 1.00 | 50.50 / pièce(s) EUR 50.50
+12.05.2025·N° de livraison LS-457663
+4 Dîner menu 1.00 50.50 / pièce(s) EUR 50.50
 HOT-358
-Dîner menu 50.00 | 50.50 / pièce(s) | EUR 2'525.00
+11.05.2025 · N° de livraison LS-178010
+5 Dîner menu 50.00 50.50 / pièce(s) EUR 2'525.00
 HOT-358
-Dîner menu 48.00 | 50.50 / pièce(s) | EUR 2'424.00
+18.05.2025·N° de livraison LS-834617
+6 Dîner menu 48.00 50.50 / pièce(s) EUR 2'424.00
 HOT-358
-7 Location salle de séminaire 4.00 | 380.00 / jour(s) | EUR 1'520.00
+09.05.2025·N°de livraison LS-688453
+7 Location salle de séminaire 4.00 380.00 / jour(s) EUR 1'520.00
 HOT-686
 Récapitulatif TVA Total HT 6'922.00
-TVA 560.68
-A
+Taux TVA Base imposable TVA TVA 560.68
+8.10% 6'922.00 560.68
 Montant total EUR 7'482.68
 Date d'échéance: 31.05.2025
-Hôtels Léman SA : Rue des Moulins 88 - 1290 Versoix - Tél +41 95 009 29 03 - Courriel info@hotels-leman.com - W www.hotels-leman.com : N° IDE:
+Hôtels Léman SA·Rue des Moulins 88·1290 Versoix·Tél +41 95 009 29 03· Courriel info@hotels-leman.com·W www.hotels-leman.com·N°IDE:
 CHE-844.252.864 TVA
 --- page 2 ---
--........-.-*......-.-.....„..--.........-.-.......-‚.-......‚_--.-....‚...---........----........---.........---......-----....v..---.-..„.---.--......----....v..---.--..v_..----....
-Récépissé i Section paiement Compte / Payable à
-Compte / Payable à CH58 3059 2499 2410 1211 1
-; . Hötels Leman SA
-CH58 3059 2499 2410 1211 1 : = H er.
-Hôtels Léman SA x [=] MU fata n big È [n] oe precisi 88
-ph meo 88 ; tee He E È:
-S nie 3 Lire. I) a vir O Référence
-Référence : Re pe Mai (Tir “5 20 95870 19850 18846 39401 16561
-: ie Be"; es
-20 95870 19850 18846 39401 16561 ; È ae Th il 5
-Payable par of, ha rd o fi Informations supplémentaires
-Elsinore Research AG Aix a Ce ch ory = Facture 0009/2025
-Austrasse 39 E cda,
-: rs - M » Ore Payable par
-CHISSA } pera Lt. Fae Cal Elsinore Research AG
-; DA, wa TRS PEN ] Austrasse 39
-i Es MES cH-4052 Basel
-Monnaie Montant - Monnaie Montant
-EUR 7482.68 i EUR 7482.68
-Point de dépôt i
+Récépissé Section paiement Compte / Payable à
+CH58 3059 2499 2410 1211 1
+Compte / Payable à
+CH58 3059 2499 2410 1211 1 Hôtels Léman SA
+Hôtels Léman SA Rue des Moulins 88
+Rue des Moulins 88 CH-1290 Versoix
+CH-1290 Versoix
+Référence
+Référence 20 95870 19850 18846 39401 16561
+20 95870 19850 18846 39401 16561
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 0009/2025
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+EUR7482.68 EUR 7 482.68
+Point de dépôt

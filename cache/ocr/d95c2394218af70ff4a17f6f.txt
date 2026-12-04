@@ -3,45 +3,47 @@ Chrsten Management AG
 Breitenstrasse 135
 8004 Zürich
 Schweiz
-t CHE-014.506.955
-Elsinore Research AG ‘\uskunft N. Rohner
-Kreditorenbuchhaltung \ 01.04.2025 — 30.04.2025
-Austrasse 39 f n-N BL627051
-4052 Basel \ 03.05.2025
-Schweiz ;
-I 13.05.2025
-! 00052
+Unternehmens-Nr.:CHE-014.506.955
+T 086 093 63 35 E-Mail buchhaltung@chrsten-management.ch www.chrsten-management.ch
+Chrsten Management AG · Breitenstrasse 135 -8004 Zürich
+Elsinore Research AG Auskunft N. Rohner
+Kreditorenbuchhaltung Abrechnungsperiode 01.04.2025-30.04.2025
+Austrasse 39 Lieferschein-Nr. BL627051
+4052 Basel Auftragsdatum 03.05.2025
+Schweiz
+Datum 13.05.2025
+Rechnungsnummer 00052
 Rechnung 00052
-Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung
-Nr. Artikelbezeichnung Code Anzahl Ansatz Total
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+Nr. Artikelbezeichnung Code Anzah1 Ansatz Total
 1 Gutachten Maschinensicherheit CHR-222 1.00 pausch. 1550.00 1550.00
 2 Reisespesen CHR-224 1.00 pausch. 63.00 63.00
 3 Beratung Senior Consultant CHR-367 1.00 Std. 225.00 225.00
-5 Zwischentotal Fr. 1838.00
-MIST  Basis MuST-Betrag MWST-Betrag 148.88
-8.1 1838.00 148.88 Sn na diana N
+Mehrwertsteuer Zwischentotal Fr. 1838.00
+MWST Basis MWST-Betrag MWST-Betrag 148.88
+8.1 % 1838.00 148.88
 Total Fr. 1986.88
-Bitte begleichen Sie den Betrag innert 30 Tagen
+Bitte begleichen Sie den Betrag innert 3o Tagen.
 Bitte überweisen Sie Fr. 1986.88 bis 12.06.2025 auf unser Konto CH6031768691892862795.
 Mit freundlichen Grüssen
-ui rt... ili
-Empfangsschein i Zahiteil Konto / Zahibar an
-Konto / Zahibar an CH60 3176 8691 8928 6279 5
-CH60 3176 8691 8928 6279 5 i aaa DÌ alati ne
-Chrsten Management AG 3 : fry “oh.
-x: 5 "Th, r TR CH-8004 Zürich
-Breitenstrasse 135 : a hs a et ye
-CH-8004 Zürich i RIE BED “ry
-: B A y Referenz
-Reterenz | META by ute —52 34690 55842 93473 36527 16441
-52 34690 55842 93473 36527 16441 i Dr CL i
-Zahlbar durch i IE A: na in Fis Æ Zusatziiche Informationen
-Elsinore Research AG SE ee “I Si : be fa: Rechnung 00052
-Austrasse 39 ; . LH Ag
-S : Et Leur. Zahlbar durch
-CH-4052 Basel : Da 1 Ia: Is Ta MH Elsinore Research AG
-: Li of co“ Austrasse 39
-: [a] — dr al: S of. ce CH-4052 Basel
-Währung Betrag Wahrung Betrag
-CHF 1 986.88 ! CHF 1 986.88
-Annahmestelle :
+Gerichtsstand ist Zürich.
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH60 3176 8691 8928 6279 5
+Konto / Zahlbar an Chrsten Management AG
+CH60 3176 8691 8928 6279 5
+Breitenstrasse 135
+Chrsten Management AG CH-8004 Zürich
+Breitenstrasse 135
+CH-8004 Zürich Referenz
+Referenz 52 34690 55842 93473 36527 16441
+52 34690 55842 93473 36527 16441
+Zusätzliche Informationen
+Zahlbar durch
+Elsinore Research AG Rechnung 00052
+Austrasse 39 Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 1 986.88 CHF 1 986.88
+Annahmestelle

@@ -1,13 +1,15 @@
 --- page 1 ---
 Page 1 of 1
+图
 Brunner Repairs AG
 Birkenweg 16
 CH-6060 Sarnen
 Phone +41 49 049 97 41 Email invoices@brunner-repairs.ch Website www.brunner-repairs.ch
-Dispatch note DN 368387 Elsinore Research AG
-Account manager F.Kunz Finance Department
-Billing period 01.10.2024 — 31.10.2024 agape sa
-Customer no. D327062
+Dispatch noteDN 368387 Elsinore Research AG
+Account manager F. Kunz Finance Department
+Billing period 01.10.2024-31.10.2024 Austrasse 39
+CH-4052 Basel
+Customer no.D327062
 VAT Invoice
 Invoice number 00041
 Invoice date 27.11.2024
@@ -16,18 +18,18 @@ Thank you for your order. We invoice you as follows:
 No. Description Quantity Rate Line total
 1 Call-out charge 1 flat 85.00 85.00
 BRU-573
-14.11.2024 - Dispatch note DN 541068
+14.11.2024 · Dispatch note DN 541068
 2 Call-out charge 1 flat 85.00 85.00
 BRU-573
-24.11.2024 - Dispatch note DN 727470 >
-3 Hydraulic oil HLP 46, 201 30 units 84.00 2'520.00
+24.11.2024 · Dispatch note DN 727470
+3 Hydraulic oil HLP 46, 20 I 30 units 84.00 2'520.00
 BRU-254
 VAT breakdown Net amount Fr. 2'690.00
-VAT rate Taxable amount VAT amount VAT ha 217.89
+VAT rate Taxable amount VAT amount VAT amount 217.89
 8.1% 2'690.00 217.89
-RUE IA Total Fr. 2'907.89
+Total Fr. 2'907.89
 Banking
 IBAN: CH73 2087 1503 8563 0761 7
 Kind regards
-Brunner Repairs AG - Birkenweg 16 - 6060 Samen - Phone +41 49 049 97 41 - Email invoices@brunner-repairs.ch - Website www.brunner-
-repairs.ch - VAT No.: CHE-795.122.289 VAT - Place of jurisdiction: Sarnen.
+Brunner Repairs AG · Birkenweg 16 · 6060 Sarnen - Phone +41 49 049 97 41 · Email invoices@brunner-repairs.ch · Website www.brunner-
+repairs.ch· VAT No.: CHE-795.122.289 VAT· Place of jurisdiction: Sarnen.

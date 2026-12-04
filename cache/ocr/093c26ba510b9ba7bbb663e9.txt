@@ -1,58 +1,55 @@
 --- page 1 ---
+PB
 Perrin & Brnier SA
 Chemin de l'Usine 40
 CH-1450 Sainte-Croix
-Company UID: CHE-935134.841
-Phone +41 (0)27 563 74 67 E-mail info@perrin-brnier.com W www.perrin-brnier.com
-Perrin & Brnier SA - Chemin de l'Usine 40 - 1450 Sainte-Croix
+Company UID: CHE-935.134.841
+Phone+41(0)2756374 67 E-mailinfo@perrin-brnier.com W www.perrin-brnier.com
+Perrin & Brnier SA · Chemin de l'Usine 40 · 1450 Sainte-Croix
 Elsinore Research AG
 Attn: Accounts Payable
 Austrasse 39
 CH-4052 Basel
 Customer UID: CHE-030.006.295
-.
 Tax Invoice 00042
-Period 01.04.2026 — 30.04.2026 - Handled by T. Cretton : Dispatch note 4128077 :
-Customer no. 429006 - Invoice date 13.05.2026 : Payment due 12.06.2026
+Period01.04.2026-30.04.2026·Handled byT.Cretton·Dispatch note4128077
+Customer no.429006·Invoice date13.05.2026·Payment due 12.06.2026
 Please find below our invoice for the following:
 Unit VAT Net
-No. Service Part no. Quantity Unit cut 7 a
-a _
+No. Service Part no. Quantity Unit cost 0% amount
 1 Water-miscible cutting fluid PER-122 120 litres 5.05 A CHF 606.-
-28.04.2026 - Dispatch note 5830353
+28.04.2026· Dispatch note 5830353
 2 Cylinder rental PER-364 1 months 17.50 A CHF 17.50
-28.04.2026 : Dispatch note 3558267
-3  Medium-strength PER-343 150 units 27.00 A CHF 4'050-
+28.04.2026·Dispatch note 3558267
+3 Medium-strength PER-343 150 units 27.00 A CHF 4'050.-
 threadlocker, 50 ml
-27.04.2026 - Dispatch note 9557135
-A = VAT 810%
-Net amount 4673.50
-Plus VAT 810% on 4'673.50 378.55
-O i rl =——1mÀ21_ y7 PP  _ j
+27.04.2026·Dispatch note 9557135
+A = VAT 8.10%
+Net amount 4'673.50
+Plus VAT 8.10%on4'673.50 378.55
 Invoice total CHF 5'052.05
 Thank you for your business.
 Place of jurisdiction: Bulle.
 --- page 2 ---
-.....-......}(_.....„..............---„......-..-..‘:....-...........-...„....-.........-......................-........--....................-..........-.........-..........-.......‘
-Receipt i Payment part Account / Payable to
-Account | Payable to CH83 1877 4663 1938 8966 9
-CH83 1877 4663 1938 8966 9 ; OP PT rh AT] sert ns
-SA * DE ne. oF He: CH-1450 Sainte-Croix
-Chemin de l'Usine 40 Ö TE . ;F Au LI
-CH-1450 Sainte-Croix ; 8 5:‘ DI du "1 o C teletante
-Reference ; If Eu Rs ou E Hess RF69 0619 2870 8124
-RF69 0619 2870 8124 | EME pre
-Payable by : '?l IE ' 2.0 Additional information
-Elsinore Research AG ; T! ‘Br if he E Tax Invoice 00042
-Austrasse 39 : . a hat ST A
-E : ~*~ Con ee aa Payable by
-
-CEE Basel : r= > a LES E# Elsinore Research AG
-
-: ]] n "pp oO: Austrasse 39
-
-i E AE ra CH-4052 Basel
+Receipt Payment part Account / Payable to
+CH83 1877 4663 1938 8966 9
+Account / Payable to
+Perrin & Brnier SA
+CH83 1877 4663 1938 8966 9
+Chemin de l'Usine 40
+Perrin & Brnier SA
+CH-1450 Sainte-Croix
+Chemin de l'Usine 40
+CH-1450 Sainte-Croix Reference
+Reference RF69 0619 2870 8124
+RF69 06192870 8124
+Payable by Additional information
+Elsinore Research AG Tax Invoice 00042
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 5 052.05 i CHF 5 052.05
-
+CHF 5 052.05 CHF5 052.05
 Acceptance point

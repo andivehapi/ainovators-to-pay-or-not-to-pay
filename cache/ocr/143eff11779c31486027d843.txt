@@ -1,23 +1,39 @@
 --- page 1 ---
-Roth Cartons GmbH
-Fabrikstrasse 125
-8808 Pfäffikon SZ
-sE Elsinore Research AG
-we” Finance lenartment
-07.01.202€ & 2 Bas
-T. Zimmermann witzerland
-K-60311
+Roth Cartons GmbH Tel. +41 (0)35 714 21 46
+RC Fabrikstrasse 125 8808 Pfäffikon SZ Einvoices@roth-cartons.ch Web www.roth-cartons.ch
+Switzerland
+Roth Cartons GmbH · Fabrikstrasse 125 - 8808 Pfaffikon SZ
+Due date 21.01.2026
+Elsinore Research AG
+Invoice no. 00034
+Finance Department
+Ordered on 27.12.2025 Austrasse 39
+Delivered on 07.01.2026 4052 Basel
+Handled by T. Zimmermann Switzerland
+Account no. K-60311
+Pfäffikon SZ, 07.01.2026
 Invoice 00034
-Dear Sir or Madarr
-| : s È Unit VAT
-las Code Details Qty Units Net amount
-cost rate
-| {
-|
-| |
-|
-S 200 4A VAT rate Base Tax
-Balance due 5317.98 EUR
+Dear Sir or Madam,
+Unit VAT
+Line Code Details Qty Units cost rate Net amount
+1 ROT-900 Custom foam insert 80.00 m2 57.50 A 4'600.00 EUR
+29.12.2025 · Dispatch note 4475788
+2 ROT-431 Edge protectors, pack of 100 2.00 units 26.50 A 53.00 EUR
+03.01.2026 · Dispatch note 3471121
+3 ROT-209 Brown PP packing tape, 36 rolls 1.00 units 51.50 A 51.50 EUR
+27.12.2025 · Dispatch note 9646984
+4 ROT-217 New EPAL euro pallet 10.00 units 21.50 A 215.00 EUR
+03.01.2026·Dispatch note 9184308
+A=VAT8.10%
+Total excl. VAT 4'919.50 VAT summary
+398.48 VAT rate Base Tax
+Tax 8.10% 4'919.50 398.48
+Balance due 5'317.98 EUR
+Roth Cartons GmbH · Fabrikstrasse 125· 8808 Praffikon SZ - Tel. +41 (0)35 714 21 46 - E invoices@roth-cartons.ch- Web www.roth-cartons.ch
+Company UID: CHE-501.792.435 MWST-Place of jurisdiction: Pfaffikon SZ
 --- page 2 ---
+Payment terms: 14 days net
 Payment details
-RFS 1478 1960 2434
+Reference: RF50 7478 1960 2434
+Roth Cartons GmbH- Fabrikstrasse 125- 8808 Pfaffikon SZ - Tel. +41 (0)35 714 21 46- E invoices@roth-cartons.ch - Web www.roth-cartons.ch
+Company UID: CHE-S01.792.435 MWST· Place of jurisdiction: Pfaffikon SZ

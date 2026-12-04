@@ -1,42 +1,41 @@
 --- page 1 ---
 Seite 1 von 2
 Personaldienstleistungen Schnyder AG
-ea Luzernerstrasse 108
+Luzernerstrasse 108
 8902 Urdofr
 Schweiz
 T +41 (0)29 577 92 96
 Mail verkauf@personaldienstleistungen-schnyder.ch
 W www.personaldienstleistungen-schnyder.ch
-Periode: 2026-03-01 - 2026-03-31 Elsinore Research AG
-Bestelldatum: 2026-03-19 Send asse 39
-Kunden-Nr: 654269 —
-Schweiz
+Periode: 2026-03-01-2026-03-31 Elsinore Research AG
+Bestelldatum: 2026-03-19 Austrasse 39
+4052 Basel
+Kunden-Nr.: 654269 Schweiz
 Ihre UID: CHE-030.006.295
 Urdofr, 2026-04-29
 Rechnung 2026-0032
-Rechnungsnummer Fallig am
+Rechnungsnummer Fällig am
 2026-0032 2026-06-13
 Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
-Pos. Art.-Nr. Leistung Mng. AnsatzCHF Gesamtpreis CHF
-1 PER-808 Vermittlungshonorar Festanstellung 1PA 15’500.00 15'500.00
-2026-04-18 - Lieferung Nr. 1345909
-2 PER-808 Vermittlungshonorar Festanstellung 1PA  15'500.00 15'500.00
-2026-04-11 : Lieferung Nr. 6870624
-3 PER-808 Vermittlungshonorar Festanstellung 1PA 15'500.00 15'500.00
-2026-04-16 - Lieferung Nr. 2836767
-4 PER-468 Temporàrmitarbeiter Produktionshilfe 6h 47.00 282.00
-2026-04-09 - Lieferung Nr. 1258143
-5 PER-468 Temporärmitarbeiter Produktionshilfe 160h 47.00 7'520.00
-2026-04-13 - Lieferung Nr. 8564946
-6 PER-468 Temporärmitarbeiter Produktionshilfe 40h 47.00 1880.00
-2026-04-19 - Lieferung Nr. 3540150
-+ PER-468 Temporärmitarbeiter Produktionshilfe 3h 47.00 141.00
-2026-04-12 - Lieferung Nr. 2879987
-8 PER-468 Temporärmitarbeiter Produktionshilfe 2.5h 47.00 117.50
-2026-04-10 : Lieferung Nr. 3432246
-9 PER-468 Temporärmitarbeiter Produktionshilfe 0.5h 47.00 23.50
-2026-04-13 - Lieferung Nr. 3464888
-<il LL cinici scritto
+Pos. Art.-Nr. Leistung Mng. Ansatz CHF Gesamtpreis CHF
+1 PER-808 Vermittlungshonorar Festanstellung 1 PA 15'500.00 15'500.00
+2026-04-18·Lieferung Nr. 1345909
+2 PER-808 Vermittlungshonorar Festanstellung 1 PA 15'500.00 15'500.00
+2026-04-11·Lieferung Nr. 6870624
+3 PER-808 Vermittlungshonorar Festanstellung 1 PA 15'500.00 15'500.00
+2026-04-16·Lieferung Nr. 2836767
+4 PER-468 Temporärmitarbeiter Produktionshilfe 6 h 47.00 282.00
+2026-04-09·Lieferung Nr. 1258143
+5 PER-468 Temporärmitarbeiter Produktionshilfe 160 h 47.00 7'520.00
+2026-04-13·Lieferung Nr. 8564946
+6 PER-468 Temporärmitarbeiter Produktionshilfe 40 h 47.00 1'880.00
+2026-04-19·Lieferung Nr. 3540150
+7 PER-468 Temporärmitarbeiter Produktionshilfe 3 h 47.00 141.00
+2026-04-12·Lieferung Nr.2879987
+8 PER-468 Temporärmitarbeiter Produktionshilfe 2.5 h 47.00 117.50
+2026-04-10·Lieferung Nr.3432246
+9 PER-468 Temporärmitarbeiter Produktionshilfe 0.5 h 47.00 23.50
+2026-04-13·Lieferung Nr. 3464888
 Personaldienstleistungen Schnyder AG T +41 (0)29 577 92 96 MWST-Nr.: Gerichtsstand ist
 Luzernerstrasse 108 Mail verkauf@personaldienstleistungen- CHE-552.764.283 Urdorf.
 8902 Urdofr schnyder.ch
@@ -45,30 +44,30 @@ schnyder.ch
 --- page 2 ---
 Seite 2 von 2
 Total exkl. MWST 56'464.00
-MWST 8.10% auf 56'464.00 4573.58
+MWST 8.10% auf 56'464.00 4'573.58
 Totalbetrag CHF 61'037.58
 Zahlbar innert 45 Tagen netto.
 Mit freundlichen Grüssen
-Personaldienstleistungen Schnyder AG T +41 (0)29 577 92 96 MWST-Nr Gerichtsstand ist
+Personaldienstleistungen Schnyder AG T +41 (0)29 577 92 96 MWST-Nr.: Gerichtsstand ist
+Luzernerstrasse 108 Mail verkauf@personaldienstleistungen- CHE-552.764.283 Urdorf.
 8902 Urdofr schnyder.ch
+W www.personaldienstleistungen-
 schnyder.ch
-ren ni RO RISSA IR O O ANI RI I ANI
-Empfangsschein i Zahlteil Konto / Zahibar an
-Xeno | 2alber on CH93 2950 0363 4512 5525 2
-CH93 2950 0363 4512 5525 2 DÌ È 1 Fa rs T E fersonaldlenstletls(t)uangen Schnyder AG
-Personaldienstleistungen Schnyder AG ¥ Ko Ror (pe: EZIO ever
-Luzernerstrasse 108 (SAT = Le 7 irta ö dat
-CH-8902 Urdofr ni 5 et ty, "à Zusatzliche Informationen
-Zahlbar durch ; n *F Rechnung 2026-0032
-Elsinore Research AG ; £ E ae 4,
-Austrasse 39 s sisi - u Oe Zahibar durch
-CH-4052 Basel : Foa lita } FE ta Elsinore Research AG
-: . bag DEEP Austrasse 39
-: “rı aa RENE = CH-4052 Basel
-; MES É
-: EE - of
-; : otto;
-i Men)
-Wahrung Betrag i Wahrung Betrag
-CHF 61 037.58 ! CHF 61 037.58
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH93 2950 0363 4512 5525 2
+Konto / Zahlbar an
+CH93 2950 0363 4512 5525 2 Personaldienstleistungen Schnyder AG
+Personaldienstleistungen Schnyder AG Luzernerstrasse 108
+CH-8902 Urdofr
+Luzernerstrasse 108
+CH-8902 Urdofr
+Zusätzliche Informationen
+Zahlbar durch Rechnung 2026-0032
+Elsinore Research AG
+Austrasse 39 Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 61 037.58 CHF 61 037.58
 Annahmestelle

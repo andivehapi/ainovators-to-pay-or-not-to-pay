@@ -1,74 +1,86 @@
 --- page 1 ---
 Page 1 sur 2
 Hôtels Léman SA Tél +41 95 009 29 03
-Rue des Moulins 86 Re
-1290 Vrsoix www.Notels-leman.com
+HL Rue des Moulins 88 Courrielinfo@hotels-leman.com
+1290 Vrsoix W www.hotels-leman.com
 Suisse
-Hôtels Léman SA - Rue des Moulins 88 - 1290 Vrsoix
-Elsinore Research AG ee ue tacture 07.04.2025
+Hôtels Léman SA· Rue des Moulins 88· 1290 Vrsoix
+Elsinore Research AG Date de facture 07.04.2025
 Comptabilité fournisseurs N° de livraison LS-104191
 Austrasse 39 Date de commande 05.03.2025
 4052 Basel Date de prestation 05.04.2025
 Suisse Réf. client K-42514
-N° facture 0021/2025
+N°facture 0021/2025
 Facture
 Madame, Monsieur,
 Nous nous permettons de vous facturer :
-re Taux
-1 Chambre simple petit-dejeuner inclus 1.00 260.00 /| 3.80% EUR 260.00
-HOT-919 nuitee(s)
-2 Chambre simple petit-déjeuner inclus 2.00 260.00 / | 3.80% EUR 520.00
+N° Description Qté P.U. Taux Montant HT
+TVA
+1 Chambre simple petit-déjeuner inclus 1.00 260.00 / 3.80% EUR 260.00
 HOT-919 nuitée(s)
-3 Chambre simple petit-déjeuner inclus 4.00 260.00 /| 3.80% | EUR 1'040.00
+29.03.2025·N° de livraison LS-941020
+2 Chambre simple petit-déjeuner inclus 2.00 260.00 / 3.80% EUR 520.00
 HOT-919 nuitée(s)
-4 Taxe de séjour 10.00 5.90 / | 0.00% EUR 59.00
+30.03.2025·N°de livraison LS-179629
+3 Chambre simple petit-déjeuner inclus 4.00 260.00 / 3.80% EUR 1'040.00
+HOT-919 nuitée(s)
+26.03.2025·N° de livraison LS-627628
+4 Taxe de séjour 10.00 5.90/ 0.00% EUR 59.00
 HOT-110 pièce(s)
-Taxe de séjour 40.00 5.90 / | 0.00% EUR 236.00
+29.03.2025·N°de livraison LS-747170
+5 Taxe de séjour 40.00 5.90/ 0.00% EUR 236.00
 HOT-110 pièce(s)
-Taxe de séjour 2.00 5.90 / | 0.00% EUR 11.80
+04.04.2025·N°de livraison LS-746774
+6 Taxe de séjour 2.00 5.90/ 0.00% EUR 11.80
 HOT-110 pièce(s)
-1 Location salle de séminaire 1.00 380.00 / | 8.10% EUR 380.00
+28.03.2025·N°de livraison LS-921073
+7 Location salle de séminaire 1.00 380.00 / 8.10% EUR 380.00
 HOT-686 jour(s)
-Location salle de séminaire 20.00 380.00 /| 8.10% | EUR 7'600.00
+24.03.2025·N°de livraison LS-854151
+8 Location salle de séminaire 20.00 380.00 / 8.10% EUR 7'600.00
 HOT-686 jour(s)
-Hôtels Léman SA - Rue des Moulins 88 - 1290 Vrsoix - Tél +41 95 009 29 03 - Courriel info@hotels-leman.com - W www.hotels-leman.com : N° IDE:
+25.03.2025·N°de livraison LS-765104
+Hôtels Léman SA·Rue des Moulins 88·1290 Vrsoix·Tél +41 95 009 29 03· Courriel info@hotels-leman.com·W www.hotels-leman.com·N°IDE:
 CHE-844.252.864 TVA
 --- page 2 ---
 Page 2 sur 2
-Description jams Montant HT
+N° Description Qté P.U. Taux Montant HT
 TVA
-Diner menu 40.00 50.50 /| 8.10% | EUR 2'020.00
-HOT-358 piéce(s)
-10 Forfait séminaire par personne 2.00 115.00 / | 8.10% EUR 230.00
+9 Dîner menu 40.00 50.50 / 8.10% EUR 2'020.00
+HOT-358 pièce(s)
+10 Forfait séminaire par personne 2.00 115.00/ 8.10% EUR 230.00
 HOT-734 jour(s)
-11 Forfait séminaire par personne 15.00 115.00 /| 8.10%] EUR 1'725.00
+26.03.2025·N° de livraison LS-640561
+11 Forfait séminaire par personne 15.00 115.00/ 8.10% EUR 1'725.00
 HOT-734 jour(s)
-12 Forfait séminaire par personne 20.00 115.00 / | 8.10% | EUR 2'300.00
+30.03.2025·N°de livraison LS-960988
+12 Forfait séminaire par personne 20.00 115.00 / 8.10% EUR 2'300.00
 HOT-734 jour(s)
+28.03.2025·N°de livraison LS-896797
 Récapitulatif TVA Total HT 16'381.80
-Dini PL ino dd Si TVA 1'223.82
-3.80% s 1'820.00 69.16 PE TES METTRE TETE E rea i
+Taux TVA Base imposable TVA TVA 1'223.82
+3.80% 1'820.00 69.16
 0.00% 306.80 0.00 Montant total EUR 17'605.62
 8.10% 14'255.00 1'154.66
 Date d'échéance: 17.04.2025
-Hôtels Léman SA - Rue Paes 88 1290 Vrsoix Tél +41 95 009 29 03- Courriel info@ TERRE com ea com N° IDE n
+Hôtels Léman SA·Rue des Moulins 88·1290 Vrsoix·Tél +41 95 009 29 03·Courriel info@hotels-leman.com·W www.hotels-leman.com·N° IDE:
 CHE-844.252.864 TVA
-TER eat een DR Sapia era RIST e Son I o n
-Récépissé i Section paiement Compte / Payable à
-OA : CH58 3059 2499 2410 1211 1
-CHS58 3059 2499 2410 12111 ; rie RIA HO Loman SA
-Hötels Leman SA x E [FA Hi a 5 dea 5 [n] ADCOM ISTE
-Rue des Moulins 88 : a IU, i he CH-1290 Vrsoix
-PARTNER E =} (È “+ ME C Référence
-Référence | Te, oe nur Di Hi 70 68724 21067 02315 15204 12132
-70 68724 21067 02315 15204 12132 : 5 Ts RT l
-Payable par di, Ar, HE is} if Informations supplémentaires
-Elsinore Research AG ; SEL Es ane A Facture 0021/2025
-Austrasse 39 ; oO a, cm B qa
-® : - Jor, fr. rs = Payable par
-Chio Raso ; r" Fi sE Si aa LE Elsinore Research AG
-; 7 == sf "gl oO Austrasse 39
-i Mt isf CH-4052 Basel
+Récépissé Section paiement Compte / Payable à
+Compte / Payable à CH58 3059 2499 2410 1211 1
+CH58 3059 2499 2410 1211 1 Hôtels Léman SA
+Hôtels Léman SA Rue des Moulins 88
+Rue des Moulins 88 CH-1290 Vrsoix
+CH-1290 Vrsoix
+Référence
+Référence 70 68724 21067 02315 15204 12132
+70 68724 21067 02315 15204 12132
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 0021/2025
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Monnaie Montant Monnaie Montant
-EUR 17 605.62 i EUR  17605.62
-Point de dépôt E
+EUR 17 605.62 EUR 17 605.62
+Point de dépôt

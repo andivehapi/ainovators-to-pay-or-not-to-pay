@@ -1,55 +1,70 @@
 --- page 1 ---
 T 040 459 91 13 Weber Kunststoffe AG
-E-Mail office@ weber kunststoffe.ch Thurgauerstrasse 77
-an weber-ki nststoffe.ch ü
+E-Mail office@weber-kunststoffe.ch Thurgauerstrasse 77 WK
+www.weber-kunststoffe.ch CH-8048 Zürich
+UID-
 Elsinore Research AG
 z.H. Finanzabteilung
 Austrasse 39
 CH-4052 Basel
 Zürich, 21.03.26
 Rechnung
-Auftragsdatum Lieferschein-Nr. Ihr Ansprechpartner Rechnung Nr.
-19.02.26 24154-0 C. Stucki 00161
+Auftragsdatum: 19.02.26; Lieferschein-Nr.: 24154-0; Ihr Ansprechpartner: C. Stucki; Rechnung Nr.: 00161
 Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
 Einzelpreis MwSt. Total
-Art.Nr. Leistung Anzahl Einh. CHF % CHF
-WEB-545 Rundstahl S235JR, @ 40 mm 0.5 kg 2.30 A 1.15
-WEB-545 Rundstahl S235JR, @ 40 mm 4.8 kg 2.30 A 11.04
-WEB-545 Rundstahl S235JR, @ 40 mm 236.8 kg 2.30 A 544.64
-WEB-254 | POM-Halbzeug, Platte 12.5 kg 13.00 A! 162.50
-WEB-254 | POM-Halbzeug, Platte 150 kg 13.00 A! 1°950.-
-WEB-756 Aluminiumplatte EN AW-5083 400 kg 12.50 A! 5'000.-
-WEB-756 | Aluminiumplatte EN AW-5083 150 kg 12.50 A! 1'875.-
-WEB-756 | Aluminiumplatte EN AW-5083 112.5 | kg 12.50 A | 1406.25
-WEB-983 | Blech Edelstahl 1.4301, 3 mm 1.2 | kg 7.20 A 8.64
+Art.Nr. Leistung Anzahl Einh. CHF 0% CHF
+WEB-545 Rundstahl S235JR,  40 mm 0.5 kg 2.30 A 1.15
+04.03.26·Lieferschein-Nr.77656-8
+WEB-545 Rundstahl S235JR, ∅ 40 mm 4.8 kg 2.30 A 11.04
+06.03.26·Lieferschein-Nr.89768-4
+WEB-545 Rundstahl S235JR,  40 mm 236.8 kg 2.30 A 544.64
+16.03.26·Lieferschein-Nr.59485-3
+WEB-254 POM-Halbzeug, Platte 12.5 kg 13.00 A 162.50
+04.03.26·Lieferschein-Nr.40573-7
+WEB-254 POM-Halbzeug, Platte 150 kg 13.00 A 1'950.-
+10.03.26·Lieferschein-Nr.15040-1
+WEB-756 Aluminiumplatte EN AW-5083 400 kg 12.50 A 5'000.-
+07.03.26·Lieferschein-Nr.27342-9
+WEB-756Aluminiumplatte EN AW-5083 150 kg 12.50 A 1'875.-
+06.03.26·Lieferschein-Nr.40250-1
+WEB-756 Aluminiumplatte EN AW-5083 112.5 kg 12.50 A 1'406.25
+12.03.26·Lieferschein-Nr.18963-8
+WEB-983 Blech Edelstahl 1.4301, 3 mm 1.2 kg 7.20 A 8.64
 --- page 2 ---
-Einzelpreis Mwst. Total
-Art.Nr. Leistu Anzahl | Einh.
-Da CHF % CHF
-05.03.26 - Lieferschein-Nr. 65440-7 5
-WEB-939 Messingstange CuZn39Pb3, 9 20 mm 6 | Meter 14.50 A 87.-
-13.03.26 - Lieferschein-Nr. 62825-9
-WEB-939 Messingstange CuZn39Pb3, 9 20 mm 0.5 | Meter 14.50 A 7.25
-WEB-939 Messingstange CuZn39Pb3, 9 20 mm 0.5 Meter 14.50 A 7.25
+Art.Nr. Leistung Anzahl Einh. Einzelpreis MwSt. Total
+CHF % CHF
+05.03.26·Lieferschein-Nr.65440-7
+WEB-939 Messingstange CuZn39Pb3,  20 mm 6 Meter 14.50 A 87.-
+13.03.26·Lieferschein-Nr.62825-9
+WEB-939 Messingstange CuZn39Pb3,  20 mm 0.5 Meter 14.50 A 7.25
+15.03.26·Lieferschein-Nr.78668-3
+WEB-939 Messingstange CuZn39Pb3,  20 mm 0.5 Meter 14.50 A 7.25
+13.03.26·Lieferschein-Nr.68821-5
+A=MwSt.8.1%
 MwSt.-Zusammenstellung Nettobetrag 11'060.72
-MwSt.% Netto MwSt.-Betrag MwSt.-Betrag 895.92
-81% 11'060.72 895.92
-Totalbetrag CHF 11’956.64
+MwSt. % Netto MwSt.-Betrag MwSt.-Betrag 895.92
+8.1 % 11'060.72 895.92
+Totalbetrag CHF 11'956.64
 Zahlbar innert 30 Tagen netto.
 Bitte überweisen Sie CHF 11'956.64 bis 20.04.26 auf unser Konto CH57 3196 7133 1408 0516 6.
-Besten Dank fiir Ihren Auftrag.
-E : — CHS? 3196 7133 1408 0516 6
-CHS? 3196 7139 1408 0516 6 7 = ES
-Weber Kunststoffe AG ig va eae Le] LL i [a] ey congener 77
-Thurgauerstrasse 77 ; parta darsi a sia
-CH-8048 Zurich | ART I) poterono
-Referenz : dee TN ra PET 70 64693 04686 73701 86407 95106
-70 64693 04686 73701 86407 95106 : TELA Le ed
-i J PEAS a, Zusätzliche Informationen
-rs i NUE oko -~ Rechnung 00161
-Elsinore Research AG } Er LP od ty
-Austrasse 39 A -tB € + Zahibar durch
-CH-4052 Basel ; = para se a Elsinore Research AG
-; = oc AE Austr 39
-DRE us
-CHF 11 956.64 i CHF 11 956.64
+Besten Dank für Ihren Auftrag.
+Gerichtsstand ist Zürich.
+Empfangsschein Zahlteil Konto / Zahibar an
+CH57 3196 7133 1408 0516 6
+Konto / Zahibar an Weber Kunststoffe AG
+CH57 3196 7133 1408 0516 6 Thurgauerstrasse77
+Weber Kunststoffe AG CH-8048 Zürich
+Thurgauerstrasse 77
+CH-8048 Zürich Referenz
+Referenz 70 64693 04686 73701 86407 95106
+70 64693 04686 73701 86407 95106
+Zusätzliche Informationen
+Zahlbar durch Rechnung 00161
+Elsinore Research AG
+Austrasse 39 Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 11 956.64 CHF 11 956.64
+Annahmestelle

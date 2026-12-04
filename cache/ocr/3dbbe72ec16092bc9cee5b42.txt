@@ -5,83 +5,83 @@ Telecom Bianchi S.p.A.
 Via Milano, 150
 23900 Lecco
 Italia
-Tel. +39 02 97728094 E-mail amministrazione@telecom-bianchi.it
+Tel.+39 02 97728094 E-mail amministrazione@telecom-bianchi.it
 Web www.telecom-bianchi.it
 DATA PRESTAZIONE: 22/03/2024 Elsinore Research AG
 VS. RIFERIMENTO: 4590196461 Contabilità fornitori
-ORDINE DEL: 18/02/2024 Austrasse 39
+ORDINEDEL: 18/02/2024 Austrasse 39
 4052 Basel
 Svizzera
 N. IVA CLIENTE: CHE-030.006.295 IVA
 Fattura
-DATA EMISSIONE 29/03/2024 - DATA DI SCADENZA 28/05/2024 : NUMERO FATTURA
+DATAEMISSIONE 29/03/2024· DATA DI SCADENZA 28/05/2024· NUMERO FATTURA
 00006
 Gentili Signori,
-è P.U. ALI TA TOTALE
-POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITA UM x pi .
+P.U. ALIQUOTA TOTALE
+POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM
 EUR IVA EUR
 1 TEL-155 Telefonia fissa SIP 1,00 mese 130,00 A 130,00
 trunk
-13/03/2024 - Bolla n. BL874617
+13/03/2024 · Bolla n. BL874617
 2 TEL-155 Telefonia fissa SIP 6,00 mese 130,00 A 780,00
 trunk
-18/03/2024 + Bolla n. BL228604
+18/03/2024 · Bolla n. BL228604
 3 TEL-155 Telefonia fissa SIP 6,00 mese 130,00 A 780,00
 trunk
-22/03/2024 - Bolla n. BL448986
+22/03/2024 · Bolla n. BL448986
 4 TEL-155 Telefonia fissa SIP 2,00 mese 130,00 A 260,00
 trunk
-22/03/2024 - Bolla n. BL400614
+22/03/2024·Bolla n. BL400614
 5 TEL-155 Telefonia fissa SIP 12,00 mese 130,00 A 1.560,00
 trunk
-17/03/2024 - Bolla n. BL924572
-Telacom Binchi S: pAr Tele sordi 9720084 cores O a Ne O _ BM
+17/03/2024· Bolla n. BL924572
+Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: N. IVA SVIZZERA: P. IVA
 Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-130.686.112 IVA IT17400050914
-23900 Lecco amministrazione@telecom CODICE BIC/SWIFT: REA AY-645292
+23900Lecco amministrazione@telecom- CODICE BIC/SWIFT: REA AY-645292
 bianchi.it PLKLITNP Sede legale:
-Web ww.telecom Lecco
+Web www.telecom- Lecco
 bianchi.it
 --- page 2 ---
 Pagina 2 di 2
-N P.U. ALIQUOTA TOTALE
-POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITA UM
+P.U. ALIQUOTA TOTALE
+POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM
 EUR IVA EUR
 6 TEL-155 Telefonia fissa SIP 1,00 mese 130,00 A 130,00
 trunk
-14/03/2024 - Bolla n. BL185320
+14/03/2024 · Bolla n. BL185320
 7 TEL-155 Telefonia fissa SIP 1,00 mese 130,00 A 130,00
 trunk
-15/03/2024 - Bolla n. BL868432
+15/03/2024 · Bolla n. BL868432
 8 TEL-155 Telefonia fissa SIP 12,00 mese 130,00 A 1.560,00
 trunk
-14/03/2024 - Bolla n. BL249046
+14/03/2024 · Bolla n. BL249046
 9 TEL-718 Collegamento sedi VPN 3,00 mese 240,00 A 720,00
-21/03/2024 - Bolla n. BL441963
+21/03/2024 · Bolla n. BL441963
 10 TEL-718 Collegamento sedi VPN 1,00 mese 240,00 A 240,00
-14/03/2024 - Bolla n. BL503684
+14/03/2024 · Bolla n. BL503684
 11 TEL-718 Collegamento sedi VPN 2,00 mese 240,00 A 480,00
-12/03/2024 - Bolla n. BL994947
+12/03/2024· Bolla n. BL994947
 12 TEL-718 Collegamento sedi VPN 12,00 mese 240,00 A 2.880,00
-17/03/2024 - Bolla n. BL116173
+17/03/2024· Bolla n. BL116173
 13 TEL-718 Collegamento sedi VPN 1,00 mese 240,00 A 240,00
-12/03/2024 - Bolla n. BL302697
+12/03/2024 · Bolla n. BL302697
 14 TEL-314 Costi di roaming UE 1,00 forf. 115,00 A 115,00
-21/03/2024 - Bolla n. BL388810
-15 TEL-314 Costi di roaming UE 1,00 forf. 115,00 A 115,00
-20/03/2024 - Bolla n. BL433404
-16 BEL=314" Costi 81 roaming UE 1,00 forf. 115,00 A 115,00
-20/03/2024 + Bolla n. BL857175
-LT TEL-314 Costi di roaming UE 1,00 forf. 115,00 A 115,00
-16/03/2024 - Bolla n. BL137092
+21/03/2024 · Bolla n. BL388810
+15 TEL-314 Costi di roamingUE 1,00 forf. 115,00 A 115,00
+20/03/2024 ·Bolla n. BL433404
+16 TEL-314 Costi di roaming UE 1,00 forf. 115,00 A 115,00
+20/03/2024· Bolla n. BL857175
+17 TEL-314 Costi di roaming UE 1,00 forf. 115,00 A 115,00
+16/03/2024 · Bolla n. BL137092
 A = IVA 8,1%
 IMPONIBILE 10.350,00
 IVA 8,1% DI 10.350,00 838,35
 TOTALE EUR 11.188,35
 Termini di pagamento: 60 giorni netto
 Distinti saluti
-Telecom Bianchi. S.p.A. Tel. +39 02 97745004 Iper pregi à du
+Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: N. IVA SVIZZERA: P. IVA
 Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-130.686.112 IVA IT17400050914
-23900 Lecco amministrazione@telecom CODICE BIC/SWIFT: REA AY-645292
+23900 Lecco amministrazione@telecom- CODICE BIC/SWIFT: REA AY-645292
 bianchi.it PLKLITNP Sede legale:
 Web www.telecom- Lecco
 bianchi.it

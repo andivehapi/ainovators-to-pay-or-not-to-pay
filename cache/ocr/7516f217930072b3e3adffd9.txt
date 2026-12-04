@@ -1,24 +1,38 @@
 --- page 1 ---
-i 5 Sutter Folien GmbH
-Oberdorfstr ey
+T +41 76 215 37 48
+Sutter Folien GmbH Mail buchhaltung@sutter-folien.ch
+Oberdorfstrasse 92 W www.sutter-folien.ch
+2502 Biel/Bienne
+Schweiz
+Sutter Folien GmbH · Oberdorfstrasse 92·2502 Biel/Bienne
 Elsinore Research AG
-z.H. Finanzabte lung
+z.H. Finanzabteilung
 Austrasse 39
-1052 Basel
-S hweiz
+4052 Basel
+Schweiz
 Rechnung
-0021/2025 C7455¢ 1581492642 01.05.2025 31.05.2025
-7.06 025
-Fùr die erbrachten Leist ingen stellen wir Ihnen wie folgt Rechnung
-Beschreibung Menge | Einh. Stückpreis Summe
-Holzkiste seefest 36 | St 330.00 11 880.00
-Faltkarton 600 x 100 x 400 mm, 2 wellig 10!St 1.25 12.50
-Klischeekosten Bedru kung 1 ! PA 97.50 97.50
-r — . ...
-Zwischensumme CHF 12 020.00 |
-|
-Zuzüglich MWST 8.1% auf 12 020 00 973.62 |
-a
-Zahlungsfrist: 10 Tage nette
-07.07.2025
-Wir danken Ihnen für Ihr Vertrauen
+Faktura-Nr. Ihre Kundennummer Auftrags-Nr. Periode
+0021/2025 C74556 4581492642 01.05.2025-31.05.2025
+Rechnungsdatum
+27.06.2025
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+Beschreibung Menge Einh. Stückpreis Summe
+Holzkiste seefest 36 St. 330.00 11 880.00
+SUT-245
+13.06.2025·Lieferschein LS-699640
+Faltkarton 600 x 400 x 400 mm, 2-wellig 10 St. 4.25 42.50
+SUT-374
+18.06.2025· Lieferschein LS-897061
+Klischeekosten Bedruckung 1 PA 97.50 97.50
+SUT-194
+12.06.2025 · Lieferschein LS-498099
+Zwischensumme CHF 12 020.00
+zuzüglich MWST 8.1% auf 12 020.00 973.62
+Total CHF 12 993.62
+Zahlungsfrist: 10 Tage netto
+Fälligkeit: 07.07.2025
+Wir danken Ihnen für Ihr Vertrauen.
+Sutter Folien GmbH T +41 76 215 37 48 IBAN: UID-Nr.: Gerichtsstand ist Biel/
+Oberdorfstrasse 92 Mail buchhaltung@sutter- CH64 1724 1806 3538 6979 1 CHE-873.935.379 Bienne.
+2502 Biel/Bienne folien.ch
+W www.sutter-folien.ch

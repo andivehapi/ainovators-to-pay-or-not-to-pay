@@ -1,37 +1,49 @@
 --- page 1 ---
-Cleemnt SA ; S
-| Commande du oe Itialnore Research AG
-| Pate de prestation 09.07.2025 À l'att. de la comptabilité fournisseurs
-| A payer avant le 31.07.2025 Austrasse 39
-EL — CH-4052 Basel
+Cléemnt SA Téléphone 057 368 15 25
+Courriel admin@cleemnt.ch
+65 Avenue Foch W www.cleemnt.ch
+F-74100 Annemasse
+Cléemnt SA · 65 Avenue Foch · 74100 Annemasse
+Commande du 19.06.2025 Elsinore Research AG
+Date de prestation 09.07.2025 À l'att. de la comptabilité fournisseurs
+À payer avant le 31.07.2025 Austrasse 39
+CH-4052 Basel
 Annemasse, 21.07.2025
 Facture 0011/2025
 Code Taux Total
-Descripti i t.
-article n sue he. À ligne
-CLE-204 Licence ERP module de base 15 180.00 / A 2700.00
+article Description Qté Prix unit. TVA ligne
+CLE-204 Licence ERP module de base 15 180.00/ A 2700.00
 licences
-CLE-336 Contrat de maintenance logiciel annuel 1 3000.00 / A 3000.00
-fort.
-CLE-454 Journée de projet consultant 1 1400.00 / j A 1400.00
+07.07.2025 - Bon de livraison 5848615
+CLE-336 Contrat de maintenance logiciel annuel 1 3000.00/ A 3000.00
+forf.
+30.06.2025· Bon de livraison 9064893
+CLE-454 Journée de projet consultant 1 1400.00/j A 1400.00
+29.06.2025·Bon de livraison 3131823
+A = TVA 8.1%
 Total hors TVA EUR 7100.00
 TVA 8.1% sur 7100.00 575.10
-—— n
 Montant total EUR 7675.10
+Cléemnt SA Téléphone 057 368 15 25 TVA: CHE-137.929.876
+65 Avenue Foch Courriel admin@cleemnt.ch
+74100 Annemasse W www.cleemnt.ch
 --- page 2 ---
-ee
 Récépissé Section paiement Compte / Payable à
-; CH21 3107 5658 9422 7294 8
-CH21 3107 5658 9422 7294 8 ; O) pregio na —
-rs cies X Det She ey vs) FR-74100 Annemasse
-venue | ee a
-FR-74100 Annemasse j tee à '—" er pins La
-Rétérence ; Fa aig, Bese 033211097907 24901 32418 72938
-03 32110 97907 24901 32418 72938 ee A bees uk
-Payable par ; LE pu x Ria He To Informations supplémentaires
-i faa le v sé Facture 0011/2025
-Elsinore Research AG : MR MT ra ir:
-CH-4052 Basel | y AI Line ft. = Elsinore Research AG
-i fe 0 SI Austrasse 39
-: Be at e CH-4052 Basel
-EUR 767510 i EUR 7675.10
+CH21 3107 5658 9422 7294 8
+Compte / Payable à Cléemnt SA
+CH21 3107 5658 9422 7294 8 Avenue Foch 65
+Cléemnt SA FR-74100 Annemasse
+Avenue Foch 65
+FR-74100 Annemasse Référence
+Référence 03 32110 97907 24901 32418 72938
+03 32110 97907 24901 32418 72938
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 0011/2025
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+EUR 7 675.10 EUR 7 675.10
+Point de dépôt

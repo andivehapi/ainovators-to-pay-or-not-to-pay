@@ -1,56 +1,46 @@
 --- page 1 ---
 Page 1/2
-Tel. 096 052 56 69 .
-E office@hofer-repairs.ch Hofer Repairs AG '
+Tel. 096 052 56 69 Hofer Repairs AG
+E office@hofer-repairs.ch
 Web www.hofer-repairs.ch Zelgstrasse 64
 CH-4052 Basel
 Elsinore Research AG
 Austrasse 39
 CH-4052 Basel
 Customer VAT No.: CHE-030.006.295
-Basel, 1512.2025
-
+Basel, 15.12.2025
 Invoice
-
-Due by 2512.2025 - Invoice # 0045/2025 : Contact T. Luthi -Order date 05.12.2025 - Delivery no. BL198203 - Period
-
-01.11.2025 - 30.11.2025
-
+Due by 25.12.2025·Invoice # 0045/2025·Contact T. Lüthi·Order date 05.12.2025·Delivery no. BL198203·Period
+01.11.2025-30.11.2025
 Please find below our invoice for the following:
-
-Product Unit cost Total
-
-[1 |HoF-296_ |Servicetechnicianlabour 0.75 hrs 105.00 |8.1% 7875
-
+Item Product Service Qty Unit cost VAT Total
+code EUR EUR
+1 HOF-296 Service technician labour 0.75 hrs 105.00 8.1 % 78.75
 Net total 78.75
-Plus VAT 81 % on 78.75 6.38
+Plus VAT 8.1 % on 78.75 6.38
 Total incl. VAT 78.75 EUR
-
 Payable within 10 days.
-
 Thank you for your business.
-x_—_——__——t—‘681_————___P——_—_—_——t—t———_r———___———6——————————. *"__
-Hofer Repairs AG Tel. 096 052 56 69 Company UID: CHE-866.017.998
-Zelgstrasse 64 E office@hofer-repairs.ch
+Hofer Repairs AG Tel. 096 052 56 69 Company UID:CHE-866.017.998
+Zelgstrasse 64 Eoffice@hofer-repairs.ch
 4052 Basel Web www.hofer-repairs.ch
 --- page 2 ---
-.____.......><._...........„.......................4..,..........................„.......................„.„......................„..................................................
 Receipt Payment part Account / Payable to
-: 4
-CH31 3141 5108 9358 9177 1 ; OM LC: - Sert [a] I È
-Hofer Repairs AG Xx h cE ct o r=: mE: er lg sn
-Zelgstrasse 64 A DL pe = pri È sa
-a ; see «BU o
-CH-4052 Basel Sai 1 LE : Reference
-Reference ee ALT PM 4008365 34838 76161 45596 88656
-40 08365 34838 76161 45596 88656 ; LE En in UT:
-Payable by i FI AE + | oat LE Additional information
-Elsinore Research AG io = ET Fu ru de Invoice 0045/2025
-Austrasse 39 : ie pi) x = "E Payable by
-Y i L ara!
-CHE 4052 Basel ; dî "A “4 te % Li; Elsinore Research AG
-: Or at N CLS Austrasse 39
-i els M ET) CH-4052 Basel
-Currency Amount : Currency Amount
-EUR 78.75 : EUR 78.75
+Account / Payable to CH31 3141 5108 9358 9177 1
+CH31 3141 5108 9358 9177 1 Hofer Repairs AG
+Hofer Repairs AG Zelgstrasse 64
+Zelgstrasse 64 CH-4052 Basel
+CH-4052 Basel
+Reference
+Reference 40 08365 34838 76161 45596 88656
+40 08365 34838 76161 45596 88656
+Payable by Additional information
+Elsinore Research AG Invoice 0045/2025
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+EUR78.75 EUR 78.75
 Acceptance point

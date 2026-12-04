@@ -1,41 +1,45 @@
 --- page 1 ---
 Page 1 of 2
 Minho Beverages Lda.
-Minho Beverages Rua da Zona Industrial
-P-4800-019 Guimaräes
-Telephone +351 978038 225 Email sales@minho-beverages.pt Web www.minho-beverages.pt
+Minho Beverages Rua da Zona Industrial, 1
+P-4800-019 Guimarães
+Telephone +351 978 038 225 Email sales@minho-beverages.pt Web www.minho-beverages.pt
 DATE OF SUPPLY 6 Aug 2025 Elsinore Research AG
 ORDER DATE 1 Aug 2025 Austrasse 39
-DISPATCH NOTE LS-980282 GIOR bent
+DISPATCH NOTE LS-980282 CH-4052 Basel
 CUSTOMER UID: CHE-030.006.295
-Guimaraes, 9 Aug 2025
+Guimarães, 9 Aug 2025
 Invoice 00012
-INVOICE NO. 00012 PAY BY 23 Sep 2025
-PRODUCT
-DESCRIPTION
-CODE
-Ce lis || an]
-pt [rome DER m]
-pue [mme = [a] a
-CET DORE
-in CN EC EE
-se [re DE
-—Z CE E BL
+INVOICE NO.00012 PAY BY 23 Sep 2025
+PRODUCT UNIT COST VAT TOTAL
+CODE DESCRIPTION QTY UNIT EUR RATE EUR
+MIN-395 Seasonal fresh vegetables 750 kg 5,55 2,6% 4 162,50
+MIN-518 Freshly squeezed orange juice 10 一 7,85 2,6% 78,50
+29 Jul 2025 · Dispatch note LS-531728
+MIN-518 Freshly squeezed orange juice 500 1 7,85 2,6% 3 925,00
+31 Jul 2025 · Dispatch note LS-992435
+MIN-793 Coffee beans 1 kg 60 pcs 29,50 2,6% 1 770,00
+MIN-500 Water dispenser rental 6 mo. 27,00 8,1% 162,00
+MIN-740 Aperitif platter 150 pcs 65,00 2,6% 9750,00
+25 Jul 2025 · Dispatch note LS-371096
+MIN-740 Aperitif platter 120 pcs 65,00 2,6% 7 800,00
+4 Aug 2025 · Dispatch note LS-518688
+MIN-740 Aperitif platter 1 pcs 65,00 2,6% 65,00
+4 Aug 2025 · Dispatch note LS-611130
 TOTAL EXCL. VAT 27 713,00
 VAT 2,6% ON 27 551,00 716,33
 VAT 8,1% ON 162,00 13,12
-Minho Beverages Lda. - Rua da Zona Industrial, 1 - 4800-019 Guimaräes - Telephone +351 978 038 225 - Email sales@minho-
-beverages.pt - Web www.minho-beverages.pt - SWISS VAT NO.: CHE-499.391.705 - VAT No. PT140046127 - Share capital EUR 100,000 -
-Registered office: Guimaräes
+Minho Beverages Lda. · Rua da Zona Industrial, 1· 4800-019 Guimarães · Telephone +351 978 038 225· Email sales@minho-
+beverages.pt·Web www.minho-beverages.pt · SWISS VAT NO.: CHE-499.391.705· VAT No. PT140046127· Share capital EUR 100,000
+Registered office: Guimarães
 --- page 2 ---
 Page 2 of 2
-——
 BALANCE DUE EUR 28 442,45
 Payable within 45 days.
-
+Kindly remit EUR 28 442,45 t by 23 Sep 2025.
 PAYMENT DETAILS
 SWIFT CODE: LCHBPTKZ
 We appreciate your business.
-Minho Beverages Lda. - Rua da Zona Industrial, 1 - 4800-019 Guimaräes - Telephone +351 978 038 225 - Email sales@minho
-beverages.pt - Web www.minho-beverages.pt - SWISS VAT NO.: CHE-499.391.705 VAT No. PT140046127 - Share capital EUR 100,000
-Registered office: Guimaräes
+Minho Beverages Lda. · Rua da Zona Industrial, 1· 4800-019 Guimarães · Telephone +351 978 038 225 · Email sales@minho-
+beverages.pt · Web www.minho-beverages.pt · SWISS VAT NO.: CHE-499.391.705 · VAT No. PT140046127· Share capital EUR 100,000
+Registered office: Guimarães

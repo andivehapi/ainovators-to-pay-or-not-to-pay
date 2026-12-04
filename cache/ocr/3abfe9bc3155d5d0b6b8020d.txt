@@ -1,10 +1,10 @@
 --- page 1 ---
 Page 1/2
 Hürlimann Connect GmbH
-Zelgstrasse 75
+HC Zelgstrasse 75
 8600 Dübendorf
 Switzerland
-Phone 0374192371 E sales@huerlimann-connect.ch Web www.huerlimann-connect.ch
+Phone 037 419 23 71 E sales@huerlimann-connect.chWeb www.huerlimann-connect.ch
 Elsinore Research AG
 Finance Department
 Austrasse 39
@@ -19,58 +19,53 @@ Client ID K-18968
 Delivery no. LS-591086
 Dear Sir or Madam,
 Thank you for your order. We invoice you as follows:
-Line | Details Quantity | UoM Price Fr. VAT Total Fr.
-1 Business unlimited mobile plan 1.00 | mo. 66.00 8.1% 66.-
+Line Details Quantity UoM Price Fr. VAT Total Fr.
+1 Business unlimited mobile plan 1.00 mo. 66.00 8.1% 66.-
 HUR-282
-8 April 2026 - Delivery no. LS-969229 p E 2
-2 Business unlimited mobile plan 1.00 | mo. 66.00 8.1% 66.-
+8 April 2026 · Delivery no. LS-969229
+2 Business unlimited mobile plan 1.00 mo. 66.00 8.1% 66.-
 HUR-282
-10 April 2026 Delivery no. LS-579634 3 j
-3 Business unlimited mobile plan 1.00 | mo. 66.00 8.1% 66.-
+10 April 2026 - Delivery no. LS-579634
+3 Business unlimited mobile plan 1.00 mo. 66.00 8.1% 66.-
 HUR-282
-1 April 2026 - Delivery no. LS-859839 a 5 ; :
-4 Business unlimited mobile plan 2.00 | mo. 66.00 8.1% 132.-
+1 April 2026 · Delivery no. LS-859839
+4 Business unlimited mobile plan 2.00 mo. 66.00 8.1% 132.-
 HUR-282
-2 April 2026 - Delivery no. LS-918445 : f =
-5 Business unlimited mobile plan 1.00 | mo. 66.00 8.1% 66.-
-| HUR-282
-31 March 2026 - Delivery no. LS-519272 } | : | |
-6 | Business unlimited mobile plan 1.00 | mo. 66.00 8.1% 66.-
+2 April 2026 · Delivery no. LS-918445
+5 Business unlimited mobile plan 1.00 mo. 66.00 8.1% 66.-
 HUR-282
-2 April 2026 - Delivery no. LS-763754 È C x E
-7 | Business unlimited mobile plan 3.00 | mo. 66.00 8.1% 198.-
-HUR-282 |
-29 March 2026 - Delivery no. LS-452501 a È k 5 x È
-Hirlimann Connect GmbH - Zelgstrasse 75 8600 Dübendorf - Phone 037 419 23 71 - E sales@huerlimann-connect ch - Web www.huerlimann-connect.ch VAT
-No.: CHE-903.278.447 MWST : Place of jurisdiction Dübendorf.
+31 March 2026 · Delivery no. LS-519272
+6 Business unlimited mobile plan 1.00 mo. 66.00 8.1% 66.-
+HUR-282
+2 April 2026 · Delivery no. LS-763754
+7 Business unlimited mobile plan 3.00 mo. 66.00 8.1% 198.-
+HUR-282
+29 March 2026 · Delivery no. LS-452501
+Hürlimann Connect GmbH·Zelgstrasse 75·8600 Dübendorf·Phone 037 419 23 71·E sales@huerlimann-connect.ch·Web www.huerlimann-connect.ch·VAT
+No.: CHE-903.278.447 MWST·Place ofjurisdiction: Dübendorf.
 --- page 2 ---
 Page 2/2
-Line | Details Quantity | UoM | PriceFr. VAT Total Fr.
-T —— oH
-8 Business unlimited mobile plan 6.00 | mo. | 66.00 8.1% | 396.-
-HUR-282 | I
-1 1 Sel 5 1 Be: ENT PSE S|
-10 April 2026 Delivery no. LS-796984
-; di È “ = = RARE Re
-9 Site-to-site VPN 1.00 | mo. 835.00 | 8.1% | 835.-
+Line Details Quantity UoM Price Fr. VAT Total Fr.
+8 Business unlimited mobile plan 6.00 mo. 66.00 8.1% 396.-
+HUR-282
+10 April 2026 · Delivery no. LS-796984
+9 Site-to-site VPN 1.00 mo. 835.00 8.1% 835.-
 HUR-140
-9 April 2026 - Delivery no, LS-159057 | EE
-+ È | — — ÄA—z— ——
-10 Site-to-site VPN 3.00 | mo. 835.00 8.1% 2'505.-
+9 April 2026· Delivery no. LS-159057
+10 Site-to-site VPN 3.00 mo. 835.00 8.1% 2'505.-
 HUR-140
-3 March 2 026 - Delivery no, LS 158425 i È |
-11 Machine loT data SIM 3.00 | mo. 7.40 8.1% 22.20
-HUR-493 |
-Wat bresilona Net amount 4'418.20
-VAT Ba: VAT
-VAT 357.87
-8.1% 4441820 357.87
+30 March 2026 · Delivery no. LS-158425
+11 Machine IoT data SIM 3.00 mo. 7.40 8.1% 22.20
+HUR-493
+VAT breakdown Net amount 4'418.20
+VAT Base VAT VAT 357.87
+8.1% 4'418.20 357.87
 Total incl. VAT 4'776.07 Fr.
 Please pay within 45 days of the invoice date.
-Payment due:31 May 2026
+Payment due: 31 May 2026
 Banking
-Account: CH03 2122 9884 9457 06300
+Account: CH03 2122 9884 9457 0630 0
 Remittance reference: RF96 0856 0029 8966
 We appreciate your business.
-“Urlimann Connect GmbH - Zelgstrasse 75 - agoc Dübe dorf : Phone 037 419 23 71 - E sales, huerlimann-connect.ch Web www.huerlimann-connect ch-VAT
-No.: CHE-903.278.447 MWST - Place of jurisdiction: Dübendort
+Hürlimann Connect GmbH·Zelgstrasse 75·8600 Dübendorf·Phone 037 419 23 71·E sales@huerlimann-connect.ch·Web www.huerlimann-connect.ch·VAT
+No.: CHE-903.278.447 MWST·Place ofjurisdiction: Dübendorf.

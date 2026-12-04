@@ -1,30 +1,33 @@
 --- page 1 ---
-Institut Blanc SA N
+Institut Blanc SA Tél 061 073 06 70
 E-mail contact@institut-blanc.ch
 Avenue de France 79
 W www.institut-blanc.ch
 CH-1024 Ecublens VD
-sb AT ara de France 70 - 104 Eoubiena V N° de facture 2026-0004
+Institut Blanc SA - Avenue de France 79 - 1024 Ecublens VD N° de facture 2026-0004
 Elsinore Research AG Date 3 février 2026
-Austrasse 39 A payer avant le 5mars 2026
+Austrasse 39 À payer avant le 5 mars 2026
 CH-4052 Basel
 Facture
 Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes :
-Votre référence ORD-440805 - Période facturée 1 janvier 2026 - 31 janvier 2026. Commande du 1 janvier 2026 - interlocuteur E.
+Votre référence ORD-440805·Période facturée1janvier 2026-31janvier 2026·Commande du 11janvier 2026-Interlocuteur E.
 Rey
-El Support de cours 60.00 40.50 / pce CHF 2430.00
-2 Formation en entreprise 4.00 3150.00 / jours 0% | CHF 12600.00
+Pos. Libellé Qté. P.U. TVA Montant
+1 Support de cours 60.00 40.50 / pce 2.6% CHF 2430.00
+INS-302
+2 Formation en entreprise 4.00 3150.00 / jours 0% CHF 12600.00
 INS-431
-Frais de cours programmation d'automates 1.00 1250.00 / pce 0% CHF 1250.00
-NS-151
-Licence e-learning sécurité au travail 30.00 | 36.00 / licences | 8.1%| CHF 1080.00
-NS-679
+3 Frais de cours programmation d'automates 1.00 1250.00 / pce 0% CHF 1250.00
+INS-151
+4 Licence e-learning sécurité au travail 30.00 36.00 / licences 8.1% CHF 1080.00
+INS-679
 Sous-total 17360.00
 TVA 2.6% sur 2430.00 63.18
 TVA 0% sur 13850.00 0.00
 TVA 8.1% sur 1080.00 87.48
-e 2—_——2_—»
 Total CHF 17510.66
 Payable à 30 jours net.
 Avec nos salutations distinguées
-Avenue de France 79 E-mail contact@institut-blanc.ct
+Institut Blanc SA Tél 061 073 06 70 N°IDE:CHE-116.965.582 TVA Forjuridique : Ecublens VD.
+Avenue de France 79 E-mail contact@institut-blanc.ch
+1024 Ecublens VD W www.institut-blanc.ch

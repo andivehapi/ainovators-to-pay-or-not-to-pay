@@ -1,45 +1,45 @@
 --- page 1 ---
-au |
-SR ee VE SER SONE ae ee ee
-ag ee i fe Nr _M pali tacturationipite ih ——
-6 ea, meda ww fe
-COCO. ui ee 03
-Elsinore Research AG :
+Pittet & Fils Sàrl Tel +41 (0)47 100 04 92
+E-mail facturation@pittet-fils.ch
+Pittet & Fils Avenue de la Gare 121 Web www.pittet-fils.ch
+CH-1450 Sainte-Croix
+N° IDE: CHE-739.979.701
+Elsinore Research AG
+Service comptabilité
 Austrasse 39
 CH-4052 Basel
-: interlocuteur M. Bettex Date 0106.25
-3 Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes :
-a FID-843 Décompte de salaire par collaborateur 15pc 38.50 577.50 i
-|
-ia CR a
-È di FID-603 Conseil juridique droit des contrats 24 es 440.00 10560.00 i =
-ma =
-Payable a 20 jours net.
-strc de veer CHF 17090.04 cau 2.08.25 sure come CHZ2 1172 55148903 70884
-For porque Santo Cra
-ae Bae 4 A eo IRE ea SI DI,
-PA e) RR i Se
+Facture
+Interlocuteur M. Bettex Date 01.06.25
+Date de commande 01.05.25 Date d'échéance 21.06.25
+Période 01.05.25-31.05.25 N° de facture 00007
+Madame, Monsieur,
+Nous vous prions de trouver ci-dessous notre facture pour les prestations suivantes:
+Référence Description Quantité Prix unitaire CHF Total CHF
+FID-643 Décompte de salaire par collaborateur 15 pc 38.50 577.50
+FID-603 Conseil juridique droit des contrats 24 hrs 440.00 10'560.00
+Détail TVA Montant net 11'137.50
+% TVA Base Montant TVA Montant TVA 902.14
+8.1% 11137.50 902.14
+Total CHF 12'039.64
+Payable à 20 jours net.
+Merci de virer CHF 12'039.64 d'ici au 21.06.25 sur le compte CH22 1172 5514 9303 7866 4.
+For juridique : Sainte-Croix.
 --- page 2 ---
-A
-..........„............-......„...-.............?...„„.............................................„...........................-.........„....„......-...................u..-
-;
 Récépissé Section paiement Compte / Payable à
-CH22 1172 5514 9303 7866 4 ‘® + M Pat nni
-sand n » d e P CH-1450 Sainte-Croix
-Avenue de la Gare 121 A SAS ad
-CH-1450 Sainte-Croix i +. Gi oa Rétévence
-î a la
-i 9 Q Informations supplémentaires
-Payable par | ee - + DG
-Elsinore Research AG { EUR pis RDA Facture 00007
-Austrasse 39 i Th I
-CH-4052 Basel i 3 eas Elsinore Research AG
-H * n: 10° Austrasse 39
-i cts an  CH-4052 Basel
-CHF 1203964 i CHF 1203964
-;
-Poent de depot ;
-i
-î
-f
-3 :
+CH22 1172 5514 9303 7866 4
+Compte / Payable à Pittet & Fils Sarl
+CH22 1172 5514 9303 7866 4 Avenue de la Gare 121
+Pittet & Fils Sarl CH-1450 Sainte-Croix
+Avenue de la Gare 121
+CH-1450 Sainte-Croix Référence
+Reférence RF38 3691 0352 7843
+RF38 3691 0352 7843
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 00007
+Austrasse 39 Payable par
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+CHF 12 039.64 CHF 12 039.64
+Point de dépôt

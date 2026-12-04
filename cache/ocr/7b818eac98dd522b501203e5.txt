@@ -1,58 +1,51 @@
 --- page 1 ---
 T 040 459 91 13 Weber Kunststoffe AG
-E-Mail office@weber-kunststoffe.ch Thurgauerstrasse 77 È
-www.weber-kunststoffe.ch
-CH-8048 Zurich
+E-Mail office@weber-kunststoffe.ch Thurgauerstrasse 77 WK
+www.weber-kunststoffe.ch CH-8048 Zürich
 UID-Nr.: CHE-529.104.137 MWST
 Elsinore Research AG
 z.H. Finanzabteilung
 Austrasse 39
 CH-4052 Basel
-Zurich, 21.05.25
+Zürich, 21.05.25
 Rechnung
-|
-Auftragsdatum Lieferschein-Nr. | Ihr Ansprechpartner | Rechnung Nr.
-| 24.04.25 84722-5 C. Stucki 00105
-Besten Dank fiir Ihren Auftrag. Wir verrechnen Ihnen:
-| Einzel
-a | | | preis | MwSt. Total
-Art.Nr. |Leistung Anzahl | Einh. |
-ix °° dl...
-WEB-545 | Rundstahl S235JR, @ 40 mm 18.6 |kg | 2.30 Al 42.78
-16.05.25 Lieferschein-Nr. 25526-3 DIS
-WEB-983 | Blech Edelstahl 1.4301, 3 mm | 2480 kg 7.20 A | 17'856.-
-14.05.25 - Lieferschein-Nr. 47104-7 Rua era S
-WEB-983 | Blech Edelstahl 1.4301, 3 mm 512.3 | kg | 7.20 A | 3688.56
-x DE St PES PER CPR RE
-10.05.25 : Lieferschein-Nr. 83063-2
+Auftragsdatum: 24.04.25; Lieferschein-Nr.: 84722-5; Ihr Ansprechpartner: C. Stucki; Rechnung Nr.: 00105
+Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
+Einzelpreis MwSt. Total
+Art.Nr. Leistung Anzahl Einh. CHF % CHF
+WEB-545 Rundstahl S235JR, ∅ 40 mm 18.6 kg 2.30 A 42.78
+16.05.25·Lieferschein-Nr.25526-3
+WEB-983 Blech Edelstahl 1.4301, 3 mm 2'480 kg 7.20 A 17'856.-
+14.05.25·Lieferschein-Nr.47104-7
+WEB-983 Blech Edelstahl 1.4301, 3 mm 512.3 kg 7.20 A 3'688.56
+10.05.25·Lieferschein-Nr.83063-2
 A = MwSt. 8.1 %
-MwSt.-Zusammenstellung Nettobetrag 21’587.34
-Li... dn
-Totalbetrag CHF 23’335.91
+MwSt.-Zusammenstellung Nettobetrag 21'587.34
+MwSt. % Netto MwSt.-Betrag MwSt.-Betrag 1'748.57
+8.1 % 21'587.34 1'748.57
+Totalbetrag CHF 23'335.91
 Zahlbar innert 30 Tagen netto.
-Bitte überweisen Sie CHF 23’335.91 bis 20.06.25 auf unser Konto CH57 3196 7133 1408 0516 6.
+Bitte überweisen Sie CHF 23'335.91 bis 20.06.25 auf unser Konto CH57 3196 7133 1408 0516 6.
 Besten Dank für Ihren Auftrag.
-Gerichtsstand ist Zurich.
+Gerichtsstand ist Zürich.
 --- page 2 ---
-esa
-
-Empfangsschein i Zahlteil Konto / Zahlbar an
-Konio | Zshiber an CH57 3196 7133 1408 0516 6
-CH57 3196 7133 1408 0516 6 ; El - cr A Gi] ae PROTO
-Weber Kunststoffe AG x f I ar "E b C}-:] ae i LI
-Thurgauerstrasse 77 N de a Tu 5 pnl
-CH-8048 Zürich CE + ah PRE
-Referenz i =o + Fi Rs: att, 47 43973 64979 55136 90855 79108
-47 43973 64979 55136 90855 79108 i = Hel oy: a
-Seite Ouch -0 re x [3] it] o ° Zusätzliche Informationen
-Elsinore Research AG ; E Tr Ts Rechnung 00105
-Austrasse 39 x ay DOTI i LA
-Cee ; x > LE Dr AL Elsinore Research AG
-
-; f o LA i, = 0 Austrasse 39
-
-: E LECTURE CH-4052 Basel
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH57 3196 7133 1408 0516 6
+Konto / Zahlbar an Weber Kunststoffe AG
+CH57 3196 7133 1408 0516 6
+Weber Kunststoffe AG Thurgauerstrasse 77
+CH-8048 Zürich
+Thurgauerstrasse 77
+CH-8048 Zürich Referenz
+Referenz 47 43973 64979 55136 90855 79108
+47 43973 64979 55136 90855 79108
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 00105
+Austrasse 39
+Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Währung Betrag Währung Betrag
-CHF 23 335.91 *. CHF 23 335.91
-
+CHF 23 335.91 CHF 23 335.91
 Annahmestelle

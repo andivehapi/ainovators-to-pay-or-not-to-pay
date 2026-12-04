@@ -1,10 +1,11 @@
 --- page 1 ---
+MK
 Mittelland Kurse GmbH
 Bachstrasse 37
 3008 Bern
 Schweiz
-MWST: CHE-580.139,854
-T 024 718 86 84 E inf 2mittelland-kurse ch W www. mitte and-kurse.ch
+MWST: CHE-580.139.854
+T 024 718 86 84 E info@mittelland-kurse.ch W www.mittelland-kurse.ch
 Elsinore Research AG
 Buchhaltung
 Austrasse 39
@@ -12,37 +13,42 @@ Austrasse 39
 Schweiz
 Faktura 0017/2024
 Rechnungsdatum 22.12.2024
-Falligkeitsdatum 01.01.2025
+Fälligkeitsdatum 01.01.2025
 Lieferung Nr. DN 123603
-thre Kundennummer 719288
+Ihre Kundennummer 719288
 Rechnung Nr. 0017/2024
 Sehr geehrte Damen und Herren
 Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
-Position Art.Nr. Text Mng. Einh. Einzelpreis gs Betrag
+Position Art.Nr. Text Mng. Einh. Einzelpreis MWST- Betrag
+Satz
 1 MIT-688 Kursgebühr 120 St. 1600.00 0% 192000.00
 SPS-Programmierung
 2 MIT-894 Prüfungsgebühr Zertifikat 200 St. 650.00 0% 130000.00
 3 MIT-329 Staplerausbildung 40 St. 405.00 0% 16200.00
 Total netto CHF 338200.00
 MWST 0% von 338200.00 0.00
-—>> e,
 Total inkl. MWST CHF 338200.00
 Zahlungskonditionen: 10 Tage netto
 Mit freundlichen Grüssen
 --- page 2 ---
-eS ee
-Empfangsschein i Zahlteil Konto / Zahlbar an
-Konto / Zahibar an : fﬂnlgm\ﬁz‘;;ﬁ‘wm 5
-CH14 3004 9932 3535 5910 5 i i Es De YA
-Mittelland Kurse GmbH x lié o „ E Bachstrasse 37
-Bachstrasse 37 ; x Lol = CH-3008 Bern
-Reterenz | FF «E: at ur 46 92559 13344 05061 77287 44814
-46 92559 13344 05061 77287 44814 | ee: put
-Zahibar durch ; LE J a + | FT Zusätzliche Informationen
-Elsinore Research AG ; AS n P eg Faktura 0017/2024
-CH-4052 Basel | He, rit 5 Zahibar durch
-H pa Er ata a fag Elsinore Research AG
-; 'i.ü’\'“t‚!n'_.' C Austrasse 39
-; = a ee UT CH-4052 Basel
-Wahrung Betrag } Wahrung Betrag
-CHF 338 200.00 ; CHF 338 200.00
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH14 3004 9932 3535 5910 5
+Konto / Zahlbar an Mittelland Kurse GmbH
+CH14 3004 9932 3535 5910 5
+Bachstrasse 37
+Mittelland Kurse GmbH
+CH-3008 Bern
+Bachstrasse 37
+CH-3008 Bern Referenz
+Referenz 46 92559 13344 05061 77287 44814
+46 92559 13344 05061 77287 44814
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Faktura 0017/2024
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 338 200.00 CHF 338 200.00
+Annahmestelle

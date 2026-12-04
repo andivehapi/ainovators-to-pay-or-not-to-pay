@@ -4,7 +4,7 @@ Mottier & Ducret SA
 Chemin des Rosiers 129
 1024 Ecublens VD
 Switzerland
-Telephone +41 (0)94 9816183 E-mail billing@mottier-ducret.ch www.mottier-ducret.ch
+Telephone +41 (0)94 981 61 83 E-mail billing@mottier-ducret.ch www.mottier-ducret.ch
 Elsinore Research AG DELIVERY NOTE LS-688692
 Austrasse 39 SERVICE PERIOD 1 April 2025 - 30 April 2025
 4052 Basel
@@ -13,27 +13,28 @@ VAT Invoice
 DATE PAYMENT DUE INVOICE NUMBER
 2 May 2025 1 July 2025 0036/2025
 Thank you for your order. We invoice you as follows:
-UNIT =
-ITEM DESCRIPTION CODE QUANTITY AMOUNT
+NET
+ITEM DESCRIPTION CODE QUANTITY UNIT AMOUNT
 COST EUR
 EUR
-ena e iii
-1 10 m* container rental VLA-563 3.00 month(s) 72.00 216.00
-_18 April 2025 - Delivery note LS-796096 —— as E Leti
-2 10 m? container rental VLA-563 2.00 month(s) 72.00 144.00
-3 10 m? container rental VLA-563 1.00 month(s) 72.00 72.00
-11 April 2025 - Delivery note LS-261849 — —— CIR SERIES AIDA
-a Night patrol security service VLA-505 32.00 hrs 56.00 1792.00
-10 Aprit 2025 . Delivery note LS-777123 — CERO, LR LP Wate TUNE
-5 Night patrol security service i _VLA-505 _ 7.50hrs — 56.00 420.00
-12 April 2025 . Delivery note LS-185672 AE i ; rales VR ne eae ee a
-6 Caretaking flat fee oe VLA-976 1.00 month(s) _ 2000.00 er. 000.00
-TOTAL EXCL. VAT 4644.00 VAT BREAKDOWN
-E 8.10% 4644.00 376.16
+1 10 m³ container rental VLA-563 3.00 month(s) 72.00 216.00
+18 April 2025 · Delivery note LS-796096
+2 10 m³ container rental VLA-563 2.00 month(s) 72.00 144.00
+17 April 2025 · Delivery note LS-705367
+3 10 m³ container rental VLA-563 1.00 month(s) 72.00 72.00
+11 April 2025 · Delivery note LS-261849
+4 Night patrol security service VLA-505 32.00 hrs 56.00 1 792.00
+10 April 2025 · Delivery note LS-777123
+5 Night patrol security service VLA-505 7.50 hrs 56.00 420.00
+12 April 2025 · Delivery note LS-185672
+6 Caretaking flat fee VLA-976 1.00 month(s) 2 000.00 2 000.00
+TOTAL EXCL. VAT 4 644.00 VAT BREAKDOWN
+VAT AMOUNT 376.16 VAT BASE VAT AMOUNT
+8.10% 4 644.00 376.16
 TOTAL INCL. VAT EUR 5 020.16
 REMIT TO
-IBAN: CH78 1123 4077 0760 15456
+IBAN: CH78 1123 4077 0760 1545 6
 REMITTANCE REFERENCE: RF32 0412 0784 7374
 Thank you for your business.
-Mottier & Ducret SA - Chemin des Rosiers 129 - 1024 Ecublens VD - Telephone +41 (0)94 981 61 83 - E-mail billing@mottier-ducret.ch - www.mottier-
-ducret.ch - UID/VAT: CHE-018.425.020 VAT - Place of jurisdiction: Ecublens VD.
+Mottier & Ducret SA · Chemin des Rosiers 129 · 1024 Ecublens VD · Telephone +41 (0)94 981 61 83 · E-mail billing@mottier-ducret.ch · www.mottier-
+ducret.ch · UID/VAT: CHE-018.425.020 VAT · Place of jurisdiction: Ecublens VD.

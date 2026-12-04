@@ -1,44 +1,55 @@
 --- page 1 ---
-Mornad & Rochat Särl Phone +41 94 323 28 €
-SR Accounts Payable ae ee
-Sa Austrasse 39 Re
-; te
-Switzerland a
-Sierre, 14.05.2025 RT
-Invoice E
-[LI SG
-Le
-Delivery date Dispatch note Account manager Invoice # Pay by dra
-04.05.2025 28774-4 T. Pasche 00013 | 13.06.2025 es)
-#  Partno. Service Qty RateCHF VAT Amount i
+Mornad & Rochat Sàrl Phone +41 94 323 28 67
+Avenue du Collège 135 E invoices@mornad-rochat.ch
+3960 Sierre www.mornad-rochat.ch
+Switzerland
+Elsinore Research AG
+Accounts Payable
+Austrasse 39
+4052 Basel
+Switzerland
+Sierre, 14.05.2025
+Invoice
+Delivery date: 04.05.2025; Dispatch note: 28774-4; Account manager: T. Pasche; Invoice #: 00013; Pay by: 13.06.2025
+# Part no. Service Qty Rate CHF VAT Amount
 CHF
-St 1 MOR-285 Grid usage 1840 0.078/ 81% 143.52
-ii 2 MOR-197 Meter base fee 6 49.50/ 8.1% 297.00
-SR months
-a 3 MOR-885 Green electricity guarantee of origin 64100 0.0175/ 8.1% 1121.75 .
+1 MOR-285 Grid usage 1'840 0.078/ 8.1% 143.52
 kWh
-03.05.2025 - Dispatch note 14274-4 es E
-4 MOR-885 Green electricity guarantee of origin 1840 0.0175/ 81% 32.20 RR
-04.05.2025 : Dispatch note 69288-1 Per i n
-Total before VAT 1'594.47 Rein
-VAT at 8.1% on 1'594.47 129.15 j ;
-Amount due CHF 1’723.62
+2 MOR-197 Meter base fee 6 49.50/ 8.1% 297.00
+months
+3 MOR-885 Green electricity guarantee of origin 64'100 0.0175 / 8.1% 1'121.75
+kWh
+03.05.2025·Dispatch note 14274-4
+4 MOR-885 Green electricity guarantee of origin 1'840 0.0175/ 8.1% 32.20
+kWh
+04.05.2025·Dispatch note 69288-1
+Total before VAT 1'594.47
+VAT at 8.1% on 1'594.47 129.15
+Amount due CHF 1'723.62
 Payment terms: 30 days net
-Kindly remit CHF 1’723.62 to CH95 3005 9625 7620 3274 2 by 13.06.2025.
+Kindly remit CHF 1'723.62 to CH95 3005 9625 7620 3274 2 by 13.06.2025.
 Thank you for your business.
-OCA Mornad & Rochat Sàrl Phone +41 94 323 28 67 Company UID: CHE-685.994.241 Place of jurisdiction: Sierre. PERS
-Le Se Avenue du Collège 135 E invoices@mornad-rochat.ch SE
-3960 Sierre www.mornad-rochat.ch Ets ous
+Mornad & Rochat Sàrl Phone +41 94 323 28 67 Company UID: CHE-685.994.241 Place of jurisdiction: Sierre.
+Avenue du Collège 135 E invoices@mornad-rochat.ch
+3960 Sierre www.mornad-rochat.ch
 --- page 2 ---
-pt 1 Payable to (Sn)
-Account / Payable to i CH95 3005 9625 7620 3274 2 HER
-CH95 3005 9625 7620 3274 2 i El Kus Mornad & Rochat Sàrl iaia
-Mornad & Rochat Sarl $ “Peng aa] Avenue du Collège 135 e
-67 09112 05307 87230 07204 96049 i aS Pr EE mi: Ph 970911205307 87230 07204 96049 Ce
-Payable : ' Ü à
-raven SE : aa T Additional information _
-ae | AI ee oro Tae if Invoice 00013 È
-52 008 i © tpt Mn tir] — Payable by
-RCE À Feo Austrasse 39
-CHF 1723.62 i CHF 1723.62
-Acceptance point i
+Receipt Payment part Account / Payable to
+CH95 3005 9625 7620 3274 2
+Account / Payable to Mornad & Rochat Sàrl
+CH95 3005 9625 7620 3274 2
+Mornad & Rochat Sàrl Avenue du Collège 135
+CH-3960 Sierre
+Avenue du Collège 135
+CH-3960 Sierre Reference
+Reference 67 09112 05307 87230 07204 96049
+67 09112 05307 87230 07204 96049
+Payable by Additional information
+Elsinore Research AG Invoice 00013
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 1723.62 CHF 1 723.62
+Acceptance point

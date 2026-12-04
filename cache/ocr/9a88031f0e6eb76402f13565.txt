@@ -1,10 +1,9 @@
 --- page 1 ---
 Tel 049 842 44 83 Huber AG
-E-Mail buchhaltung@huber .ch ich
-Internet ww.huber.ch Eichstrasse 8
-3930 Visp
+E-Mail buchhaltung@huber.ch
+Internet www.huber.ch Eichstrasse 8 3930 Visp H
 Schweiz
-Huber AG - Eichstrasse 8 - 3930 Visp ]
+Huber AG · Eichstrasse 8 · 3930 Visp
 Elsinore Research AG
 Kreditorenbuchhaltung
 Austrasse 39
@@ -15,55 +14,53 @@ Rechnung
 RECHNUNGS-NR. 0013/2026 BESTELLDATUM 31. März 2026
 GELIEFERT AM 20. April 2026
 Sehr geehrte Damen und Herren
-ART.- PREIS/
-POS NR. LEISTUNG ANZAHL ME EINHEIT SUMME
-1 HUB-360 Sechskantschraube M10 x 40, 8.8 10 Stk. 11.00 CHF 110.00
-verzinkt, 100 Stick
-8. April 2026 - Lieferschein-Nr. LS-254018
-2 HUB-360 Sechskantschraube M10 x 40, 8.8 40 Stk. 11.00 CHF 440.00
-verzinkt, 100 Stick
-15. April 2026 - Lieferschein-Nr. LS-518318
+POS ART.- LEISTUNG ANZAHL ME PREIS/ SUMME
+NR. EINHEIT
+1 HUB-360 Sechskantschraube M10 x 40, 8.8 10 Stk. 11.00 CHF110.00
+verzinkt, 100 Stück
+8. April 2026 · Lieferschein-Nr. LS-254018
+2 HUB-360 Sechskantschraube M10 x 40, 8.8 40 Stk. 11.00 CHF440.00
+verzinkt, 100 Stück
+15. April 2026 · Lieferschein-Nr. LS-518318
 3 HUB-360 Sechskantschraube M10 x 40, 8.8 2 Stk. 11.00 CHF 22.00
-verzinkt, 100 Stick
-17. April 2026 - Lieferschein-Nr. LS-151532
-4 HUB-736 Trennscheiben 125 mm Inox, 25 Stick 10 Stk. 28.50 CHF 285.00
-19. April 2026 - Lieferschein-Nr. LS-204440
-5 HUB-736 Trennscheiben 125 mm Inox, 25 Stick 120 Stk. 28.50 CHF 3'420.00
-19. April 2026 - Lieferschein-Nr. LS-739450
-6 HUB-736 Trennscheiben 125 mm Inox, 25 Stück 25 Stk. 28.50 CHF 712.50
-8. April 2026 - Lieferschein-Nr. LS-703900
-® HUB-849 Sicherheitsschuhe S3 500 Stk. 125.00 CHF 62'500.00
-9. April 2026 - Lieferschein-Nr. LS-290644
-8 HUB-849 Sicherheitsschuhe S3 36 Stk. 125.00 CHF 4'500.00
-13. April 2026 - Lieferschein-Nr. LS-443641
+verzinkt,100Stück
+17. April 2026· Lieferschein-Nr. LS-151532
+4 HUB-736 Trennscheiben 125 mm Inox, 25 Stück 10 Stk. 28.50 CHF 285.00
+19. April 2026· Lieferschein-Nr. LS-204440
+5 HUB-736 Trennscheiben 125mm Inox, 25 Stück 120 Stk. 28.50 CHF 3'420.00
+10. April 2026 · Lieferschein-Nr. LS-739450
+6 HUB-736 Trennscheiben 125 mm Inox, 25 Stück 25 Stk. 28.50 CHF712.50
+8. April 2026 · Lieferschein-Nr. LS-703900
+7 HUB-849 Sicherheitsschuhe S3 500 Stk. 125.00 CHF 62'500.00
+9. April 2026· Lieferschein-Nr. LS-290644
+8 HUB-849 Sicherheitsschuhe S3 36 Stk. 125.00 CHF4'500.00
+13. April 2026 · Lieferschein-Nr. LS-443641
 9 HUB-849 Sicherheitsschuhe S3 100 Stk. 125.00 CHF 12'500.00
-12. April 2026 - Lieferschein-Nr. LS-212045
+12. April 2026 · Lieferschein-Nr. LS-212045
 10 HUB-258 Schnittschutzhandschuhe, Paar 1 Stk. 9.80 CHF 9.80
-16. April 2026 - Lieferschein-Nr. LS-413805
-11 HUB-258 Schnittschutzhandschuhe, Paar 60 Stk. 9.80 CHF 588.00
-15. April 2026 - Lieferschein-Nr. LS-782853
-nnt —_—.CCCtwer’>i I.YmH-Y
-Huber AG - Eichstrasse 8 - 3930 Visp - Tel 049 842 44 83 - E-Mail buchhaltung@huber.ch + Internet
-www.huber.ch - UID: CHE-942.832.228 - Gerichtsstand ist Visp.
+16. April 2026 · Lieferschein-Nr. LS-413805
+11 HUB-258 Schnittschutzhandschuhe,Paar 60 Stk. 9.80 CHF 588.00
+15. April2026· Lieferschein-Nr. LS-782853
+Huber AG · Eichstrasse 8 · 3930 Visp · Tel 049 842 44 83 · E-Mail buchhaltung@huber.ch · Internet
+www.huber.ch . UID: CHE-942.832.228 · Gerichtsstand ist Visp.
 --- page 2 ---
-ART.- PREIS/
-POS NR. LEISTUNG ANZAHL ME EINHEIT SUMME
-12 HUB-258 Schnittschutzhandschuhe, Paar 4 Stk. 9.80 CHF 39.20
-11. April 2026 - Lieferschein-Nr. LS-488224
+POS ART.- LEISTUNG ANZAHL ME PREIS/ SUMME
+NR. EINHEIT
+12 HUB-258 Schnittschutzhandschuhe,Paar 4 Stk. 9.80 CHF 39.20
+11. April 2026· Lieferschein-Nr. LS-488224
 13 HUB-926 Messschieber digital 150 mm 250 Stk. 120.00 CHF 30'000.00
-10. April 2026 - Lieferschein-Nr. LS-995519
-14 HUB-926 Messschieber digital 150 mm 1 Stk. 120.00 CHF 120.00
-11. April 2026 - Lieferschein-Nr. LS-609604
-15 HUB-926 Messschieber digital 150 mm 48 Stk. 120.00 CHF 5'760.00
-9. April 2026 - Lieferschein-Nr. LS-721876
+10. April 2026 · Lieferschein-Nr. LS-995519
+14 HUB-926 Messschieber digital 150mm 1 Stk. 120.00 CHF 120.00
+11. April 2026· Lieferschein-Nr. LS-609604
+HUB-926 Messschieber digital 150 mm 48 Stk. 120.00 CHF 5'760.00
+9. April 2026 · Lieferschein-Nr. LS-721876
 ZWISCHENSUMME 121'006.50
 MWST 8.10% VON 121'006.50 9'801.53
 TOTALBETRAG CHF 130'808.03
-Zahlungskonditionen: 45 Tage netto
+Zahlungskonditionen:45Tagenetto
 ZAHLBAR BIS: 14. Juni 2026
 KONTOVERBINDUNG
 IBAN: CH75 1614 1191 7023 1712 3
 Freundliche Grüsse
-a
-Huber AG - Eichstrasse 8 - 3930 Visp - Tel 049 842 44 83 - E-Mail buchhaltung@huber.ch - Internet
-www.huber.ch - UID: CHE-942.832.228 - Gerichtsstand ist Visp.
+Huber AG · Eichstrasse 8 · 3930 Visp · Tel 049 842 44 83 · E-Mail buchhaltung@huber.ch · Internet
+www.huber.ch·UID: CHE-942.832.228·Gerichtsstand ist Visp.

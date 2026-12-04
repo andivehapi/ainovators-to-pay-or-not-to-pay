@@ -1,31 +1,32 @@
 --- page 1 ---
+RM
 Rey Metalworks SA
 Rue Saint-Pierre 11
 CH-1630 Bulle
-Company UID: CHE-935134.841
+Company UID: CHE-935.134.841
 Phone +41 (0)27 563 74 67 E-mail info@rey-metalworks.com W www.rey-metalworks.com
-Rey Metalworks SA : Rue Saint-Pierre 11 : 1630 Bulle ©
+Rey Metalworks SA· Rue Saint-Pierre 11·1630 Bulle
 Elsinore Research AG
 Attn: Accounts Payable
 Austrasse 39
 CH-4052 Basel
 Customer UID: CHE-030.006.295
 Tax Invoice 0066/2025
-Period 0111.2025 — 3011.2025 - Handled by T. Cretton - Dispatch note 5399367 - Customer
-no. 429006 : Invoice date 1712.2025 - Payment due 2712.2025
+Period 01.11.2025 - 30.11.2025· Handled by T. Cretton· Dispatch note 5399367· Customer
+no. 429006· Invoice date 17.12.2025· Payment due 27.12.2025
 Please find below our invoice for the following:
-à Unit VAT Net
-No. Service Part no. Quantity Unit cout: À Amount
+Unit VAT Net
+No. Service Part no. Quantity Unit
+cost % amount
 1 Assembly expenses daily DOR-155 1 days 66.50 A CHF 66.50
 allowance
-01.12.2025 - Dispatch note 5864439
+01.12.2025· Dispatch note 5864439
 2 Assembly expenses daily DOR-155 5 days 66.50 A CHF 332.50
 allowance
-02.12.2025 : Dispatch note 1165665
-A = VAT 810%
+02.12.2025·Dispatch note 1165665
+A = VAT 8.10%
 Net amount 399.-
-Plus VAT 810% on 399.- 32.32
-i a e he
+Plus VAT 8.10% on 399.- 32.32
 Invoice total CHF 431.32
 Banking
 IBAN: BE80370662014377

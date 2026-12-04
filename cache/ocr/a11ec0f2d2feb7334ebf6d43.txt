@@ -9,66 +9,67 @@ Tel. +39 02 97728094 E-mail amministrazione@telecom-bianchi.it
 Web www.telecom-bianchi.it
 DATA PRESTAZIONE: 24/06/2025 Elsinore Research AG
 VS. RIFERIMENTO: 4573328214 Contabilità fornitori
-ORDINE DEL: 31/05/2025 Austrasse 39
+Austrasse 39
+ORDINE DEL: 31/05/2025
 4052 Basel
 Svizzera
 N. IVA CLIENTE: CHE-030.006.295 IVA
 Fattura
-DATA EMISSIONE 29/06/2025 : DATA DI SCADENZA 28/08/2025 : NUMERO FATTURA
+DATA EMISSIONE 29/06/2025 · DATA DI SCADENZA 28/08/2025 · NUMERO FATTURA
 00108
 Gentili Signori,
-POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM PUS ALIQUOTA TUE
-S EUR IVA EUR
+POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM P.U. ALIQUOTA TOTALE
+EUR IVA EUR
 1 TEL-718 Collegamento sedi VPN 1,00 mese 240,00 A 240,00
 2 TEL-593 Abbonamento mobile 3,00 mese 37,50 A 112,50
 Business illimitato
-16/06/2025 - Bolla n. BL908263
+16/06/2025 · Bolla n. BL908263
 3 TEL-593 Abbonamento mobile 1,00 mese 37,50 A 37,50
 Business illimitato
-20/06/2025 + Bolla n. BL161129
+20/06/2025· Bolla n. BL161129
 4 TEL-593 Abbonamento mobile 6,00 mese 37,50 A 225,00
 Business illimitato
-17/06/2025 - Bolla n. BL412885
+17/06/2025 · Bolla n. BL412885
 5 TEL-155 Telefonia fissa SIP 1,00 mese 130,00 A 130,00
 trunk
-12/06/2025 - Bolla n. BL179006
+12/06/2025 · Bolla n. BL179006
 6 TEL-155 Telefonia fissa SIP 1,00 mese 130,00 A 130,00
 trunk
 Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: N. IVA SVIZZERA: P. IVA
-Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-931.278.702 IVA 1717400050914
+Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-931.278.702 IVA IT17400050914
 23900 Lecco amministrazione@telecom- CODICE BIC/SWIFT: REA AY-645292
 bianchi.it PLKLITNP Sede legale:
 Web www.telecom- Lecco
 bianchi.it
 --- page 2 ---
 Pagina 2 di 2
-TITÄ UM P.U. ALIQUOTA TOTALE
-POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTI EUR IVA EUR
-24/06/2025 - Bolla n. BL417441
+P.U. ALIQUOTA TOTALE
+POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM EUR IVA EUR
+24/06/2025 · Bolla n. BL417441
 7 TEL-155 Telefonia fissa SIP 1,00 mese 130,00 A 130,00
 trunk
-21/06/2025 - Bolla n. BL391324
+21/06/2025· Bolla n. BL391324
 8 TEL-155 Telefonia fissa SIP 1,00 mese 130,00 A 130,00
 trunk
-14/06/2025 - Bolla n. BL499113
+14/06/2025 · Bolla n. BL499113
 9 TEL-155 Telefonia fissa SIP 6,00 mese 130,00 A 780,00
 trunk
-17/06/2025 - Bolla n. BL174806
+17/06/2025· Bolla n. BL174806
 10 TEL-155 Telefonia fissa SIP 3,00 mese 130,00 A 390,00
 trunk
-16/06/2025 - Bolla n. BL585042
+16/06/2025· Bolla n. BL585042
 11 TEL-155 Telefonia fissa SIP 1,00 mese 130,00 A 130,00
 trunk
-23/06/2025 - Bolla n. BL382149
+23/06/2025· Bolla n. BL382149
 A = IVA 8,1%
 IMPONIBILE 2.435,00
 IVA 8,1% DI 2.435,00 197,24
 TOTALE EUR 2.632,24
 Termini di pagamento: 60 giorni netto
 Distinti saluti
-Telecom Bianchi S.p.A. Tel. +39 62 97728094 CONTO: N.IVA SVIZZERA: © P.IVA
-Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-931.278.702 IVA ATEN
-23908 Lecco amministrazione@telecom- CODICE BIC/SWIFT: REA AY-645292
+Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: N. IVA SVIZZERA: P. IVA
+Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-931.278.702 IVA IT17400050914
+23900 Lecco amministrazione@telecom- CODICE BIC/SWIFT: REA AY-645292
 bianchi.it PLKLITNP Sede legale:
-Web www.telecom- tan 8 5
+Web www.telecom- Lecco
 bianchi.it

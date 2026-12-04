@@ -1,8 +1,10 @@
 --- page 1 ---
-Hötels Leman SA _nl
-© Rue des Moulins 88 CRE
-1290 Versoxi ET ’ ssd
+Page 1 sur 2
+Hôtels Léman SA Tél +41 95 009 29 03
+HL Rue des Moulins 88 Courrielinfo@hotels-leman.com
+1290 Versoxi W www.hotels-leman.com
 Suisse
+Hôtels Léman SA· Rue des Moulins 88· 1290 Versoxi
 Elsinore Research AG Date de facture 07.03.2026
 Comptabilité fournisseurs N° de livraison LS-464425
 Austrasse 39 Date de commande 13.02.2026
@@ -11,41 +13,37 @@ Suisse Réf. client K-42514
 N° facture 0014/2026
 Facture
 Madame, Monsieur,
-Nous nous permettons de vous facturer
-N° | Description qte P.U. Montant HT
-1 Location salle de seminaire 1.00 380.00 / jour(s) EUR 380.00
-2 Location salle de seminaire 1.00 380.00 / jour(s) EUR 380.00
+Nous nous permettons de vous facturer:
+N° Description Qté P.U. Montant HT
+1 Location salle de séminaire 1.00 380.00 / jour(s) EUR 380.00
+HOT-686
+21.02.2026·N°delivraison LS-567237
+2 Location salle de séminaire 1.00 380.00 / jour(s) EUR 380.00
+HOT-686
+17.02.2026·N°delivraison LS-252391
 Récapitulatif TVA Total HT 760.00
 Taux TVA Base imposable TVA TVA 61.56
-8.10% 760.00 61.56 ——
+8.10% 760.00 61.56
 Montant total EUR 821.56
-Date d'échéance 17.03.2026
+Date d'échéance: 17.03.2026
+Hôtels Léman SA · Rue des Moulins 88 · 1290 Versoxi · Tél +41 95 009 29 03 · Courriel info@hotels-leman.com · W www hotels-leman.com · N* IDE:
+CHE-844.252.864 TVA
 --- page 2 ---
->< ?
-Récépissé Section paiement Compte / Payabie à
-e Payakio CHS8 3059 2499 2410 1211 1
-ompte / Pa, a
-C HS8 2050 2499 2410 1211 1 ° = # Hôtels Léman SA
-Hôtels Léman SA [=] SAT i CREME 10) Rue des Moulins 88
-X = ~~ eek CH-1290 Versoxi
-
-Rue des Moulins 88 or ». A RL ¥ M -
-
-CH-1290 Versox :" ri a, x Mss Référence
-
-Reterence Fete Babee "fi: ui rl 58 88354 65279 89621 75033 60621
-58 88354 65279 89621 75033 60621 de LEE 5 et:
-
-D oi, pai,
-
-Payable par EE — Arı o Informations supplémentaires
-
-Elsinore Research AG it Ae lx hs Facture 0014/2026
-52 Race Ma = x ay: par
-11-4082 Basel 17, 2146 LA Elsinore Research AG
-Lumi Ci af, a Austrasse 39
-Sit “0 LE o ustrasse
-OA Lo LA el ° CH-4052 Basel
-Monnae Montant Monnaie Montant
-EUR 82156 EUR 82156
+Récépissé Section paiement Compte / Payable à
+Compte / Payable à CH58 3059 2499 2410 1211 1
+CH58 3059 2499 2410 1211 1 Hôtels Léman SA
+Hôtels Léman SA Rue des Moulins 88
+Rue des Moulins 88 CH-1290 Versoxi
+CH-1290 Versoxi Référence
+Référence 58 88354 65279 89621 75033 60621
+58 88354 65279 89621 75033 60621
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 0014/2026
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+EUR 821.56 EUR 821.56
 Point de dépôt

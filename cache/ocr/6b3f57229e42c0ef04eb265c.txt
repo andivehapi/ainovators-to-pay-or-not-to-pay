@@ -1,39 +1,50 @@
 --- page 1 ---
-Steiner AG WE
-7000 Chur
+Steiner AG Tel. +41 89 473 17 03
+Mail verkauf@steiner.ch
+S 7000 Chur Bernstrasse 94 Internet www.steiner.ch
 Schweiz
-Elsinore Research AG eistungszeitraum 01 10.2024 - 31 10.2024
-Kreditorenbuchhaltung Fakturadatur 25.11.2024
-Austrasse 39 FAlligkeitsdatur 25.12.2024
+Elsinore Research AG Leistungszeitraum 01.10.2024-31.10.2024
+Kreditorenbuchhaltung Fakturadatum 25.11.2024
+Austrasse 39 Fälligkeitsdatum 25.12.2024
 4052 Basel
 Schweiz
 Rechnung
-Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
 Position Beschreibung Anz. ME Ansatz Betrag
-1 induktiver Naherungssensor 10 St 84.50 845
-2 Touchpanel 10 Zoll 1 St 1750.00 1750
-3 Barcode-Scanner 40 St 255.00 10200
-A Netzteil 24 V DC, 10 A 1 St 275.00 275
-5 Netzwerkkabet Cat. 6A 15 m 2.85 4.28
-: Nettobetrag CHF 13'074.28
-Must. Bemessungsgrundiage __ Stever Steuer 1'059.02
-81% 1307428 1059.02 SR ici TT
+1 Induktiver Näherungssensor 10 St. 84.50 845.-
+STE-343
+2 Touchpanel 10 Zoll 1 St. 1'750.00 1'750.-
+STE-714
+3 Barcode-Scanner 40 St. 255.00 10'200.-
+STE-913
+4 Netzteil 24 V DC, 10 A 1 St. 275.00 275.-
+STE-298
+5 Netzwerkkabel Cat. 6A 1.5 m 2.85 4.28
+STE-650
+Steuerbeträge Nettobetrag CHF 13'074.28
+MwSt. Bemessungsgrundlage Steuer Steuer 1'059.02
+8.1 % 13'074.28 1'059.02
 Zu bezahlen CHF 14'133.30
-Zahlungskonditionen 30 Tage netto
-Freundliche Grusse
+Zahlungskonditionen: 30 Tage netto
+Freundliche Grüsse
+Steiner AG TeL +41 89 473 17 03 UID:CHE-768.697.541 Gerichtsstand ist Chur.
+Bernstrasse 94 Mail verkauf@steiner.ch
+7000 Chur Internet www.steiner.ch
 --- page 2 ---
-.....k‚.....„..........„‚............-..4»‚.:...............„..„..-»..„.4„.....‚--»-....‚„..........-‚.............................‚.v............----.....4......-.--...-.
-Empfangsschein i Zahlteil Konto / Zahlbar an
-: CH63 1877 4861 6360 0987 9
-Konto / Zahlbar an } AG
-CH63 1877 4861 6360 0987 9 ; OE oo
-Bernstrasse 94 « à Las = Y
-CH-7000 Chur ; Wa r+, 4 oe C Z
-Reterenz ; ae - LE &  RF97 5616 9938 4560
-RF97 5616 9938 4560 ; Wie Des 3 Se a ila]
-> a "à [È r L k” Zahibar durch
-Elsinore Research AG Le ago i *  Elsinore Research AG
-Austrasse 39 : +Æ * ì » Austrasse 39
-CH-4052 Basel | PREC ponti CH-4052 Basel
-; x Andata
-CHF 1413330 i CHF 1413330
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH63 1877 4861 6360 0987 9
+Konto / Zahibar an Steiner AG
+CH63 1877 4861 6360 0987 9 Bernstrasse 94
+Steiner AG CH-7000 Chur
+Bernstrasse 94
+CH-7000 Chur Referenz
+Referenz RF97 5616 9938 4560
+RF97 5616 9938 4560
+Zahlbar durch
+Zahlbar durch Elsinore Research AG
+Elsinore Research AG
+Austrasse 39 Austrasse 39
+CH-4052 Basel CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 14 133.30 CHF 14 133.30
+Annahmestelle

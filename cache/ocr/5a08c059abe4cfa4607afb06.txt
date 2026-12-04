@@ -4,32 +4,38 @@ Sutter Folien GmbH Mail buchhaltung@sutter-folien.ch
 Oberdorfstrasse 92 W www.sutter-folien.ch
 2502 Biel/Bienne
 Schweiz
-) Sutter Folien GmbH - Oberdorfstrasse 92 - 2502 Biel/Bienne
-À Elsinore Research AG
-og z.H. Finanzabteilung
-Mer: Austrasse 39
-as 4052 Basel
+Sutter Folien GmbH·Oberdorfstrasse 92·2502 Biel/Bienne
+Elsinore Research AG
+z.H. Finanzabteilung
+Austrasse 39
+4052 Basel
+Schweiz
 Rechnung
-a Faktura-Nr. Thre Kundennummer Auftrags-Nr. Periode
-aa 0057/2025 74556 4516204310 01.09.2025 — 30.09.2025
-| Rechnungsdatum
-OISE 27.10.2025
-A si ARE Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
-[Beschreibung __ [ Menge [Bink | sas] sn
-Klebeband PP braun, 36 Rollen St. 318.00
+Faktura-Nr. Ihre Kundennummer Auftrags-Nr. Periode
+0057/2025 C74556 4516204310 01.09.2025-30.09.2025
+Rechnungsdatum
+27.10.2025
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+Beschreibung Menge Einh. Stückpreis Summe
+Klebeband PP braun, 36 Rollen 4 St. 79.50 318.00
 SUT-574
-È Holzkiste seefest St.
-=| SUT-245
-Mae | Klischeekosten Bedruckung 97.50
-SANE SUT-194
-STRA Faltkarton 600 x 400 x 400 mm, 2-wellig St.
-TRS SUT-374
-tab Zwischensumme CHF 1 739.75
-be zuzüglich MWST 8.1% auf 1 739.75 140.92
-RER Total CHF 1 880.67
-SA RE
-dc d Zahlungsfrist: 10 Tage netto
-ara oe Fälligkeit: 06.11.2025
-ST S Sent
-2502 BieVBienne _follench pen CHE-873.935.379 Bienne.
+13.10.2025·Lieferschein LS-913317
+Holzkiste seefest 4 St. 330.00 1 320.00
+SUT-245
+10.10.2025· Lieferschein LS-499137
+Klischeekosten Bedruckung 1 PA 97.50 97.50
+SUT-194
+06.10.2025·Lieferschein LS-152507
+Faltkarton 600 x 400 x 400 mm, 2-wellig 1 St. 4.25 4.25
+SUT-374
+10.10.2025·Lieferschein LS-201705
+Zwischensumme CHF 1 739.75
+zuzüglich MWST 8.1% auf 1 739.75 140.92
+Total CHF 1 880.67
+Zahlungsfrist: 10 Tage netto
+Fälligkeit: 06.11.2025
+Wir danken Ihnen für Ihr Vertrauen.
+Sutter Folien GmbH T +41 76 215 37 48 IBAN: UID-Nr.: Gerichtsstand ist Biel/
+Oberdorfstrasse 92 Mail buchhaltung@sutter- CHE-873.935.379 Bienne.
+2502 Biel/Bienne folien.ch
 W www.sutter-folien.ch

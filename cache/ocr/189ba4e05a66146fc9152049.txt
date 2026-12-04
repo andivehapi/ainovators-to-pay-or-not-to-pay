@@ -1,10 +1,10 @@
 --- page 1 ---
-Comunicazioni Bianchi S.n.c. Telefono +39 07 3771604
-Via delle industrie, 81 ö ue arabe Gneeciesteern
-60121 Ancona seno happen
-italia
-Periodo: 1 luglio 2025 - 31 luglio 2025
-Codice cliente: 955765 Elsinore Research AG
+ComunicazioniBianchi S.n.c. Telefono +39 07 37711604
+CB Via delle Industrie, 81 Einfo@comunicazioni-bianchi.it
+60121 Ancona Sito www.comunicazioni-bianchi.it
+Italia
+Periodo: 1 luglio 2025 - 31 luglio 2025 Comunicazioni Bianchi S.n.c. - Via delle Industrie, 81 - 60121 Ancona
+Codice cliente:955765 Elsinore Research AG
 Austrasse 39
 4052 Basel
 Svizzera
@@ -12,65 +12,92 @@ Fattura
 N. fattura: 0050/2025
 Data fattura: 30 agosto 2025
 Scadenza pagamento: 29 settembre 2025
-Vi fatturiamo le seguenti prestazioni
-i È % Imponibile
-N. Articolo Codice Qtà UM PUE Po
+Vi fatturiamo le seguenti prestazioni:
+N. Articolo Codice Q.tà U.M. P.U.€ % Imponibile
 IVA €
-1 Costi di attivazione COM-994 1 forfait 125,00 8,1 125,0(
-2 Costi di attivazione COM-994 1 forfait 125,00 8) 125,0C
-3 Costi di attivazione COM-994 1 forfait 125,00 81 12500
-4 Costi di attivazione COM-994 1 forfait 12500 81 125,00
-5 Costi di attivazione COM-994 1 forfait 125,00 8) 125,00
-6 Costidi attivazione COM-994 1 forfait 125,00 81 125,0(
-7 Costidiattivazione COM-994 1 forfait 125 81 125,00
-8 Internet in fibra ottica 10 Gbit/s COM-864 1 mese 100,00 81 100,00
-u Internet in fibra ottica 10 Gbit/s COM-864 1 mese, 100,00 81 100,00
-10 Internet in fibra ottica 10 Gbit/s COM-864 12 mese 100,00 8) 1.200,0(
-IBAN IDI svizzero
-€ BIC
-Causale .
+1Costi di attivazione COM-994 1forfait 125,008,1% 125,00
+25 agosto 2025 - DDT n. BL525676
+2Costi di attivazione COM-994 1 forfait 125,008,1% 125,00
+27 agosto 2025 · DDT n. BL856412
+3 Costi di attivazione COM-994 1 forfait 125,008,1% 125,00
+21 agosto 2025 · DDT n. BL332457
+4Costi di attivazione COM-994 1 forfait 125,008,1% 125,00
+23 agosto 2025 · DDT n. BL163872
+5Costi di attivazione COM-994 1 forfait125,00 8,1% 125,00
+22 agosto 2025 · DDT n. BL829619
+6Costi di attivazione COM-994 1 forfait125,00 8,1% 125,00
+18 agosto 2025 · DDT n. BL490079
+Costi di attivazione COM-994 1forfait 125,00 8,1% 125,00
+26 agosto 2025 · DDT n. BL608931
+8Internet in fibra ottica 10 Gbit/s COM-864 1 mese/i100,008,1% 100,00
+29 agosto 2025 · DDT n. BL432451
+9Internet in fibra ottica 10 Gbit/s COM-864 1 mese/i 100,00 8,1% 100,00
+26 agosto 2025 · DDT n. BL156382
+10Internet infibra ottica 10 Gbit/s COM-864 12 mese/i 100,00 8,1% 1.200,00
+28 agosto 2025 · DDT n. BL958256
+Comunicazioni Bianchi S.n.c. Telefono +39 07 IBAN: IDI svizzero PIVA
+Via delle Industrie, 81 37711604 IT55R3929177006455143840928CHE-759.980.506 IVAIT18543490561
+60121 Ancona E BIC: PQUNITMY REA AS-949584
+info@comunicazioni- Causale: RF38 0954 6349 2131 Sede legale:
+bianchi.it Ancona
+Sito Società
+www.comunicazioni- soggetta a
+bianchi.it direzione e
+coordinamento.
 --- page 2 ---
-N. Articolo Codice Qtà UM pue _® Imponibile
+N. Articolo Codice Q.tà U.M. P.U.€ % Imponibile
 IVA €
-N Collegamento sedi VPN COM-462 1 mese/i 880,00 81 880,00
-12 Costi di roaming UE COM-870 1 forfait 9,60 81 36
-13 Costi di roaming UE COM-870 1 forfait 960 81 960
-14 Costidi roaming UE COM-870 1 forfait 260 81 360
-15 Costi di roaming UE COM-870 ] forfait 9,60 81 3,60
-16 Costi di roaming UE COM-870 1 forfait 9,60 8) 9,60
-17 Costi di roaming UE COM-870 1 forfait 960 81 3,60
-18 Costi di roaming UE COM-870 1 forfait 960 81 966
-19 Telefonia fissa SIP trunk COM-301 6 mese 6100 81 366,0(
-20 Telefonia fissa SIP trunk COM-301 3 mese 6100 81 183.00
-21 Telefonia fissa SIP trunk COM-301 12 mese 6100 81 732.00
-22 Telefonia fissa SIP trunk COM-301 1 mese, 6100 81 61,00
-23 Telefonia fissa SIP trunk COM-301 3 mese 6100 8) 183,00
-24 Telefonia fissa SIP trunk COM-301 2 mese/i 6100 81 12200
-25 Telefonia fissa SIP trunk COM-301 1 mese/i 61,00 81 61,00
+11 Collegamento sedi VPN COM-462 1 mese/i 880,00 8,1% 880,00
+Costi di roaming UE COM-870 1 forfait 9,60 8,1% 9,60
+19 agosto 2025 · DDT n. BL750499
+13 Costi di roaming UE COM-870 1 forfait 9,60 8,1% 9,60
+25 agosto 2025 · DDT n. BL538869
+14 Costi di roaming UE COM-870 1 forfait 9,60 8,1% 9,60
+22 agosto 2025 · DDT n. BL302597
+15 Costi di roaming UE COM-870 1 forfait 9,60 8,1% 9,60
+29 agosto 2025 · DDT n. BL586085
+16 Costi di roaming UE COM-870 1 forfait 9,60 8,1% 9,60
+24 agosto 2025 · DDT n. BL447316
+17 Costi di roaming UE COM-870 1 forfait 9,60 8,1% 9,60
+27 agosto 2025 · DDT n. BL768993
+18 Costi di roaming UE COM-870 1 forfait 9,60 8,1% 9,60
+30 agosto 2025 · DDT n. BL586986
+19 Telefonia fissa SIP trunk COM-301 6 mese/i 61,00 8,1% 366,00
+29 agosto 2025 · DDT n. BL132128
+20 Telefonia fissa SIP trunk COM-301 3 mese/i 61,00 8,1% 183,00
+21 agosto 2025 · DDT n. BL605686
+21 Telefonia fissa SIP trunk COM-301 12 mese/i 61,00 8,1% 732,00
+25 agosto 2025 · DDT n. BL834828
+22 Telefonia fissa SIP trunk COM-301 1 mese/i 61,00 8,1% 61,00
+21 agosto 2025 · DDT n. BL191174
+23 Telefonia fissa SIP trunk COM-301 3 mese/i 61,00 8,1% 183,00
+29 agosto 2025 · DDT n. BL235552
+24 Telefonia fissa SIP trunk COM-301 2 mese/i 61,00 8,1% 122,00
+26 agosto 2025 · DDT n. BL720932
+25 Telefonia fissa SIP trunk COM-301 1 mese/i 61,00 8,1% 61,00
+29 agosto 2025 - DDT n. BL247524
 Totale netto 4.930,20 Riepilogo IVA
-% IVA Netto Imposta
-Imposta 128,19
-) 493 8.19
+Imposta 128,19 % IVA Netto Imposta
+8.1% 4.930,20 128,19
 Totale documento 5.329,55 €
-mu az Bianct f , IBAN IDI svizzero
-G Ancona ” Bic NITM +9584
-f Y Causale . .
+Comunicazioni Bianchi S.n.c. Telefono +39 07 IBAN IDI svizzero: P.IVA
+Via delle Industrie, 81 37711604 IT55R3929177006455143840928 CHE-759.980.506 IVA IT18543490561
+60121 Ancona E BIC: PQUNITMY REA AS-949584
+info@comunicazioni- Causale: RF38 0954 6349 2131 Sede legale:
+bianchi.it Ancona
+Sito Società
+www.comunicazioni- soggetta a
+bianchi.it direzionee
+coordinamento.
 --- page 3 ---
-Pagabile entro 30 giorni
-r
-
-ACTE et
-
-AU. CA" Cp
-
-le ER pe:
-
-x peat Aad
-
-r SÌ SL:
-
-ID) Artie
-
-Distinti salut
-IBAN IDI svizzero V
-Causale À acte sa
+Pagabile entro 30 giorni.
+Distinti saluti
+Comunicazioni Bianchi S.n.c. Telefono +39 07 IBAN: IDI svizzero P.IVA
+Via delle Industrie, 81 37711604 IT55R3929177006455143840928 CHE-759.980.506 IVA IT18543490561
+60121 Ancona E BIC: PQUNITMY REA AS-949584
+info@comunicazioni- Causale: RF38 0954 63492131 Sede legale:
+bianchi.it Ancona
+Sito Società
+www.comunicazioni- soggetta a
+bianchi.it direzione e
+coordinamento.

@@ -1,11 +1,10 @@
 --- page 1 ---
 1/2
-i Horatio Revision AG
+Horatio Revision AG
 Horatio Revision Industriering 120
 CH-5600 Lenzburg
-Tel +41 (0)90 438 42 66 Mail rechnungen@horatio-revision.ch www. horatio-revision.ch
-Rn
-Hor atio Revis on AG Industr ering 120 5600 Lenzburg
+Tel+41(0)90 438 42 66 Mail rechnungen@horatio-revision.ch www.horatio-revision.ch
+Horatio Revision AG ·Industriering 120 · 5600 Lenzburg
 Elsinore Research AG
 z.H. Finanzabteilung
 Austrasse 39
@@ -13,19 +12,18 @@ CH-4052 Basel
 Ihre MWST-Nr.: CHE-030.006.295
 Lenzburg, 23.09.2025
 Rechnung
-Fälligkeit 22.11.2025 - Rechnung Nr. 00013
+Fälligkeit 22.11.2025· Rechnung Nr. 00013
 Sehr geehrte Damen und Herren
 Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
-Lieferschein LS-479718 - Auskunft L. Widmer - Abrechnungsperiode 01.08.2025 - 31.08.2025
-È A Preis/ Gesamt
+Lieferschein LS-479718·Auskunft L. Widmer·Abrechnungsperiode 01.08.2025-31.08.2025
+Preis/ Gesamt
 Pos Text Anz. Einheit Einheit Fr. Steuersatz Fr.
-1 Revisionshonorar eingeschrankte Revision 1 pausch. 15'000.00 8.10% 15'000.00
+1 Revisionshonorar eingeschränkte Revision 1 pausch. 15'000.00 8.10% 15'000.00
 HOR-445
 2 MWST-Abrechnung Quartal 1 pausch. 600.00 8.10% 600.00
 HOR-475
 Zwischentotal 15'600.00
-MwSt. 8.10% von 15'600.00 1263.60
-lle inte RS RE nr rt
+MwSt. 8.10% von 15'600.00 1'263.60
 Total 16'863.60 Fr.
 Zahlbar innert 60 Tagen netto.
 Freundliche Grüsse
@@ -33,26 +31,24 @@ Horatio Revision AG Tel +41 (0)90 438 42 66 UID-Nr.: CHE-178.399.763 Gerichtssta
 Industriering 120 Mail rechnungen@horatio-revision.ch
 5600 Lenzburg www.horatio-revision.ch
 --- page 2 ---
-„....—...}(‚.................._.....__....._‚...___r....__....._‚...._.....__........._..‚.....4...............-.._....._v....._.....__‚..-._v-...__.-.-..v...._..---.«....-.„.....--
-Empfangsschein i Zahlteil Konto / Zahlbar an
-Konto / Zahibar an CH13 1779 8470 1257 0960 4
-CH13 1779 8470 1257 0960 4 [a] I GE de ol in Sages AB
-Horatio Revision AG x H pi» lc] no 5 nuti or 9 bi
-Industriering 120 : a Pa a at tr: % enzburg
-CH-5600 Lenzburg i E L dr: te Referenz
-Referenz 1 ska =. pie fa RF10 2274 8717 6323
-RF10 2274 8717 6323 ; po LT LENS
-Feluliar diach ; any" Si L col = Zusätzliche Informationen
-Elsinore Research AG : LE a) “+ RA EEE Rechnung 00013
-Austrasse 39 : = Let La pi PREC
-ie : Fe LE
-
-CH-4052 Basel : + pr ML aa f Elsinore Research AG
-
-; *‚T_.#h o ia a FTA 0 Austrasse 39
-
-: [=] : Cath ps 7". = CH-4052 Basel
-Währung Betrag Wahrung Betrag
-CHF 16 863.60 ! CHF 16 863.60
-
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH13 1779 8470 1257 0960 4
+Konto / Zahlbar an
+Horatio Revision AG
+CH13 1779 8470 1257 0960 4
+Horatio Revision AG Industriering 120
+Industriering 120 CH-5600 Lenzburg
+CH-5600 Lenzburg Referenz
+Referenz RF10 2274 8717 6323
+RF10 2274 8717 6323
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 00013
+Austrasse 39
+Zahlbar durch
+CH-4052 Basel
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 16 863.60 CHF 16 863.60
 Annahmestelle

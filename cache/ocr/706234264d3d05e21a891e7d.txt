@@ -1,15 +1,16 @@
 --- page 1 ---
-12
+1/2
 Cereghetti SA
-Via al Fiume 47
-6828 Balerna
-switzerland
-DISPATCH NOTE 5739324 areghettiSA- Via al Fume 47-8
+C 6828 Balerna Via al Fiume 47
+Switzerland
+Telephone +41 57 834 89 96 E-mail office@cereghetti.ch W www.cereghetti.ch
+Cereghetti SA · Via al Fiume 47 · 6828 Balerna
+DISPATCH NOTE 5739324
 DATE OF SUPPLY 2026-04-29 Elsinore Research AG
 Finance Department
 Austrasse 39
 4052 Basel
-switzerland
+Switzerland
 YOUR VAT NO.: CHE-030.006.295 MWST
 Invoice
 DATE 2026-05-01
@@ -17,37 +18,43 @@ DOCUMENT NO. 00033
 Please find below our invoice for the following:
 UNIT VAT LINE
 SKU DETAILS QTY. PRICE % TOTAL
-CER-803 | Energy, peak tariff 210'500 kWh 0.20) 81% 4200.00
-CER-381 | Drinking water 45 cum 205) 26% 9.23
-CER-381 | Drinking water 12 cum 205) 26% 24.60
-CER-341 | Natural gas 24'300 kWh 0105) 81% 2551.50
-CER-341 | Natural gas 12'500 kWh 0105) 81% 1312.50
-CER-341 | Natural gas 5'600 kWh 0.105) 81% 588.00
+CER-803 Energy, peak tariff 210'500 kWh 0.20 8.1 % 42'100.00
+CER-381 Drinking water 4.5 cu m 2.05 2.6 % 9.23
+2026-04-27 · Dispatch note 1420937
+CER-381 Drinking water 12 cu m 2.05 2.6 % 24.60
+2026-04-17·Dispatch note 5162663
+CER-341 Natural gas 24'300 kWh 0.105 8.1 % 2'551.50
+2026-04-27· Dispatch note 4058085
+CER-341 Natural gas 12'500 kWh 0.105 8.1% 1'312.50
+2026-04-23· Dispatch note 8697890
+CER-341 Natural gas 5'600 kWh 0.105 8.1 % 588.00
+2026-04-21·Dispatch note 2983077
 TOTAL EXCL. VAT Fr. 46'585.83 VAT SUMMARY
-TAX 3'771.59 VAT% NET AMOUNT TAX
-81% 4655200 377071
-TOTAL Fr. 50'357.42 26% 3383 088
+TAX 3'771.59 VAT % NET AMOUNT TAX
+8.1% 46'552.00 3'770.71
+TOTAL Fr. 50'357.42 2.6 % 33.83 0.88
 PAYMENT DUE: 2026-05-15
 Kind regards
-Fee do ; ; („ sta g Ä . si VAT NO.: CHE-473.299.268 MWST Place of juridiction SEU
+Cereghetti SA Telephone +41 57 834 89 96 VAT NO.: CHE-473.299.268 MWST Place of jurisdiction: Balerna.
+Via al Fiume 47 E-mail office@cereghetti.ch
+6828 Balerna W www.cereghetti.ch
 --- page 2 ---
-...........}(_.......-..‚..............-.„..........:‚...-....................-....................................................-._-..............------_...........—--.--..-........
-Receipt i Payment part Account / Payable to
-VER ; ; CH53 3163 9044 3756 4216 7
-H53 3163 0044 3756 4216 7 : as » Cereghetti SA
-SESIA i Of fie ele] Via al Fiume 47
-Cereghetti SA X fue LT celti CH-0828 Balama
-Via al Fiume 47 Ö L + d ni va É
-CH-6828 Balerna ; fs LETO n A nue
-Reference RE ET nt ı 70 80081 76086 13583 52453 77719
-70 80081 76086 13583 52453 77719 ; y An ci + FE sfata
-: CEE - - 0 Additional information
-Payable by : Mean Cd, La A
-Elsinore Research AG ; = Ce er Eh or Invoice 00033
-Austrasse 39 i "LE +: + sa
-i Mo T2 %1 payable
-CH-4052 Basel is Par ie Dr AI n
-; 4 ox o strasse 39
-; m] cot Nee BREST CH-4052 Basel
+Receipt Payment part Account / Payable to
+Account / Payable to CH53 3163 9044 3756 4216 7
+CH53 3163 9044 3756 4216 7 Cereghetti SA
+Cereghetti SA Via al Fiume 47
+Via al Fiume 47 CH-6828 Balerna
+CH-6828 Balerna
+Reference
+Reference 70 80081 76086 13583 52453 77719
+70 80081 76086 13583 52453 77719
+Payable by Additional information
+Elsinore Research AG Invoice 00033
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 50 357.42 i CHF 50 357.42
+CHF 50 357.42 CHF 50 357.42
+Acceptance point

@@ -1,4 +1,5 @@
 --- page 1 ---
+1/2
 Ostrobothnia Connect
 Ostrobothnia Connect Oy
 Hauptstrasse 123
@@ -11,50 +12,41 @@ Austrasse 39
 4052 Basel
 Schweiz
 Rechnung
-Rechnungsnummer 0025/2025 - Fakturadatum 18.09.2025 - Fälligkeitsdatum 08.10.2025 -
-Auftragsdatum 06.09.2025 : Lieferschein-Nr. BL718927
-N È Preis/ MwsSt.- .
-Pos. Artikelbezeichnung Art.-Nr. Mng. _ N Gesamtpreis
+Rechnungsnummer0025/2025·Fakturadatum18.09.2025·Fälligkeitsdatum08.10.2025
+Auftragsdatum06.09.2025·Lieferschein-Nr.BL718927
+Preis/ MwSt.-
+Pos. Artikelbezeichnung Art.-Nr. Mng. Gesamtpreis
 Einheit Satz
-i Industriereiniger alkalisch IND-872 20.00 L 6.60 A 132-
+1 Industriereiniger alkalisch IND-872 20.00 l 6.60 A 132.-
 2 Schraubensicherung mittelfest, 50 ml IND-372 100.00 Stk. 18.50 A 1'850.-
 3 Entsorgung Altöl IND-659 1.00 Psch. 185.00 A 185.-
 4 Gefahrgutzuschlag IND-862 1.00 Psch. 39.50 A 39.50
 5 Flaschenmiete IND-537 1.00 Mt. 6.55 A 6.55
-A = MWSt. 810%
+A = MwSt. 8.10%
 Nettobetrag CHF 2'213.05
-MwSt. 810% von 2'213.05 179.26
+MwSt. 8.10% von 2'213.05 179.26
 Total inkl. MwSt. CHF 2'392.31
-zahlungskonditionen: 20 Tage netto
+Zahlungskonditionen: 20 Tage netto
 Freundliche Grüsse
-Ostrobothnia Connect Oy Hauptstrasse 123 6003 Luzerr Tel + 41 (0)53 193 17 48 - Mail bu Ataleangesostrobotiniasconnect ch Web
-www.ostrobothnia-connect.ch - Unternehmens-Nr.: CHE-557.860190 MWST
+Ostrobothnia Connect Oy·Hauptstrasse 123·6003 Luzern·Tel. +41 (0)53 19317 48· Mail buchhaltung@ostrobothnia-connect.ch·Web
+www.ostrobothnia-connect.ch·Unternehmens-Nr.: CHE-557.860.190 MWST
 --- page 2 ---
-Empfangsschein i Zahlteil Konto / Zahlbar an
-Kar) ND : CH11 3021 0910 6646 2998 4
-CH11 3021 0910 6646 2998 4 E ri; rt, ol Ostrobothnia Connect Oy
-Ostrobothnia Connect Oy $ Ar e pg CI ri . np 123
-Hauptstrasse 123 Nas UE D LE at CH-6003 Luzern
-CH-6003 Luzern : La Ir bin Lee
-
-CH A pe ri Referenz
-Referenz iper FR ite Mai 855615208574 93585 15683 29972
-85 56152 08574 93585 15683 29972 n pel ky r - Ps
-Zahlbar durch ru i + | reo LE Zusätzliche Informationen
-Elsinore Research AG i 8 nn J ra Rechnung 0025/2025
-Austrasse 39 : y ai ia ri AT
-
-: e = A Zahlbar durch
-CH-405 I Ti re ai i
-
-RE : ee HE Elsinore Research AG
-
-: es dy Da =  Austrasse 39
-
-: Ce P le
-
-: of il ento F CH-4052 Basel
-Währung Betrag _ Währung Betrag
-CHF 2 392.31 ‘CHF 2 392.31
-
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH11 3021 0910 6646 2998 4
+Konto / Zahlbar an Ostrobothnia Connect Oy
+CH11 3021 0910 6646 2998 4 Hauptstrasse 123
+Ostrobothnia Connect Oy CH-6003 Luzern
+Hauptstrasse 123
+CH-6003 Luzern Referenz
+Referenz 85 56152 08574 93585 15683 29972
+85 56152 08574 93585 15683 29972
+Zusätzliche Informationen
+Zahlbar durch
+Elsinore Research AG Rechnung 0025/2025
+Austrasse 39 Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF2 392.31 CHF2 392.31
 Annahmestelle

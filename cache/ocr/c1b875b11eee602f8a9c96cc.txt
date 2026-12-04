@@ -1,79 +1,78 @@
 --- page 1 ---
-nil
 Caavdini SA
 Via alla Stazione 105
 6612 Ascona
 Svizzera
-Tel 052 846 8205 Email ufficio@caavdinich W www.caavdini.ch
-Caavdini SA - Via alla Stazione 105 - 6612 Ascona | =a
-DATA FATTURA: 06.01.2026 Elsinore Research AG
+Tel 052 846 82 05 Email ufficio@caavdini.ch W www.caavdini.ch
+Caavdini SA · Via alla Stazione 105· 6612 Ascona
+DATA FATTURA: 06.01.2026
+Elsinore Research AG
 SCADENZA: 05.02.2026 Austrasse 39
-PERIODO 01.12.2025 - 4052 Basel
+PERIODO 01.12.2025- 4052 Basel
 FATTURATO: 31.12.2025 Svizzera
-id oie GESTITA N.P 2 VS. IDI: CHE-030.006.295 IVA
+PRATICA GESTITA N. Pagani VS. IDI: CHE-030.006.295 IVA
+DA:
 Fattura 0001/2026
 Con la presente vi addebitiamo quanto segue:
-COD. PREZZO
-ART. DESCRIZIONE QTÄ un. IVA IMPORTO
-OE
-CAV-169 Collegamento sedi VPN 2 mesi 275.00 8.1 % 550.-— CHF
+ART. COD. DESCRIZIONE QTÀ PREZZO UN. IVA IMPORTO
+CAV-169 Collegamento sedi VPN 2 mesi 275.00 8.1 % 550.- CHF
 CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1% 7.95 CHF
-25.12.2025 - Documento di trasporto 46386-6
-CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1% 7.95 CHF
-26.12.2025 - Documento di trasporto 11997-0
-CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1% 7.95 CHF
-21.12.2025 - Documento di trasporto 49888-3
-CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1% 7.95 CHF
-17.12.2025 - Documento di trasporto 81771-3
-CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1% 7.95 CHF
-21.12.2025 - Documento di trasporto 77217-6
-CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1% 7.95 CHF
-17.12.2025 - Documento di trasporto 79631-1
-CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1% 7.95 CHF
-19.12.2025 - Documento di trasporto 90757-2
-CAV-126 SIM dati IoT macchine 12 mesi 7.40 8.1 % 88.80 CHF
-24.12.2025 - Documento di trasporto 30110-0
+25.12.2025· Documento di trasporto 46386-6
+CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1 % 7.95 CHF
+26.12.2025· Documento di trasporto 11997-0
+CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1 % 7.95 CHF
+21.12.2025 · Documento di trasporto 49888-3
+CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1 % 7.95 CHF
+17.12.2025· Documento di trasporto 81771-3
+CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1 % 7.95 CHF
+21.12.2025· Documento di trasporto 77217-6
+CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1 % 7.95 CHF
+17.12.2025· Documento di trasporto 79631-1
+CAV-876 Costi di roaming UE 1 a corpo 7.95 8.1 % 7.95 CHF
+19.12.2025 · Documento di trasporto 90757-2
+CAV-126 SIM dati IoT macchine 12mesi 7.408.1 % 88.80 CHF
+24.12.2025 · Documento di trasporto 30110-0
 CAV-126 SIM dati IoT macchine 1 mesi 7.40 8.1 % 7.40 CHF
-22.12.2025 - Documento di trasporto 12139-7
+22.12.2025· Documento di trasporto 12139-7
 CAV-126 SIM dati IoT macchine 3 mesi 7.40 8.1 % 22.20 CHF
-18.12.2025 - Documento di trasporto 32937-2
+18.12.2025· Documento di trasporto 32937-2
 CAV-126 SIM dati IoT macchine 3 mesi 7.40 8.1 % 22.20 CHF
-23.12.2025 - Documento di trasporto 96303-1
+23.12.2025· Documento di trasporto 96303-1
 Caavdini SA Tel 052 846 82 05 IVA: CHE-242.794.631 IVA Foro competente: Ascona.
 Via alla Stazione 105 Email ufficio@caavdini.ch
-6612 Ascona W www.caavdini.ch
+6612 Ascona Wwww.caavdini.ch
 --- page 2 ---
-COD. PREZZO
-ART. DESCRIZIONE QTA un. IVA IMPORTO
+ART. COD. DESCRIZIONE QTÀ PREZZO UN. IVA IMPORTO
 CAV-126 SIM dati IoT macchine 1 mesi 7.40 8.1 % 7.40 CHF
-23.12.2025 - Documento di trasporto 78433-6
-CAV-126 SIM dati IoT macchine 1 mesi 7.40 8.1 % 7.40 CHF
-26.12.2025 - Documento di trasporto 23268-2
+23.12.2025· Documento di trasporto 78433-6
+CAV-126 SIM dati IoT macchine 1 mesi 7.40 8.1%7.40 CHF
+26.12.2025· Documento di trasporto23268-2
 DETTAGLIO IVA IMPONIBILE 761.05
 IVA BASE IMPONIBILE IVA IVA 61.65
-8.1% 761.05 61.65 OLE ATE SR A
+8.1 % 761.05 61.65
 TOTALE IVA INCL. 822.70 CHF
 Termine di pagamento: 30 giorni netti
 Caavdini SA Tel 052 846 82 05 IVA: CHE-242.794.631 IVA Foro competente: Ascona.
 Via alla Stazione 105 Email ufficio@caavdini.ch
-6612 Ascona W www.caavdini.ch
-RSR RS acc asian {Cane ati st FREE
-Ricevuta i Sezione pagamento Conto / Pagabile a
-a a FRITTE 5078 1352 8
-CH79 1243 6487 5078 1352 8 : te il ok
-Candi SA {à URN eal) vin an Sazione 105
-Via alla Stazione 105 : 7 sir rt .
-CH-6612 Ascona , Coi ee n Riferi
-Riferimento i Sira An Ln = eras 8768 0414 3033
-RF88 8768 0414 3033 iow si + ip A
-: : 3E - 0 Informazioni supplementari
-Pagabile da : — Ö '
-Elsinore Research AG : E ta es Fattura 0001/2026
-Austrasse 39 ; H, E —
-CH-4052 Basel ; HC hi Pod
-; 204 REA x oa, ed Elsinore Research AG
-: att, nis: CEA Austrasse 39
-; CREME cH4052 Basel
+6612 Ascona Wwww.caavdini.ch
+Ricevuta Sezione pagamento Conto / Pagabile a
+CH791243 6487 50781352 8
+Conto / Pagabile a
+Caavdini SA
+CH79 1243 6487 5078 1352 8
+Caavdini SA Via alla Stazione 105
+CH-6612 Ascona
+Via alla Stazione 105
+CH-6612 Ascona Riferimento
+Riferimento RF88 8768 0414 3033
+RF88 8768 0414 3033
+Pagabile da Informazioni supplementari
+Elsinore Research AG Fattura 0001/2026
+Austrasse 39
+CH-4052 Basel Pagabile da
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Valuta Importo Valuta Importo
-CHF 822.70 i CHF 82270
+CHF 822.70 CHF 822.70
 Punto di accettazione

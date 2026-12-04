@@ -1,11 +1,10 @@
 --- page 1 ---
 Page 1/3
 Hürlimann Connect GmbH
-Zelgstrasse 75
+HC Zelgstrasse 75
 8600 Dübendorf
 Switzerland
-Phone 0374192371 Esales@huerlimann-connect.ch Web www.huerlimann-connect.ch
-eee
+Phone 037 419 23 71E sales@huerlimann-connect.ch Web www.huerlimann-connect.ch
 Elsinore Research AG
 Finance Department
 Austrasse 39
@@ -17,110 +16,108 @@ Invoice date 16 December 2025
 Your order ORD-746569
 Period 1 November 2025 - 30 November 2025
 Client ID K-18968
-Delivery no.  LS-888226
+Delivery no. LS-888226
 Dear Sir or Madam,
 Thank you for your order. We invoice you as follows:
-Line | Details Quantity | UoM Price Fr. VAT Total Fr.
-1 | EU roaming charges | 1.00 | LS 105.00 | 8.1% 105.-
-| HUR-804 |
-"5 December 2025 Delivery no, LS-514826 E x 5 È É
-2 | EU roaming charges 1.00 | LS 105.00 | 8.1% 105.-
+Line Details Quantity UoM Price Fr. VAT Total Fr.
+1 EU roaming charges 1.00 LS 105.00 8.1% 105.-
 HUR-804
-12 December 2025 - Delivery no. LS-286711 n —— : aa pons aru re ue ean A
-3 EU roaming charges 1.00 | LS 105.00 8.1% 105.-
-HUR-804 |
-1 December 2025 - Delivery no. LS-555985 R : 7 RE 2
-4 EU roaming charges 1.00 | LS 105.00 8.1% 105.-
-HUR-804 |
-3 December 2025 - Delivery no. LS-321657 ~~~ à er tgs carte pr oe
-5 EU roaming charges | 1.00 | LS 105.00 | 8.1% | 105.-
-HUR-804 |
-8 December 2025 - Delivery no. LS-604504 ~~~ } È Dues
-6 Jeu roaming charges | 1.00 | LS | 105.00 8.1% 105.-
-HUR-804 | | |
-8 December 2025 - Delivery no. LS-320243 ~~~ f 7 ALIEN SE
-VE y EL
-7 EU roaming charges | 1.00 | LS 105.00 | 8.1% | 105.-
-HUR-804 | |
-SE Tena _—— r_—m__—_ Ps
-4 December 2025 - Delivery no. LS-411779
-_ Hien Connect mb Zap 7860 Dibendor- Piove 0374193371. ON Wi
-No.: CHE-903.278.447 MWST - Place of jurisdiction: Dübendorf.
+5 December 2025 · Delivery no. LS-514826
+2 EU roaming charges 1.00 LS 105.00 8.1% 105.-
+HUR-804
+12 December 2025 · Delivery no. LS-286711
+3 EU roaming charges 1.00 LS 105.00 8.1% 105.-
+HUR-804
+1 December 2025 · Delivery no. LS-555985
+4 EU roaming charges 1.00 LS 105.00 8.1% 105.-
+HUR-804
+3 December 2025 · Delivery no. LS-321657
+5 EU roaming charges 1.00 LS 105.00 8.1% 105.-
+HUR-804
+8 December 2025 - Delivery no. LS-604504
+6 EU roaming charges 1.00 LS 105.00 8.1% 105.-
+HUR-804
+8 December 2025· Delivery no. LS-320243
+7 EU roaming charges 1.00 LS 105.00 8.1% 105.-
+HUR-804
+4 December 2025 · Delivery no. LS-411779
+Hürlimann Connect GmbH·Zelgstrasse 75·8600 Dübendorf·Phone 037 419 23 71·E sales@huerlimann-connect.ch·Web www.huerlimann-connect.ch·VAT
+No.:CHE-903.278.447 MWST·Place ofjurisdiction: Dübendorf.
 --- page 2 ---
 Page 2/3
-Site-to-site VPN 1.00 835.00 8.1%
+Line Details Quantity UoM Price Fr. VAT Total Fr.
+8 Site-to-site VPN 1.00 mo. 835.00 8.1% 835.-
 HUR-140
-Site-to-site VPN 835.00 8.1%
+10 December 2025· Delivery no. LS-651734
+9 Site-to-site VPN 6.00 mo. 835.00 8.1% 5'010.-
 HUR-140
-10 December 2025 - Delivery no. LS-306556
-Site-to-site VPN | 6.00 | mo. |  g3500| 81%
-HUR-140 i
-6 December 2025 - Delivery no. LS-308354 SEI 3 3 ;
-- — S SLI $$ E x nb CALE ALS
-ll Site-to-site VPN | 3.00 | mo. | 835.00 8.1% 2'505.-
-HUR-140 | |
-ace SPER LER N | RSR Se RERO 5
-9 December 2025 : Delivery no. LS-900580
-12 Site-to-site VPN 12.00 | mo. 835.00 | 8.1% | 10'020.-
-HUR-140 | | |
-30 November 2025 Delivery no. LS-211346 ———— RE AE pire oie sigle ea ag
-13 Site-to-site VPN ie 1.00 | mo. 835.00 8.1% | 835.-
-HUR-140 | |
-6 December 2025 - Delivery no. LS-110396 DE 5 7 i È o 5 MES
-14 Site-to-site VPN 1.00 | mo. 835.00 8.1% | 835.-
-HUR-140 | |
-5 December 2025 - Delivery no. LS-654675 + a x o E ie ai
-15 Site-to-site VPN 12.00 | mo. 835.00 8.1% | 10'020.-
-HUR-140 | |
-8 December 2025 - Delivery no. LS-326461 3 È a a E
-16 10 Gbit/s fibre internet 3.00 | mo. 270.00 8.1% 810.-
+10 December 2025 · Delivery no. LS-306556
+10 Site-to-site VPN 6.00 mo. 835.00 8.1% 5'010.-
+HUR-140
+6 December 2025 · Delivery no. LS-308354
+11 Site-to-site VPN 3.00 mo. 835.00 8.1% 2'505.-
+HUR-140
+9 December 2025 · Delivery no. LS-900580
+12 Site-to-site VPN 12.00 mo. 835.00 8.1% 10'020.-
+HUR-140
+30 November 2025 · Delivery no. LS-211346
+13 Site-to-site VPN 1.00 mo. 835.00 8.1% 835.-
+HUR-140
+6 December 2025 · Delivery no. LS-110396
+14 Site-to-site VPN 1.00 mo. 835.00 8.1% 835.-
+HUR-140
+5 December 2025 · Delivery no. LS-654675
+15 Site-to-site VPN 12.00 mo. 835.00 8.1% 10'020.-
+HUR-140
+8 December 2025 · Delivery no. LS-326461
+16 10 Gbit/s fibre internet 3.00 mo. 270.00 8.1% 810.-
 HUR-811
-10 December 2025 - Delivery no. LS-716247 FORA ES eee ELITR eC SOI e hj 3 FA
-17 | 10 Gbit/s fibre internet 3.00 | mo. 270.00 8.1% 810.-
-| HUR-811 |
-4 December 2025 - Delivery no, LS-455940 S ; : 3 3
-18 | 10 Gbit/s fibre internet 12.00 | mo. 270.00 8.1% 3'240.-
-| HUR-811
-4 December 2025 - Delivery no, LS-297022 — CER ; j R E Ö e
-19 10 Gbit/s fibre internet 6.00 | mo. 270.00 8.1% | 1'620.-
-| HUR-811
-12 December 2025 - Delivery no. LS-709465 3 : ; a f
-20 10 Gbit/s fibre internet 1.00 | mo. 270.00 8.1% 270.-
+10 December 2025 · Delivery no. LS-716247
+17 10 Gbit/s fibre internet 3.00 mo. 270.00 8.1% 810.-
 HUR-811
-7 December 2025 - Delivery no. LS-854724 : 3 à 3 E
-21 10 Gbit/s fibre internet 1.00 | mo. 270.00 8.1% 270.-
+4 December 2025 · Delivery no. LS-455940
+18 10 Gbit/s fibre internet 12.00 mo. 270.00 8.1% 3'240.-
 HUR-811
-11 December 2025 - Delivery no. LS-534370 i S ] ; à
-22 10 Gbit/s fibre internet 1.00 | mo. 270.00 8.1% 270.-
+4 December 2025 · Delivery no. LS-297022
+19 10 Gbit/s fibre internet 6.00 mo. 270.00 8.1% 1'620.-
 HUR-811
-11 December 2025 - Delivery no. LS-209116 3 3 ; a N
-23 10 Gbit/s fibre internet 2.00 | mo. 270.00 8.1% 540.-
+12 December 2025·Delivery no. LS-709465
+20 10 Gbit/s fibre internet 1.00 mo. 270.00 8.1% 270.-
 HUR-811
-1 December 2025 - Delivery no. LS-477369 3 i :
-| Hiirlimann Connect GmbH : Zelgstrasse 75 - 8600 Dibendorf Phone 037 4192 371 E sale%é:‘huevhmann connect.ch - Web www.huerlimann-connect.ch - VAT
-No.: CHE-903.278.447 MWST - Place of jurisdiction: Dübendorf.
+7 December 2025 · Delivery no. LS-854724
+21 10 Gbit/s fibre internet 1.00 mo. 270.00 8.1% 270.-
+HUR-811
+11 December 2025 · Delivery no. LS-534370
+22 10 Gbit/s fibre internet 1.00 mo. 270.00 8.1% 270.-
+HUR-811
+11 December 2025·Delivery no. LS-209116
+23 10 Gbit/s fibre internet 2.00 mo. 270.00 8.1% 540.-
+HUR-811
+1 December 2025 · Delivery no. LS-477369
+Hürlimann Connect GmbH·Zelgstrasse 75·8600 Dübendorf·Phone 037 419 23 71·E sales@huerlimann-connect.ch·Web www.huerlimann-connect.ch·VAT
+No.:CHE-903.278.447 MWST·Place ofjurisdiction: Dübendorf.
 --- page 3 ---
 Page 3/3
-Line | Details Quantity | UoM Price Fr. VAT Total Fr.
-24 SIP trunk landline telephony 1.00 | mo. 82.50 8.1% | 82.50
+Line Details Quantity UoM Price Fr. VAT Total Fr.
+24 SIP trunk landline telephony 1.00 mo. 82.50 8.1% 82.50
 HUR-309
-1 December 2025 - Delivery no. LS-803537 7 :
-25 SIP trunk landline telephony 1.00 | mo. 82.50 8.1% | 82.50
-HUR-309 |
-6 December 2025 - Delivery no. LS-799957 3 RMT sari; Th heer TEST TERMES
-26 SIP trunk landline telephony 3.00 | mo. 82.50 8.1% 247.50
+1 December 2025 · Delivery no. LS-803537
+25 SIP trunk landline telephony 1.00 mo. 82.50 8.1% 82.50
 HUR-309
-12 December 2025 - Delivery no. LS-460046 5 4 î : 3 TRES a
-27 SIP trunk landline telephony 1.00 | mo. 82.50 8.1% 82.50
+6 December 2025 · Delivery no. LS-799957
+26 SIP trunk landline telephony 3.00 mo. 82.50 8.1% 247.50
 HUR-309
-4 December 2025 - Delivery no. LS-544742 $ : x } x ee
-28 | 128 GB smartphone 6.00 | pcs 675.00 8.1% | 4'050.-
-| HUR-695 |
-2 December 2025 Delivery no. LS- 138064 È È i 7 5 Tiso E
-29 | 128GB smartphone 200.00 | pcs 675.00 | 81%| 135000.
-HUR-695 | |
-10 December 2025 - Delivery no. LS-639728 7 i ST GE
-VAT DEa Net amount 183'180.-
+12 December 2025 · Delivery no. LS-460046
+27 SIP trunk landline telephony 1.00 mo. 82.50 8.1% 82.50
+HUR-309
+4 December 2025 · Delivery no. LS-544742
+28 128 GB smartphone 6.00 pcs 675.00 8.1% 4'050.-
+HUR-695
+2 December 2025·Delivery no. LS-138064
+29 128 GB smartphone 200.00 pcs 675.00 8.1% 135'000.-
+HUR-695
+10 December 2025 · Delivery no. LS-639728
+VAT breakdown Net amount 183'180.-
 VAT Base VAT
 VAT 14'837.58
 8.1% 183'180.- 14'837.58
@@ -131,6 +128,5 @@ Banking
 Account: CH03 2122 9884 9457 0630 0
 Remittance reference: RF86 5070 2058 0885
 We appreciate your business.
-—__—_—_——_____uu——uo—ru_um—lrÒ——tr_t——m—m—m—ÒÒ—mÒoo»o»vwm m xoqoqXoXo:(:(:«.-+»/(-}H i iASi”{i n]
-Hürlimann Connect GmbH - Zelgstrasse 75 - 8600 Dübendorf - Phone 037 419 23 71 - E sales@huerlimann-connect.ch - Web www.huerlimann-connect.ch - VAT
-No.: CHE-903.278.447 MWST - Place of jurisdiction: Dübendorf.
+Hürlimann Connect GmbH·Zelgstrasse 75·8600 Dübendorf·Phone 037 419 23 71·E sales@huerlimann-connect.ch·Web www.huerlimann-connect.ch·VAT
+No.: CHE-903.278.447 MWST·Place ofjurisdiction: Dübendorf.

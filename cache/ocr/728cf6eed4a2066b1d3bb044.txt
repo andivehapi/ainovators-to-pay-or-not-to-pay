@@ -1,46 +1,51 @@
 --- page 1 ---
+Page 1/2
 Valais central Renewables SA
 Avenue de la Gare 11
 3960 Sierre Valais central Renewables
 Switzerland
-UID: CHE-930.539 455 MWST
+UID: CHE-930.539.455 MWST
+Tel. 098 419 78 34
+E-mail invoices@valais-central-renewables.ch
+Web www.valais-central-renewables.ch
+Valais central Renewables SA - Avenue de la Gare 11- 3960 Sierre
 Elsinore Research AG
 Austrasse 39
 4052 Basel
 Switzerland
 Invoice 2026-0001
 Invoice No 2026-0001
-invoice date 20.02.2026
-Ordered on 07.02.2026 - Customer number 775056
-Product A à Tax
-ipti nti i Price Total
-cite Description Quantity Unit is
-VAL-731 Energy, off-peak tariff 3250 kWh 0.205 A 666.25 CHF
+Invoice date 20.02.2026
+Ordered on 07.02.2026 · Customer number 775056
+Product Description Quantity Unit Price Tax Total
+code rate
+VAL-731 Energy, off-peak tariff 3'250 kWh 0.205 A 666.25 CHF
 VAL-612 Grid surcharge 3'250 kWh 0.0195 A 63.38 CHF
-VAL-572 District heating 8'420 kWh 0.155 A 130510 CHF
+VAL-572 District heating 8'420 kWh 0.155 A 1'305.10 CHF
+A = VAT 8.1%
 VAT breakdown
 Tax rate Net VAT amount
-81% 203473 164.81
-Net amount 2034.73
+8.1% 2'034.73 164.81
+Net amount 2'034.73
 VAT amount 164.81
-Total due 2199.54 CHF
+Total due 2'199.54 CHF
 Net 30 days
 Due date: 22.03.2026
+Place of jurisdiction: Sierre.
 --- page 2 ---
-Receipt î Payment part Account / Payable to
-Account | Pa à CH81 1387 9781 2196 6171 6
-CH81 1387 9781 2196 61 716 ID) dt RI! 27 ia D) bagna Carrega ET SA
-Valais central Renewables SA BOT ATI bat dI 7 venue de la Gare
-3 Xx g “| PST D Va CH-3960 Sierre
-Avenue de la Gare 11 ec Pf a Pa
-CH-3960 Sierre ; <a LE K "© A è ion
-: ie TOA o ! Additional informal
-Payable by | Du A SAT > Fe, invoice 2026-0001
-Elsinore Research AG : Li pe 2 LU Fi.
-Austrasse 39 : Toe _ M .' ‚;n! Payable by
-CH-4052 Basel a ARA cp 4% x Elsinore Research AG
-i 149 ni 4 send 4 43 Austrasse 39
-| etto LE feel CH-4052 Basel
-Currency Amount : Currency Amount
-CHF 2 199.54 ; CHF 2 199.54
+Receipt Payment part Account / Payable to
+CH81 1387 9781 2196 6171 6
+Account / Payable to Valais central Renewables SA
+CH81 1387 9781 2196 6171 6 Avenue de la Gare 11
+Valais central Renewables SA CH-3960 Sierre
+Avenue de la Gare 11
+CH-3960 Sierre Additional information
+Payable by Invoice 2026-0001
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 2 199.54 2 199.54
 Acceptance point

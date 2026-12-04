@@ -1,58 +1,53 @@
 --- page 1 ---
+1/2
 Wyss GmbH
 Schützenstrasse 130
 3900 Brig
 Schweiz
 T +41 63 807 47 02 Mail finanzen@wyss.ch Internet www.wyss.ch
-Wyss GmbH - Schützenstrasse 130 - 3900 Brig
+Wyss GmbH·Schützenstrasse 130·3900 Brig
 Elsinore Research AG
 Austrasse 39
 4052 Basel
 Schweiz
-8 UID Kunde: CHE-030.006.295 MWST
-_ Faktura
-1 Leistungsdatum 04.11.2025
-ne Lieferung Nr. LS-529984
+UID Kunde: CHE-030.006.295 MWST
+Faktura
+Leistungsdatum 04.11.2025
+Lieferung Nr. LS-529984
 Ihre Referenz 4532954775
 Kundennummer D754119
 Belegdatum 06.11.2025
 Rechnungs-Nr. 2025-0001
 Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
-Artikel  Bezeichnung Anzahl ME Preis/Einheit Fr. Total Fr.
-e e e eeeEeMN)])-mcrm-c<tr..--,m._ --
-WYS-206 Spesen und Auslagen 1 PA 150.00 150-
-2910.2025 : Lieferung Nr. LS-411068
+Artikel Bezeichnung Anzahl ME Preis/Einheit Fr. Total Fr.
+WYS-206 Spesen und Auslagen 1 PA 150.00 150.-
+29.10.2025·Lieferung Nr. LS-411068
 Steuerbeträge Nettobetrag 150.-
-MWST% Bemessungsgrundlage
-Pr er N E 1215
-810% 150.- 1215
+MWST % Bemessungsgrundlage MWST
+MWST 12.15
+8.10% 150.- 12.15
+Rechnungsbetrag 162.15 Fr.
 Zahlungsfrist: 30 Tage netto
-Zahlbar bis: 0612.2025
-GmbH i
-Wyss i Lena a M Gerichtsstand ist Brig. TRL
-RR ‘ A A
-E E SN
-A
-A
+Zahlbar bis: 06.12.2025
+Wyss GmbH T +41 63 807 47 02 MW
+Schützenstrasse 130 Mail finanzen@wyss.ch Gerichtsstand ist Brig.
+3900 Brig Internet www.wyss.ch
 --- page 2 ---
-Lae, S
-E N
-SE
-Eee.
-DRE A ES ET NAN HE LD D D ‘iddbdéàaîìîaa
-Empfangsschein i Zahiteil Konto / Zahlbar an
-eee ere ; CHO8 3177 4793 8504 2935 0
-CHO8 3177 4793 8504 2935 0 MOST JO! there
-GmbH Ò ee à bee Ar Schützenstrasse 130
-tas X Ta LET CH-3900 Brig
-Reterenz i RE MAT m A* 1807649 27197 16183 22821 29836
-18 07649 27197 16183 22821 29836 i Ho REI
-; C . — Zusätzliche Informationen
-S cen | Z Ps Faktura 2025-0001
-Austrasse 39 i de at
-CH-4052 Basel { a à Zahlbar durch
-Et OP eo Austrasse 39
-; TTR cH-4052 Basel
-te = Melee oe aaa aL
-“as Lee B SEL S > -
-e pr aa Bs a
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH08 3177 4793 8504 2935 0
+Konto / Zahlbar an
+CH08 3177 4793 8504 2935 0 Wyss GmbH
+Wyss GmbH Schützenstrasse 130
+Schützenstrasse 130 CH-3900 Brig
+CH-3900 Brig Referenz
+Referenz 18 07649 27197 16183 22821 29836
+18 07649 27197 16183 22821 29836
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Faktura 2025-0001
+Austrasse 39 Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 162.15 CHF 162.15
+Annahmestelle

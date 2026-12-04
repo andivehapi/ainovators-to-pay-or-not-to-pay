@@ -1,59 +1,82 @@
 --- page 1 ---
+V2
 Cereghetti SA
-Via al Fiume 47
+C Via al Fiume 47
 6828 Balerna
-Switzeriand
+Switzerland
+Telephone +41 57 834 89 96 E-mail office@cereghetti.ch W www.cereghetti.ch
+DISPATCH NOTE 3913695 Cereghetti SA - Via al Fiume 47 - 6828 Balerna
 DATE OF SUPPLY 2025-09-28 Elsinore Research AG
 Finance Department
 Austrasse 39
 4052 Basel
 Switzerland
-v VAT NO: CHE-030.006.295 MWST
+YOUR VAT NO.: CHE-030.006.295 MWST
 Invoice
-ATE 2025-10-01
-Please find below our invoice for the following
-UNIT VAT UNE
-SKU DETAILS TY.
-e PRICE % TOTAL
-CER-313 | District heating 487250 kWh 0.175. 81% 844375
-CER-313 District heating 18760 kWh 0.175) 81% 3°283.00
-CER-313 | District heating 210500 kWh 0.175) 81% 3683750
-CER-313 | District heating 156000 kWh 0175 81% 2730000
-CER-803 | Energy, peak tariff 37250 kWh 020 81% 650.00
-CER-803 Energy. peak tariff 8420 kWh 020 81% T684.00
-CER-492 | Green electricity guarantee of origin 64700 kWh 000925 | 81% 592.93
-CER-492 | Green electricity guarantee of origin 8420 kWh 000925 81% 7789
-CER-492 Green electricity guarantee of origin 210500 kWh 000925 81% 1947.13 |
+DATE 2025-10-01
+DOCUMENT NO.00001
+Please find below our invoice for the following:
+SKU DETAILS QTY. UNIT VAT LINE
+PRICE /% TOTAL
+CER-313 District heating 48'250 kWh 0.175 8.1% 8'443.75
+2025-09-21· Dispatch note 4643158
+CER-313 District heating 18760 kWh 0.175 8.1% 3'283.00
+2025-09-27 · Dispatch note 8828838
+CER-313 District heating 210'500 kWh 0.175 8.1% 36'837.50
+2025-09-27 - Dispatch note 6799996
+CER-313 District heating 156'000 kWh 0.175 8.1% 27300.00
+2025-09-21-Dispatch note 3266132
+CER-803 Energy. peak tariff 3'250 kWh 0.20 8.1% 650.00
+2025-09-22·Dispatch note 8411348
+CER-803 Energy. peak tariff 8'420 kWh 0.20 8.1% 1684.00
+2025-09-23 · Dispatch note 2107651
+CER-492 Green electricity guarantee of origin 64'100 kWh 0.00925 8.1% 592.93
+2025-09-17- Dispatch note 6281840
+CER-492 Green electricity guarantee of origin 8'420 kWh 0.00925 8.1% 77.89
+2025-09-23 - Dispatch note 1919257
+CER-492 Green electricity guarantee of origin 210'500 kWh 0.00925 8.1% 1947.13
+2025-09-21- Dispatch note 4696655
+Cereghetti SA Telephone +41 57 834 89 96 VAT NO.: CHE-473.299.268 MWST Place of jurisdiction: Balerna.
+Via al Fiume 47 E-mail office@cereghetti.ch
+6828 Balerna W www.cereghetti.ch
 --- page 2 ---
-| UNIT VAT LINE
-SKU DETAILS QTVY. PRICE % TOTAL
-| CER-341 Natural gas 12400 kWh 0.105 81% 180200
-|
-| CER-341 | Natural gas 24300 kWh 0105! 81% 255150
-|
-| CER-341 | Natural gas 12500 kWh 0105 81% r312.50
-|
-| CER-341 ! Naturai gas 12400 kWh 0105 81% 180200
-|
-| —_———_———_ a —
-TOTAL EXCL. VAT Fr. 108°284.20 csrl son IERI et
-TAX 877102 | VAT% NET AMOUNT TAX |
-| 81% 1087284.20 e702 |
-TOTAL Fr. 117°055.22 CE ee
-MEN 2025-10-15
+2/2
+UNIT VAT LINE
+SKU DETAILS QTY. PRICE % TOTAL
+CER-341 Natural gas 112'400 kWh 0.105 8.1% 11'802.00
+2025-09-23· Dispatch note 7781339
+CER-341 Natural gas 24'300 kWh 0.105 8.1% 2'551.50
+2025-09-25-Dispatch note 6578409
+CER-341 Natural gas 12'500 kWh 0.105 8.1% 1312.50
+2025-09-21-Dispatch note 2042763
+CER-341 Natural gas 112'400 kWh 0.105 8.1% 11'802.00
+2025-09-19-Dispatch note 4420624
+TOTAL EXCL. VAT Fr.108'284.20 VAT SUMMARY
+TAX 8771.02 VAT % NET AMOUNT TAX
+8.1% 108284.20 877102
+TOTAL Fr. 117'055.22
+PAYMENT DUE: 2025-10-15
 Kind regards
-Receipt Payment part Account | Payable to
-FE on sean eens 3756 42167
-CHS3 3163 9044 3756 4216 7 Lats ar ereghett
-Cereghett SA X [a] Q e > pian Via al Fiume 47
-Via al Fiume 47 34 DA LES. CH-6828 Balerna
-CH-6828 Balerna \ : N
-4 ee TA 2 Reterence
-Reterenzo | CANE AS retire —68 14157 97405 17961 38296 27378
-68 14157 97405 17961 38296 27378 i eut DEn À
-Payabie by ‘ Ad: ’ Ro § Additional intormation
-Austrasse 39 ; vid) CO
-CH-4052 Basel ; SEAL, <A + D Payable by
-} PRE a ET] Ausvasse 39
-; E 4 S a st] CH-4052 Basel
-CHF 117 055.22 : CHF 117 055.22
+Cereghetti SA Telephone +41 57 834 89 96 VAT NO.: CHE-473.299.268 MWST Place of jurisdiction: Balerna.
+Via al Fiume 47 E-mail office@cereghetti.ch
+6828 Balerna W www.cereghetti.ch
+Receipt Payment part Account / Payable to
+CH53 3163 9044 3756 4216 7
+Account / Payable to Cereghetti SA
+CH53 3163 9044 3756 4216 7 Via al Fiume 47
+Cereghetti SA CH-6828 Balerna
+Via al Fiume 47
+CH-6828 Balerna Reference
+Reference 68 14157 97405 17961 38296 27378
+68 14157 97405 17961 38296 27378
+Additional information
+Payable by
+Elsinore Research AG Invoice 00001
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF117 055.22 CHF 117 055.22
+Acceptance point

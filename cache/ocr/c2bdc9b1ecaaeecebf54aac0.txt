@@ -1,46 +1,47 @@
 --- page 1 ---
-TRE i E te MRI a tv 0102 E
 Page 1 of 2
-T 087 885 64 96
-Ruchet Precision Srl c
-Rue du Simplon 86 W www.ruchet-precision.com
+T0878856496
+Ruchet Precision Srl E invoices@ruchet-precision.com
+Rue du Simplon 86 Wwww.ruchet-precision.com
 2016 Cortaillod
 Switzerland
 Client ID 90462 Elsinore Research AG
-Billing period 01.11.2025 - 30.112025 Accounts dna
-; Handled by R. Barras Auetrame
-Order date 19.112025 Switzerland
+Billing period 01.11.2025 - 30.11.2025 Accounts Payable
+Austrasse 39
+Handled by R. Barras 4052 Basel
+Order date 19.11.2025 Switzerland
 Issue date 24.12.2025
 Invoice no. 0072/2025
 Tax Invoice 0072/2025
 We are pleased to invoice you for the following:
-Item J Price Tax Amount
-code aa CHF rate CHF
-——
-RUC-165 Milled aluminium part to drawing 48.00 pe 130.00 A 6 240.- :
-RUC-165 Milled aluminium part to drawing 500.00 pe 130.00 A 65 000.- ee eas se
+Item Item Qty. Unit Price Tax Amount
+code CHF rate CHF
+RUC-165 Milled aluminium part to drawing 48.00 pc 130.00 A 6 240.-
+19.12.2025 - Delivery note LS-112822
+RUC-165Milled aluminium part to drawing 500.00 pc 130.00 A 65 000.-
+14.12.2025 - Delivery note LS-341020
+A = VAT 8.10%
+Total excl. VAT 71 240.- VAT breakdown
+Tax 5770.44 Tax rate Base Tax
+8.10% 71240.- 5770.44
+Balance due CHF 77 010.44
 Due date: 22.02.2026
-Ruchet Precision Sri T 087 885 64 96
-Rue du Simplon 86 E invoices@ruchet-precision.com PMY UID:CHE-26L535.751 _ Place offurisdiction: Cortaillod.
-| 2016 Cortaillod W www.ruchet-precision. com
+Ruchet Precision Srl T 087885 64 96 Company UID: CHE-261.535.751 Place of jurisdiction: Cortaillod.
+Rue du Simpion 86 Einvoices@ruchet-precision.com
+2016 Cortaillod W www.ruchet-precision.com
 --- page 2 ---
-B
-SEEDEn ea ana _ ;
-at | Payment part nao 2364 5705 3913 1866 1 ae S
-Account | Payable 10 ; È puce Preston Set |a
-1 6 (DI “ig i JE — CH-2016 Cortaillod Dic Sa
-Rue du Simpion 86 | rit th a Se, Additional information pete
-CH-2016 Conattod i La pa ped tax 0072/2025 | ee
-ia i a REX + mS < if Guarire Ranoarch A si IS ;
-Austasse : Z A i e
-i se; ME SG
-j ol oi. Sas ae
-pan i CHE 7701044
-CHF 7701044 ;
-}
-i
-H
-i
-i
-;
-i
+Receipt Payment part Account / Payable to
+Account / Payable to CH40 2364 5705 3913 1866 1
+CH40 2364 5705 3913 1866 1 Ruchet Precision Srl
+Ruchet Precision Srl Rue du Simplon 86
+Rue du Simplon 86 CH-2016 Cortaillod
+CH-2016 Cortaillod Additional information
+Payable by Tax Invoice 0072/2025
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 77 010.44 CHF 77 010.44
+Acceptance point

@@ -1,30 +1,30 @@
 --- page 1 ---
+Page1of1
 Mousetrap Software GmbH
 Baslerstrasse 99
 Mousetrap Software 6343 Rotkreuz
 Switzerland
 UID: CHE-773.363.956 MWST
-ot
+Telephone +41 (0)91 353 11 20 E accounts@mousetrap-software.ch www.mousetrap-software.ch
 Elsinore Research AG
 Finance Department
 Austrasse 39
 4052 Basel
 Switzerland
 Invoice 0025/2026
-Invoice # Period Date of issue Pay by
-0025/2026 2026-04-01 - 2026-04-30 2026-05-18 2026-05-28
+Invoice #: 0025/2026; Period: 2026-04-01-2026-04-30; Date of issue: 2026-05-18; Pay by: 2026-05-28
 Dear Sir or Madam,
 Please find below our invoice for the following:
-. Net
-No. Code Service Quantity dir veri amount
+Net
+No. Code Service Quantity Price VAT amount
 CHF rate
 CHF
-1 MOU-495 Interface development 2 21000/ 81% 420.-
+1 MOU-495 Interface development 2 210.00/ 8.1% 420.-
 h
-2 MOU-593 MES production control module licence 1 27000/ 81% 270.-
+2 MOU-593 MES production control module licence 1 270.00/ 8.1% 270.-
 lic.
-3 MOU-331 User training 4 12500/h 81% 500.-
-4 MOU-837 ERPbase module licence 12 115.00/ 81% 1'380.-
+3 MOU-331 User training 4 125.00/h 8.1% 500.-
+4 MOU-837 ERP base module licence 12 115.00/ 8.1% 1'380.-
 lic.
 Total excl. VAT 2'570.-
 VAT 8.1 % on 2'570.- 208.17
@@ -32,3 +32,4 @@ Total due 2'778.17 CHF
 Bank details
 Payment reference: RF68 7779 9334 1961
 Kind regards
+Place of jurisdiction: Rotkreuz.

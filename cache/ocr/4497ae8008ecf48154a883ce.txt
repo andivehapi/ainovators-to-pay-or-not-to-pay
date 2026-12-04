@@ -1,12 +1,11 @@
 --- page 1 ---
 1/2
 Hofer Data Systems AG
-Industriestrasse 98
+HD Industriestrasse 98
 8840 Einsiedeln
 Switzerland
-Phone +41 (0)56 361 8250 Email office@hofer-data-systems.com www.hofer-data-systems.com
-A A SD RO ORIO I e EEE EE RSR ESS
-Hofer Data Systems AG - Industriestrasse 98 - 8840 Einsiedeln
+Phone +41 (0)56 361 82 50 Email office@hofer-data-systems.com www.hofer-data-systems.com
+Hofer Data Systems AG· Industriestrasse 98·8840 Einsiedeln
 Elsinore Research AG
 Attn: Accounts Payable
 Austrasse 39
@@ -16,63 +15,57 @@ Customer VAT No.: CHE-030.006.295
 Invoice 00095
 Date 18.12.25
 Order date 15.11.25
-Period 01.11.25 — 30.11.25
+Period 01.11.25-30.11.25
 Dear Sir or Madam,
 We are pleased to invoice you for the following:
-Item : 7 M Unit cost Net amount
-Code Details Quantity Unit EUR EUR
-SHA-845 Business unlimited mobile plan 2.00 mo. 68.50 137-
-06.12.25 - Delivery no. 64024-9
+Item Unit cost Net amount
+code Details Quantity Unit EUR EUR
+SHA-845 Business unlimited mobile plan 2.00 mo. 68.50 137.-
+06.12.25·Delivery no. 64024-9
 SHA-845 Business unlimited mobile plan 1.00 mo. 68.50 68.50
-10.12.25 - Delivery no. 25526-4
-SHA-845 Business unlimited mobile plan 12.00 mo. 68.50 822-
-09.12.25 - Delivery no. 42923-7
+10.12.25·Delivery no. 25526-4
+SHA-845 Business unlimited mobile plan 12.00 mo. 68.50 822.-
+09.12.25·Delivery no. 42923-7
 SHA-845 Business unlimited mobile plan 1.00 mo. 68.50 68.50
-07.12.25 - Delivery no. 13531-7
+07.12.25·Delivery no. 13531-7
 SHA-845 Business unlimited mobile plan 1.00 mo. 68.50 68.50
-14.12.25 - Delivery no. 12731-2
+14.12.25·Delivery no. 12731-2
 SHA-845 Business unlimited mobile plan 1.00 mo. 68.50 68.50
-08.12.25 - Delivery no. 61890-4
+08.12.25·Delivery no.61890-4
 SHA-845 Business unlimited mobile plan 1.00 mo. 68.50 68.50
-07.12.25 - Delivery no. 14153-0
+07.12.25·Delivery no. 14153-0
 Hofer Data Systems AG Phone +41 (0)56 361 82 50 UID/VAT: CHE-703.932.168 Place of jurisdiction: Einsiedeln.
 Industriestrasse 98 Email office@hofer-data-systems.com
 8840 Einsiedeln www.hofer-data-systems.com
 --- page 2 ---
 2/2
-Item S ; 3 Unit cost Net amount
-eae Details Quantity Unit EUR EUR
-SHA-441 Activation fee 1.00 flat 260.00 260-
-17.12.25 - Delivery no. 55200-5
-SHA-441 Activation fee 1.00 flat 260.00 260-
-15.12.25 - Delivery no. 92912-9
-SHA-441 Activation fee 1.00 flat 260.00 260-
-12.12.25 - Delivery no. 98482-9
-SHA-178 Site-to-site VPN 3.00 mo. 425.00 1'275-
-10.12.25 - Delivery no. 79102-5
-SHA-178 Site-to-site VPN 100 mo. 425.00 425-
-15.12.25 - Delivery no. 47985-4
-SHA-178  Site-to-site VPN 1.00 mo. 425.00 425-
-10.12.25 - Delivery no. 72866-4
-SHA-178 Site-to-site VPN 1.00 mo. 425.00 425-
-10.12.25 - Delivery no. 91923-6
-SHA-178 Site-to-site VPN 2.00 mo. 425.00 850-
-08.12.25 - Delivery no. 60729-5
-SHA-178 Site-to-site VPN 3.00 mo. 425.00 1275-
-08.12.25 - Delivery no. 94538-9
+Item Unit cost Net amount
+code Details Quantity Unit EUR EUR
+SHA-441 Activation fee 1.00 flat 260.00 260.-
+17.12.25· Delivery no. 55200-5
+SHA-441 Activation fee 1.00 flat 260.00 260.-
+15.12.25 · Delivery no. 92912-9
+SHA-441 Activation fee 1.00 flat 260.00 260.-
+12.12.25· Delivery no. 98482-9
+SHA-178 Site-to-site VPN 3.00 mo. 425.00 1'275.-
+10.12.25· Delivery no. 79102-5
+SHA-178 Site-to-site VPN 1.00 mo. 425.00 425.-
+15.12.25· Delivery no. 47985-4
+SHA-178 Site-to-site VPN 1.00 mo. 425.00 425.-
+10.12.25· Delivery no. 72866-4
+SHA-178 Site-to-site VPN 1.00 mo. 425.00 425.-
+10.12.25· Delivery no. 91923-6
+SHA-178 Site-to-site VPN 2.00 mo. 425.00 850.-
+08.12.25 · Delivery no. 60729-5
+SHA-178 Site-to-site VPN 3.00 mo. 425.00 1'275.-
+08.12.25 · Delivery no. 94538-9
 Net total 6'756.50
 VAT 8.1% on 6'756.50 547.28
-TT
 Total EUR 7'303.78
 Due by: 17.01.26
 Remit to
 IBAN: CH28 1859 9918 3904 6366 4
-métro
-na AMT set Scan to pay
-W ı LI Ka
-Re
-CRE
-e EI: RETI Oe
+Scan to pay
 Hofer Data Systems AG Phone +41 (0)56 361 82 50 UID/VAT: CHE-703.932.168 Place of jurisdiction: Einsiedeln.
 Industriestrasse 98 Email office@hofer-data-systems.com
 8840 Einsiedeln www.hofer-data-systems.com

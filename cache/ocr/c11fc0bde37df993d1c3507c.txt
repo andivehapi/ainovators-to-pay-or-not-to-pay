@@ -1,4 +1,5 @@
 --- page 1 ---
+1/2
 Roulin & Pasche SA
 Roulin & Pasche Route Principale 36
 1510 Moudon
@@ -8,35 +9,37 @@ E-mail facturation@roulin-pasche.ch
 www.roulin-pasche.ch
 Date de livraison 05.04.26 Elsinore Research AG
 Numéro client D412425 Austrasse 39
-N° de commande ORD-283622 4052 Basel
+N°de commandeORD-283622 4052 Basel
 Suisse
 Facture
-Date d'émission A payer avant le Facture n
-15.04.26 14.06.26 0001/2026
-Nous nous permettons de vous facturer
-N° Description Qté. | U. Prix unit. CHF | TVA | Montant CHF
-1 Pièce fraisée aluminium selon plan 2 | pièce(s) 110.00 | 8.1% 220.00
+Date d'émission: 15.04.26; À payer avant le: 14.06.26; Facture n*: 0001/2026
+Nous nouspermettons de vous facturer:
+N° Description Qté. U. Prix unit. CHF TVA Montant CHF
+1 Pièce fraisée aluminium selon plan 2 pièce(s) 110.00 8.1% 220.00
+GEX-156
 Total hors TVA 220.00
 TVA à 8.1% sur 220.00 17.82
 Total TTC 237.82 CHF
-Nous vous remercions de votre confiance
+Nous vous remercions de votre confiance.
+Roulin & Pasche SA· Route Principale 36 · 1510 MoudonTeléphone +41 (0)27 070 46 01· E-mail facturation@roulin-pasche.ch·www.roulin-
+pasche.ch·IDE/TVA:CHE-721.489.662·For juridique:Moudon.
 --- page 2 ---
-Récépissé i Section paiement Compte / Payable &
-; CHS5 3089 2304 0539 5209 9
-Campa! Pages à 3 Roulin & Pasche SA
-: D .
-CHS55 3089 2304 0539 5209 9 ; Gl: E Hi # [=] Route Principale 36
-Roulin & Pasche SA X asi = te, CH-1510 Moudon
-Route Pnncipale 36 a OB ti An th
-CH-1510 Moudon î EL LATE e Rétérence
-MER } coi : mà 65 64202 93777 90612 24025 80557
-i St a
-65 64202 93777 90612 24025 80557 : Ex + a IA LE
-Payable par î Ptr: ee
-Elsinore Research AG : L'?;_‘;I Er DE ae Facture 0001/2026
-Austrasse 39 i Mg (pet. Tp DRE Pod
-CH-4052 Basel | MISERA i par
-3 ni pe LE 1 Elsinore Research AG
-x) LT at Py "o Austrasse 39
-; E ode Tre te CH-4052 Basel
-CHF 237.82 : CHF 237.82
+Récépissé Section paiement Compte / Payable à
+CH55 3089 2304 0539 5209 9
+Compte / Payable à Roulin & Pasche SA
+CH55 3089 2304 0539 5209 9 Route Principale 36
+Roulin & Pasche SA CH-1510 Moudon
+Route Principale 36
+CH-1510 Moudon Référence
+Référence 65 64202 93777 90612 24025 80557
+65 64202 93777 90612 24025 80557
+Informations supplémentaires
+Payable par Facture 0001/2026
+Elsinore Research AG
+Austrasse 39 Payable par
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+CHF 237.82 CHF 237.82
+Point de dépôt

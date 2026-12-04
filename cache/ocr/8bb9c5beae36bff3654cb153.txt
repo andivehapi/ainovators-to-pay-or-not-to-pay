@@ -1,48 +1,50 @@
 --- page 1 ---
-ie Bühler Kurse GmbH
-i an oe see Bahnhofstrasse 61
-— ii 2502 Biel/Bienne
+1/2
+Tel +41 56 707 36 69 Bühler Kurse GmbH
+E-Mail info@buehler-kurse.ch Bahnhofstrasse 61
+Internet www.buehler-kurse.ch 2502 Biel/Bienne
 Schweiz
-IHRE BESTELLUNG ORD-569277 Elsinore Research AG
-LEISTUNGSDATUM 2024-11-13 z. Hd. Kreditorenbuchhaltung
-p 3C
-KUNDEN-NR. 77628 Austrasse 39
+IHRE BESTELLUNGORD-569277 Elsinore Research AG
+LEISTUNGSDATUM2024-11-13 z. Hd. Kreditorenbuchhaltung
+Austrasse 39
+KUNDEN-NR. 77628
 4052 Basel
 Schweiz
 Rechnung 00001
 DATUM
 2024-11-25
-Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung
-BUH-507 Prüfungsgebühr Zertifikat 20 Stück 225.00 4500.00
-BUH-161 Firmeninterne Schulung 1 Tag 3"200.00 3°200.00
-BUH-843 Staplerausbildung 15 Stiick 380.00 5°700.00
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+ARTIKEL LEISTUNG ANZAHL PREIS CHF GESAMT CHF
+BUH-507 Prüfungsgebühr Zertifikat 20 Stück 225.00 4'500.00
+BUH-161 Firmeninterne Schulung 1Tag 3'200.00 3'200.00
+BUH-843 Staplerausbildung 15 Stück 380.00 5700.00
 TOTAL EXKL. MWST 13'400.00
-ZUZUGLICH MWST 0.00% AUF 13'400.00 0.00
-rr—r—#_.+ <=
+ZUZÜGLICH MWST 0.00% AUF 13'400.00 0.00
 RECHNUNGSBETRAG CHF 13'400.00
-Zahlbar innert 30 Tagen netto
-Bitte ùberweisen Sie CHF 13'400.00 bis 2024-12-25 auf unser Konto CH37 3038 9174 4819 5773 0
-Wir danken Ihnen für Ihr Vertrauen
+Zahlbar innert 30 Tagen netto.
+Bitte überweisen Sie CHF 13'400.00 bis 2024-12-25 auf unser Konto CH37 3038 9174 4819 5773 0.
+Wir danken Ihnen für Ihr Vertrauen.
+Bühler Kurse GmbH Tel +41 56 707 36 69 UID:CHE-674.669.423 Gerichtsstand ist Biel/Bienne.
+Bahnhofstrasse 61 E-Mail info@buehler-kurse.ch
+2502 Biel/Bienne Internet www.buehler-kurse.ch
+限
+红
 --- page 2 ---
->< .
-Emptangsschein Zahiteil Konto / Zahibar an
-PRE a CH37 3038 9174 4819 5773 0
-CH37 3038 9174 4819 5773 0 ID) 7 _ rc 40) sedia ret
-Butler Kurse GmbH MCE AE b S85
-* ML) + >
-Bahnhotstrasse 61 X = re FA hi) dal: Ma CH-2502 Biel/Bienne
-CH-2502 Biei/Bienne ere TT e € = 4
-f hd + A Retereni
-potes ee +! à: 70 07003 60911 81360 44011 98043
-70 07003 60911 81360 44011 98043 hi Teas Du
-Zahibar durch HT: + È ee aa
-Elsinore Research AG TS * (dee: a + Rechnung 00001
-Austasse 39 ks a © PL rio.
-cea Bus PE ak ia, conne
-e C CONE .. cen G
-
-+ di dr
-Wahrung Betrag Wahrung Betrag
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH37 3038 9174 4819 5773 0
+Konto / Zahibar an Bühler Kurse GmbH
+CH37 3038 9174 4819 5773 0 Bahnhofstrasse 61
+Bühler Kurse GmbH CH-2502 Biel/Bienne
+Bahnhofstrasse 61
+CH-2502 Biel/Bienne Referenz
+Referenz 70 07003 60911 81360 44011 98043
+70 07003 60911 81360 44011 98043
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 00001
+Austrasse 39 Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Wahrung Betrag
 CHF 13 400.00 CHF 13 400.00
-
-Annahme stelle
+Annahmestelle

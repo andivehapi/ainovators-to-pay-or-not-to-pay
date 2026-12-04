@@ -1,15 +1,15 @@
 --- page 1 ---
 Seite 1 von 2
 Personaldienstleistungen Schnyder AG
-« Luzernerstrasse 108
+Luzernerstrasse 108
 8902 Urdorf
 Schweiz
 T +41 (0)29 577 92 96
 Mail verkauf@personaldienstleistungen-schnyder.ch
 W www.personaldienstleistungen-schnyder.ch
-Periode: 2025-01-01 - 2025-01-31 Elsinore Research AG
-Bestelldatum: 2025-01-21 jrs 7
-Kunden-Nr: 654269 Se
+Periode: 2025-01-01-2025-01-31 Elsinore Research AG
+Bestelldatum: 2025-01-21 Austrasse 39
+Kunden-Nr.: 654269 4052 Basel
 Schweiz
 Ihre UID: CHE-030.006.295
 Urdorf, 2025-02-28
@@ -17,28 +17,28 @@ Rechnung 2025-0003
 Rechnungsnummer Fällig am
 2025-0003 2025-04-14
 Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
-: Ansatz Gesamtpreis
-Pos. Art-Nr. Leistung Mng. CHE CHE
-È PER-468 Temporärmitarbeiter Produktionshilfe 32h 47.00 1'504.00
-2025-02-09 - Lieferung Nr. 6209987
-2 PER-468 Temporärmitarbeiter Produktionshilfe 3h 47.00 141.00
-2025-02-10 - Lieferung Nr. 5326981
-3 PER-468 Temporärmitarbeiter Produktionshilfe 10h 47.00 470.00
-2025-02-10 - Lieferung Nr. 6931644
-4 PER-468 Temporärmitarbeiter Produktionshilfe 6h 47.00 282.00
-2025-02-16 - Lieferung Nr. 3105742
-5 PER-468 Temporärmitarbeiter Produktionshilfe 24h 47.00 1128.00
-2025-02-11 - Lieferung Nr. 7409172
-6 PER-468 Temporärmitarbeiter Produktionshilfe 2.5h 47.00 117.50
-2025-02-06 - Lieferung Nr. 7316964
+Pos. Art.-Nr. Leistung Mng. Ansatz Gesamtpreis
+CHF CHF
+1 PER-468 Temporärmitarbeiter Produktionshilfe 32 h 47.00 1'504.00
+2025-02-09·Lieferung Nr. 6209987
+2 PER-468 Temporärmitarbeiter Produktionshilfe 3 h 47.00 141.00
+2025-02-10·Lieferung Nr. 5326981
+3 PER-468 Temporärmitarbeiter Produktionshilfe 10 h 47.00 470.00
+2025-02-10·Lieferung Nr.6931644
+4 PER-468 Temporärmitarbeiter Produktionshilfe 6 h 47.00 282.00
+2025-02-16·Lieferung Nr.3105742
+5 PER-468 Temporärmitarbeiter Produktionshilfe 24 h 47.00 1'128.00
+2025-02-11·Lieferung Nr.7409172
+6 PER-468 Temporärmitarbeiter Produktionshilfe 2.5 h 47.00 117.50
+2025-02-06·Lieferung Nr. 7316964
 7 PER-126 Spesenpauschale Montage 5 Tage 38.50 192.50
-2025-02-13 - Lieferung Nr. 9272543
+2025-02-13·Lieferung Nr.9272543
 8 PER-126 Spesenpauschale Montage 2 Tage 38.50 77.00
-2025-02-11 : Lieferung Nr. 2417317
+2025-02-11·Lieferung Nr.2417317
 9 PER-126 Spesenpauschale Montage 10 Tage 38.50 385.00
-2025-02-16 - Lieferung Nr. 4132986
+2025-02-16·Lieferung Nr. 4132986
 10 PER-126 Spesenpauschale Montage 1 Tage 38.50 38.50
-2025-02-15 - Lieferung Nr. 3658199
+2025-02-15·Lieferung Nr.3658199
 Personaldienstleistungen Schnyder AG T +41 (0)29 577 92 96 MWST-Nr.: Gerichtsstand ist
 Luzernerstrasse 108 Mail verkauf@personaldienstleistungen- CHE-552.764.283 Urdorf.
 8902 Urdorf schnyder.ch
@@ -46,20 +46,19 @@ W www.personaldienstleistungen-
 schnyder.ch
 --- page 2 ---
 Seite 2 von 2
-: Ansatz Gesamtpreis
-Pos. Art-Nr. Leistung Mng. CHF CHF
-11 PER-529 Temporärmitarbeiter Elektroniker 15h 81.50 122.25
-12 PER-218 Überstundenzuschlag 25 % 8h 16.00 128.00
-2025-02-07 - Lieferung Nr. 9883959
-13 PER-218 Überstundenzuschlag 25 % 3h 16.00 48.00
-2025-02-13 - Lieferung Nr. 1907755
+Pos. Art.-Nr. Leistung Mng. Ansatz Gesamtpreis
+CHF CHF
+11 PER-529 Temporärmitarbeiter Elektroniker 1.5 h 81.50 122.25
+12 PER-218 Überstundenzuschlag 25 % 8 h 16.00 128.00
+2025-02-07·Lieferung Nr. 9883959
+13 PER-218 Überstundenzuschlag 25 % 3 h 16.00 48.00
+2025-02-13 · Lieferung Nr. 1907755
 Total exkl. MWST 4'633.75
-MWST 8.10% auf 4'633.75 376.33
+MWST 8.10% auf 4'633.75 375.33
 Totalbetrag CHF 5'009.08
 Zahlbar innert 45 Tagen netto.
 Mit freundlichen Grüssen
-CIR ee ee ET ae ee n
-Personaldienstleistungen Schnyder AG T +41 (0)29 577 92 96 MWST-Nr.: Gerichtsstand ist
+Personaldienstleistungen Schnyder AG T+41 (0)29 577 92 96 MWST-Nr.: Gerichtsstand ist
 Luzernerstrasse 108 Mail verkauf@personaldienstleistungen- CHE-552.764.283 Urdorf.
 8902 Urdorf schnyder.ch
 W www.personaldienstleistungen-

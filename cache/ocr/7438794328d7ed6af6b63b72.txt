@@ -1,7 +1,9 @@
 --- page 1 ---
 Telephone 041 326 86 40 Chablais Cargo SA
 Email office@chablais-cargo.ch Rue du Simplon 19
-Website www.chablais-cargo.ch 1870 reno
+Website www.chablais-cargo.ch 1870 Monthey
+Switzerland
+VAT
 Elsinore Research AG
 Finance Department
 Austrasse 39
@@ -15,37 +17,31 @@ Contact: W. Bugnon
 Order no.: 116837
 Dear Sir or Madam,
 We are pleased to invoice you for the following:
-Details Qty | UoM Unit price CHF Total CHF
-Storage per pallet space and month 2 | pe 31.50 63.00
+Details Qty UoM Unit price CHF Total CHF
+Storage per pallet space and month 2 pc 31.50 63.00
 CHA-606
 Total excl. VAT 63.00
 Plus VAT 8.10% on 63.00 5.10
-Pio Brr att A
 Balance due 68.10 CHF
 Payment terms: 30 days net
 Kindly remit 68.10 CHF to CH79 2780 0426 9891 8144 0 by 2026-03-16.
 We appreciate your business.
-Place of jurisdiction: Monthey
+Place of jurisdiction: Monthey.
 --- page 2 ---
-.....--...-}(..-..v.........-....-............„......‚..-.....-....-.‚..........„......„...‚.-........_.........„...-.._.......-........„-...........-..‚......................_....
 Receipt Payment part Account / Payable to
-Account / Payable to CH79 2780 0426 9891 8144 0
-CH79 2780 0426 9891 8144 0 ; E e LE E a ae
-Chablais Cargo SA ¥ Le; a o | ita 1 CH-1870 rt
-Rue du Simplon 19 ; \ ‚_ FT si ra y
-CETO Money at i ag Additional information
-Payable by ; Ya ' DEa a Invoice 0007/2026
-
-Tui — = M A per
-Elsinore Research AG : , Soe Eu
-Austrasse 39 ; J om ° u ‚Or Payable by
-CH-4052 Basel : is ape L Elsinore Research AG
-; “ti "PI
-: = 4 Fr, irk Austrasse 39
-: Er Ta CH-4052 Basel
-: LE A l ref
-: ols Molt ile of
-; . kr „r
+CH79 2780 0426 9891 8144 0
+Account / Payable to Chablais Cargo SA
+CH79 2780 0426 9891 8144 0
+Rue du Simplon 19
+Chablais Cargo SA CH-1870 Monthey
+Rue du Simplon 19
+CH-1870 Monthey Additional information
+Payable by Invoice 0007/2026
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 68.10 * CHF 68.10
+CHF 68.10 CHF 68.10
 Acceptance point

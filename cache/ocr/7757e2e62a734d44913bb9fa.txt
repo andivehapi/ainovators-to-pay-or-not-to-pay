@@ -1,61 +1,50 @@
 --- page 1 ---
 Page 1 of 2
-es > T 087 885 64 96
-Ruchet Precision Sarl E invoices@ruchet-precision.com
+T 087 885 64 96
+Ruchet Precision Sàrl E invoices@ruchet-precision.com
 Rue du Simplon 86 W www.ruchet-precision.com
 2016 Cortaillod
 Switzerland
 Client ID 90462 Elsinore Research AG
-Billing period 01.12.2025 - 31.12.2025 Accounts Payable
+Billing period 01.12.2025-31.12.2025 Accounts Payable
 Austrasse 39
-Handled by _ R. Barra
-IO. È 4052 Basel
+Handled by R. Barras
+4052 Basel
 Order date 12.01.2026 Switzerland
 Issue date 24.01.2026
 Invoice no. 0001/2026
 Tax Invoice 0001/2026
 We are pleased to invoice you for the following:
-
-Item ; Price Tax Amount
-code HEn SHARE CHF rate CHF
-Te
-RUC-268 Black anodising 1000.00 pce 14.00 A 14 000.-
-
-01.01.2026 - Delivery note LS-407639
+Item Item Qty. Unit Price Tax Amount
+code CHF rate CHF
+RUC-268 Black anodising 1000.00 pc 14.00 A 14 000.-
+01.01.2026· Delivery note LS-407639
 RUC-268 Black anodising 6.00 pc 14.00 A 84.-
-05.01.2026 - Delivery note LS-393689
-A= VAT 8.10%
-Total excl. VAT 14 084.- MAN RECENT
+05.01.2026 · Delivery note LS-393689
+A = VAT 8.10%
+Total excl. VAT 14 084.- VAT breakdown
+Tax 1140.80 Tax rate Base Tax
+8.10% 14 084.- 1140.80
 Balance due CHF 15 224.80
 Due date: 25.03.2026
-eee a TE rt pi E E
 Ruchet Precision Sàrl T 087 885 64 96 Company UID: CHE-261.535.751 Place of jurisdiction: Cortaillod.
 Rue du Simplon 86 E invoices@ruchet-precision.com
 2016 Cortaillod W www.ruchet-precision.com
 --- page 2 ---
-Receipt : Payment part Account / Payable to
-Account / Payable to CH40 2364 5705 3913 1866 1
-CH40 2364 5705 3913 1866 1 ol one ne ol eee pin a
-Ruchet Precision Sarl + CRETE oe LIL epee pine
-Rue du Simplon 86 NRE Ne He fe ee
-CH:2016 Cörtaliod be + as TA zia 3 Additional information
-Payable by Rat A] + Tax Invoice 0001/2026
-Elsinore Research AG ; LE vtr Loi
-Austrasse 39 ; Oa k ‘!- 0, Payable by
-CH-4052 Basel at Mr AREA Eisinore Research AG
-
-: MT H à Austrasse 39
-
-; mir, che Ly CH-4052 Basel
-
-: a Tı Ch >
-
-È ‘ell, &’ - LT u
-
-| E
-
-: A de .
+Receipt Payment part Account / Payable to
+CH40 2364 5705 3913 1866 1
+Account / Payable to
+CH40 2364 5705 3913 1866 1 Ruchet Precision Sàrl
+Ruchet Precision Sàrl Rue du Simplon 86
+Rue du Simplon 86 CH-2016 Cortaillod
+CH-2016 Cortaillod
+Additional information
+Payable by Tax Invoice 0001/2026
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 15 224.80 ; CHF 15 224.80
-
+CHF15 224.80 CHF 15 224.80
 Acceptance point

@@ -8,7 +8,7 @@ UID: CHE-930.539.455 MWST
 Tel. 098 419 78 34
 E-mail invoices@valais-central-renewables.ch
 Web www.valais-central-renewables.ch
-Valais central Renewables SA: Avenue de la Gare 11 : 3960 Sierre n
+Valais central Renewables SA· Avenue de la Gare 11· 3960 Sierre
 Elsinore Research AG
 Austrasse 39
 4052 Basel
@@ -16,68 +16,71 @@ Switzerland
 Invoice 2026-0009
 Invoice No 2026-0009
 Invoice date 20.04.2026
-Ordered on 02.04.2026 - Customer number 775056
-Product A È Tax
-nda Description Quantity Unit Price nia Total
-VAL-572 District heating 24300 kWh 0.155 A 3'766.50 CHF
-01.04.2026 - Delivery no. DN 634519
-VAL-572 District heating 5'600 kWh 0.155 A 868.- CHF
-05.04.2026 - Delivery no. DN 944444
-VAL-572 District heating 112'400 kWh 0155 A 17'422.- CHF
-02.04.2026 - Delivery no. DN 675672
-VAL-572 District heating 156000 kWh 0.155 A 24'180.- CHF
-07.04.2026 - Delivery no. DN 792803
-VAL-880 _ Drinking water 36 m3 1.45 B 52.20 CHF
-06.04.2026 - Delivery no. DN 380036
-VAL-880  Drinking water 36 m3 1.45 B 52.20 CHF
-09.04.2026 : Delivery no. DN 517223
-VAL-880 _ Drinking water 12 m3 1.45 B 17.40 CHF
-07.04.2026 - Delivery no. DN 712626
+Ordered on 02.04.2026· Customer number 775056
+Product Tax
+Description Quantity Unit Price Total
+code rate
+VAL-572 District heating 24'300 kWh 0.155 A 3'766.50 CHF
+01.04.2026 · Delivery no. DN 634519
+VAL-572 District heating 5'600 kWh 0.155 A 868.-CHF
+05.04.2026· Delivery no. DN 944444
+VAL-572 District heating 112'400 kWh 0.155 A 17'422.-CHF
+02.04.2026· Delivery no. DN 675672
+VAL-572 District heating 156'000 kWh 0.155 A 24'180.- CHF
+07.04.2026 · Delivery no. DN 792803
+VAL-880 Drinking water 36 m3 1.45 B 52.20 CHF
+06.04.2026· Delivery no. DN 380036
+VAL-880 Drinking water 36 m3 1.45 B 52.20 CHF
+09.04.2026· Delivery no. DN 517223
+VAL-880 Drinking water 12 m3 1.45 B 17.40 CHF
+07.04.2026· Delivery no. DN 712626
 VAL-662 Natural gas 3'250 kWh 0.115 A 373.75 CHF
-02.04.2026 - Delivery no. DN 699561
-VAL-662 Natural gas 8'420 kWh 0115 A 968.30 CHF
-05.04.2026 - Delivery no. DN 625192
-VAL-662 Natural gas 36800 kWh 0115 A 4'232.- CHF
+02.04.2026· Delivery no. DN 699561
+VAL-662 Natural gas 8'420 kWh 0.115 A 968.30 CHF
+05.04.2026· Delivery no. DN 625192
+VAL-662 Natural gas 36'800 kWh 0.115 A 4'232.- CHF
 --- page 2 ---
 Page 2/2
-Product sue è x + Tax
-e ti ua Tota
-sue Description Quantity Unit Price otal
-01.04.2026 - Delivery no. DN 821326
-VAL-662 Natural gas 24300 kWh 0.115 A 2'794.50 CHF
-09.04.2026 - Delivery no. DN 875485
+Product Tax
+Description Quantity Unit Price Total
+code rate
+01.04.2026 · Delivery no. DN 821326
+VAL-662 Natural gas 24'300 kWh 0.115 A 2'794.50 CHF
+09.04.2026 · Delivery no. DN 875485
 VAL-522 Meter base fee 12 month(s) 12.50 A 150.- CHF
-28.03.2026 - Delivery no. DN 513818
+28.03.2026· Delivery no. DN 513818
 VAL-522 Meter base fee 12 month(s) 12.50 A 150.- CHF
-01.04.2026 - Delivery no. DN 659072
+01.04.2026 · Delivery no. DN 659072
 VAL-522 Meter base fee 12 month(s) 12.50 A 150.- CHF
-08.04.2026 : Delivery no. DN 615623
-VAL-522 Meter base fee 2 month(s) 12.50 A 25.- CHF
-29.03.2026 - Delivery no. DN 535820
-A=VAT 81% B=VAT 2.6%
+08.04.2026 · Delivery no. DN 615623
+VAL-522 Meter base fee 2 month(s) 12.50 A 25.-CHF
+29.03.2026 · Delivery no. DN 535820
+A = VAT 8.1% B = VAT 2.6%
 VAT breakdown
 Tax rate Net VAT amount
-81% 55'080.05 4461.48
-2.6% 121.80 317
+8.1% 55'080.05 4'461.48
+2.6% 121.80 3.17
 Net amount 55'201.85
 VAT amount 4'464.65
 Total due 59'666.50 CHF
 Net 30 days
 Due date: 20.05.2026
-Place of jurisdiction: Sierre
-DRE. ce Der ten En à: D On ee US SA sisi en itzinne
-Receipt i Payment part Account / Payable to
-; CH81 1387 9781 2196 61716
-Account / Payable to H i
-CH81 1387 9781 2196 6171 6 ; oF ia È ID Valais central Renewables SA
-Valais central Renewables SA x per CET L Avenue de la Gare 11
-Avenue de la Gare 11 : or DEAR nl CH-3960 Sierre
-CH-3960 Sierre Eu ba + .. Additional int
-Payable by $ RE mY ir a La Invoice 2026-0009
-Elsinore Research AG Mt Sa ‘ Au
-Austrasse 39 ; CL ' HPs Payable by
-CH-4052 Basel ; spal Er E Elsinore Research AG
-; à Bae LI PS Austrasse 39
-i da oy See 5.  CH-4052 Basel
-«Rare
-CHF 59 666.50 i CHF 59 666.50
+Place of jurisdiction: Sierre.
+Receipt Payment part Account / Payable to
+CH81 1387 9781 2196 6171 6
+Account / Payable to
+Valais central Renewables SA
+CH81 1387 9781 2196 6171 6
+Valais central Renewables SA Avenue de la Gare 11
+CH-3960 Sierre
+Avenue de la Gare 11
+CH-3960 Sierre Additional information
+Payable by Invoice 2026-0009
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 59 666.50 CHF 59 666.50
+Acceptance point

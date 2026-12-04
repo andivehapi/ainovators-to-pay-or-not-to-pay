@@ -1,11 +1,11 @@
 --- page 1 ---
 Michiels Facility Services BV
-Kaiserstraße 145 M Michiels Facility Services
+Kaiserstraße 145 Michiels Facility Services
 D-01067 Dresden
 Telefon +49 (0)183 135593
 E-Mail rechnungen@michiels-facility-services.de
 W www.michiels-facility-services.de
-Michiels Facility Services BV - Kaiserstraße 145 01067 Dresden IHRE REFERENZ ORD-389383
+Michiels Facility Services BV· Kaiserstraße 145 · 01067 Dresden IHRE REFERENZ ORD-389383
 Elsinore Research AG LIEFERSCHEIN DN 318740
 Austrasse 39
 CH-4052 Basel
@@ -13,23 +13,23 @@ IHRE MWST-NR.: CHE-030.006.295 MWST
 Rechnung 0037/2025
 AUSSTELLUNGSDATUM
 10.12.2025
-ARTIKEL TEXT MNG. EINH. PREIS ne GESAMT
+MWST.-
+ARTIKEL TEXT MNG. EINH. PREIS GESAMT
 SATZ
-BL ——
-ARN-131 Lohnabrechnung pro Mitarbeitende 15 St 28,50 A 427,50
-30.11.2025 - Lieferschein DN 156073
+ARN-131 Lohnabrechnung pro Mitarbeitende 15 St. 28,50 A 427,50
+30.11.2025· Lieferschein DN 156073
 ARN-657 Revisionshonorar eingeschränkte Revision 1 Psch. 13.000,00 A 13.000,00
-29.11.2025 : Lieferschein DN 104781 n |
+29.11.2025 · Lieferschein DN 104781
 A = MwSt. 8,1 %
 GESAMT NETTO 13.427,50 CHF
 MWST. 8,1 % VON 13.427,50 1.087,63
 RECHNUNGSBETRAG 14.515,13 CHF
 Zahlungsbedingungen: 10 Tage netto
-FALLIG AM: 20.12.2025
+FÄLLIG AM: 20.12.2025
 BANK
 IBAN: DE03 8171 1309 2844 5969 07
 SWIFT: EFSJDEHX
 REFERENZ: RF11 4934 0586 1376
-E Michiels Facility Services BV - Kaiserstrafte 145 : 01067 Dresden “Telefon +49 (0)183 135593 - E-Mail rechnungen@michiels-facility =
-services.de - W www.michiels-facility-services.de - SCHWEIZER UID: CHE-628.443.821 MWST - USt-IdNr. DE558748986 . Amtsgericht
-Dresden HRB 56019 - Geschäftsführung: B. Moller
+Michiels Facility Services BV·Kaiserstraße 145· 01067 Dresden·Telefon +49 (0)183 135593·E-Mail rechnungen@michiels-facility-
+services.de·W www.michiels-facility-services.de·SCHWEIZER UID: CHE-628.443.821 MWST·USt-IdNr. DE558748986·Amtsgericht
+Dresden HRB 56019 · Geschäftsführung: B. Möller

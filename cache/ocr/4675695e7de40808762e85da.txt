@@ -8,49 +8,66 @@ Italia
 Tel. +39 02 97728094 E-mail amministrazione@telecom-bianchi.it
 Web www.telecom-bianchi.it
 DATA PRESTAZIONE: 20/04/2024 Elsinore Research AG
-VS. RIFERIMENTO: 4571055429 Nr aile
-Austrasse
-NE LS 29/03/2024
-eee DE det 4052 Basel
+Contabilità fornitori
+VS. RIFERIMENTO: 4571055429
+Austrasse 39
+ORDINE DEL: 29/03/2024
+4052 Basel
 Svizzera
 N. IVA CLIENTE: CHE-030.006.295 IVA
 Fattura
-DATA EMISSIONE 29/04/2024 - DATA DI SCADENZA 28/06/2024 - NUMERO FATTURA
+DATAEMISSIONE 29/04/2024· DATA DI SCADENZA 28/06/2024 · NUMERO FATTURA
 00015
 Gentili Signori,
-P.U. ALIQUOTA TOTALE
-POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM x Q I
+POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM P.U. ALIQUOTA TOTALE
 EUR IVA EUR
 1 TEL-718 Collegamento sedi VPN 12,00 mese 240,00 A 2.880,00
+18/04/2024· Bolla n. BL599791
 2 TEL-718 Collegamento sedi VPN 2,00 mese 240,00 A 480,00
+09/04/2024 · Bolla n. BL208304
 3 TEL-718 Collegamento sedi VPN 3,00 mese 240,00 A 720,00
+19/04/2024·Bolla n.BL763738
 4 TEL-718 Collegamento sedi VPN 1,00 mese 240,00 A 240,00
+10/04/2024· Bolla n. BL175111
 5 TEL-718 Collegamento sedi VPN 1,00 mese 240,00 A 240,00
-13/04/2024 - Bolla n. BL€ 71118
+13/04/2024 · Bolla n. BL671118
 6 TEL-718 Collegamento sedi VPN 12,00 mese 240,00 A 2.880,00
+11/04/2024 · Bolla n. BL871272
 7 TEL-535 SIM dati IoT macchine 1,00 mese 4,05 A 4,05
->
+16/04/2024·Bolla n.BL956607
+Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: N. IVA SVIZZERA: P. IVA
+Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-130.686.112 IVA IT17400050914
+23900 Lecco amministrazione@telecom- CODICE BIC/SWIFT: REA AY-645292
+bianchi.it PLKLITNP Sede legale:
+Web www.telecom-
+bianchi.it Lecco
 --- page 2 ---
 Pagina 2 di 2
-POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM voir ALIQUOTA TOTALE
+POS. ARTICOLO DESCRIZIONE ARTICOLO QUANTITÀ UM P.U. ALIQUOTA TOTALE
 EUR IVA EUR
 8 TEL-535 SIM dati IoT macchine 1,00 mese 4,05 A 4,05
-10/04/2024 - Bolla n. BL575422
+10/04/2024 · Bolla n. BL575422
 9 TEL-535 SIM dati IoT macchine 1,00 mese 4,05 A 4,05
-13/04/2024 . Bolla n. BL164543
+13/04/2024 · Bolla n. BL164543
 10 TEL-535 SIM dati IoT macchine 6,00 mese 4,05 A 24,30
-15/04/2024 * Bolla n. BL587740
-LT TEL-535 SIM dati IoT macchine 1,00 mese 4,05 A 4,05
-10/04/2024 * Bolla n. BL943786
+15/04/2024· Bolla n. BL587740
+11 TEL-535 SIM dati IoT macchine 1,00 mese 4,05 A 4,05
+10/04/2024 · Bolla n. BL943786
 12 TEL-535 SIM dati IoT macchine 1,00 mese 4,05 A 4,05
-19/04/2024 * Bolla n. BL559308
+19/04/2024 · Bolla n. BL559308
 13 TEL-535 SIM dati IoT macchine 1,00 mese 4,05 A 4,05
-19/04 2024 . Bolla n. BL203755
-14 TEL-535 SIM dati IoT macchine 3,00 mese 4,05 A +2; 15
-20/04/2024 . Bolla n. BL957815
-À = IVA 8,1
+19/04/2024 · Bolla n. BL203755
+14 TEL-535 SIM dati IoT macchine 3,00 mese 4,05 A 12,15
+20/04/2024 · Bolla n. BL957815
+A = IVA 8,1%
 IMPONIBILE 7.500,75
 IVA 8,1% DI 7.500,75 607,56
 TOTALE EUR 8.108,31
-Termini di Pagamento: 60 giorni netto
+Termini di pagamento: 60 giorni netto
 Distinti saluti
+Telecom Bianchi S.p.A. Tel. +39 02 97728094 CONTO: N. IVA SVIZZERA: P. IVA
+Via Milano, 150 E-mail IT37H9320287526839284227463 CHE-130.686.112 IVA IT17400050914
+23900 Lecco amministrazione@telecom- CODICE BIC/SWIFT: REA AY-645292
+bianchi.it PLKLITNP Sede legale:
+Web www.telecom- Lecco
+bianchi.it

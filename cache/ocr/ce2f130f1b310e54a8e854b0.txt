@@ -1,8 +1,7 @@
 --- page 1 ---
-T 040 459 91 13
-E-Mail office@weber-kunststoffe.ch Weber Kunststoffe AG
-www.weber-kunststoffe.ch Thurgauerstrasse 77
-CH-8048 Zürich
+T 040 459 91 13 Weber Kunststoffe AG
+E-Mail office@weber-kunststoffe.ch
+www.weber-kunststoffe.ch Thurgauerstrasse 77 CH-8048 Zürich WK
 UID-Nr.: CHE-529.104.137 MWST
 Elsinore Research AG
 z.H. Finanzabteilung
@@ -10,32 +9,53 @@ Austrasse 39
 CH-4052 Basel
 Zürich, 21.09.25
 Rechnung
-Auftragsdatum Lieferschein-Nr. Ihr Ansprechpartner Rechnung Nr.
-16.08.25 60035-1 C. Stucki 00120
-Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen: eee ie
-WEB-756 | Aluminiumplatte EN AW-5083 | _48lk | 12.50 | A| 60-| Sa sa
-i
-WEB-756 | Aluminiumplatte EN AW-5083 | 12]k | 1250 a B cea
-WEB-756 | Aluminiumplatte EN AW-5083 48.75 kg | 12.50 | al 609.38
-WEB-939 | Messingstange CuZn39Pb3, 9 20 mm | 36|Meter, 14.50
-A = MwSt. 8.1 % 7
+Auftragsdatum: 16.08.25; Lieferschein-Nr.: 60035-1; Ihr Ansprechpartner: C. Stucki; Rechnung Nr.: 00120
+Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
+Art.Nr. Leistung Anzahl Einh. Einzelpreis MwSt. Total
+CHF % CHF
+WEB-545 Rundstahl S235JR, ∅ 40 mm 36.4 kg 2.30 A 83.72
+09.09.25·Lieferschein-Nr.96261-0
+WEB-545 Rundstahl S235JR, ∅ 40 mm 7.25 kg 2.30 A 16.68
+08.09.25·Lieferschein-Nr. 34279-8
+WEB-545 Rundstahl S235JR, ∅ 40 mm 75 kg 2.30 A 172.50
+08.09.25·Lieferschein-Nr.82294-5
+WEB-756 Aluminiumplatte EN AW-5083 4.8 kg 12.50 A 60.-
+16.09.25·Lieferschein-Nr.86044-3
+WEB-756 Aluminiumplatte EN AW-5083 1.2 kg 12.50 A 15.-
+09.09.25·Lieferschein-Nr.68826-8
+WEB-756 Aluminiumplatte EN AW-5083 48.75 kg 12.50 A 609.38
+09.09.25·Lieferschein-Nr. 37483-2
+WEB-983 Blech Edelstahl 1.4301, 3 mm 75 kg 7.20 A 540.-
+08.09.25·Lieferschein-Nr.88941-8
+WEB-939 Messingstange CuZn39Pb3,∅ 20 mm 36 Meter 14.50 A 522.-
+07.09.25·Lieferschein-Nr.10410-2
+A = MwSt. 8.1 %
 --- page 2 ---
-MwSt.-Zusammenstellung Nettobetrag 2’019.28
-MWSt.% Netto MwSt.-Betrag MwSt.-Betrag 163.56
-8.1% 2’019.28 163.56
-Totalbetrag CHF 2’182.84 SES
-Zahlbar innert 30 Tagen netto. NE
-Bitte überweisen Sie CHF 2’182.84 bis 21.10.25 auf unser Konto CH57 3196 7133 1408 0516 6. dip
+MwSt.-Zusammenstellung Nettobetrag 2'019.28
+MwSt. % Netto MwSt.-Betrag MwSt.-Betrag 163.56
+8.1 % 2'019.28 163.56
+Totalbetrag CHF 2'182.84
+Zahlbar innert 30 Tagen netto.
+Bitte überweisen Sie CHF 2'182.84 bis 21.10.25 auf unser Konto CH57 3196 7133 1408 0516 6.
 Besten Dank für Ihren Auftrag.
 Gerichtsstand ist Zürich.
-e 2 a.AH i. . “Se
-omo attra i CH57 3196 7133 1408 0516 6 ae TE
-7 3196 7133 1408 0516 6 i Title Ei Weber Kunststoffe AG eric
-Weber Kunststoffe AG $ [a] i RETTE ID] Thurgauerstrasse 77 BER eh
-Thurgauerstrasse 77 À Ep Sd) re DRE. AaAl CH-8048 Zürich Re
-09 36146 92130 48372 67926 22462 po) dia Lf. 0936146 92130 48372 67926 22462 ESTR
-Fossili LE +} CES zusatzliche Informationen |
-Elsinore Sp aa = ar EF tre =, Rechnung 00120 De Ret
-; RTS By a LE Elsinore Research AG EEE
-: [a] CL Tala ı Austrasse 39 Rio —
-CHF 218284 i CHF 218284 eae
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH57 3196 7133 1408 0516 6
+Konto / Zahlbar an
+CH57 3196 7133 1408 0516 6 Weber Kunststoffe AG
+Weber Kunststoffe AG Thurgauerstrasse 77
+Thurgauerstrasse 77 CH-8048 Zürich
+CH-8048 Zürich
+Referenz
+Referenz 09 36146 92130 48372 67926 22462
+09 36146 92130 48372 67926 22462
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 00120
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 2 182.84 CHF 2 182.84
+Annahmestelle

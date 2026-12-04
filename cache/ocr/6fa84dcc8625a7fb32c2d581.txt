@@ -1,71 +1,92 @@
 --- page 1 ---
 Bugnon Sàrl Tél +41 (0)11 141 25 59
-< x E-mail info@bugnon.ch
-Chemin des Prés 117
-u g n O n 1920 Martigny Se Ione
-Suisse
+Bugnon Suisse 1920 Martigny Chemin des Prés 117 E-mailinfo@bugnon.ch Site www.bugnon.ch
 Elsinore Research AG Date de commande 2025-11-27
 Austrasse 39
 4052 Basel
 Suisse
 N° TVA client: CHE-030.006.295
 Facture
-Facture n° 2025-0060 - Date de facturation 2025-12-12
-BUG-354 Service selon prescriptions du constructeur 940.00 / forf. Fr. 940.00
-BUG-354 Service selon prescriptions du constructeur 940.00 / forf. Fr. 940.00
-BUG-354 Service selon prescriptions du constructeur 940.00 / forf. Fr. 940.00
-BUG-354 Service selon prescriptions du constructeur 940.00 / forf. Fr. 940.00
-BUG-354 Service selon prescriptions du constructeur 940.00 / forf. Fr. 940.00
-BUG-354 Service selon prescriptions du constructeur 940.00 / forf. Fr. 940.00
-BUG-176 Présentation au contrôle technique 83.50 / forf. Fr. 83.50
-BUG-176 Présentation au contrôle technique 83.50 / fort. Fr. 83.50
-BUG-176 Présentation au contrôle technique 83.50 / fort. Fr. 83.50
-BUG-176 Présentation au contrôle technique 83.50 / forf. Fr. 83.50
-BUG-176 Présentation au contrôle technique 83.50 / fort. Fr. 83.50
-BUG-176 Présentation au contrôle technique 83.50 / forf. Fr. 83.50
+Facture n° 2025-0060· Date de facturation 2025-12-12
+Référence Prestation Qté Prix unit. Montant
+BUG-354 Service selon prescriptions du constructeur 1 940.00 / forf. Fr. 940.00
+2025-11-23· Bon de livraison 7293428
+BUG-354 Service selon prescriptions du constructeur 1 940.00 / forf. Fr. 940.00
+2025-11-23· Bon de livraison 1100442
+BUG-354 Service selon prescriptions du constructeur 1 940.00/forf. Fr. 940.00
+2025-11-21· Bon de livraison 7289939
+BUG-354 Service selon prescriptions du constructeur 1 940.00/forf. Fr. 940.00
+2025-11-20·Bon de livraison 5348504
+BUG-354 Service selon prescriptions du constructeur 1 940.00/forf. Fr. 940.00
+2025-11-29·Bon de livraison 3822881
+BUG-354 Service selon prescriptions du constructeur 1 940.00/forf. Fr. 940.00
+2025-11-21·Bon de livraison 5589764
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr. 83.50
+2025-11-28·Bon de livraison 1277549
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr. 83.50
+2025-11-18· Bon de livraison 8560580
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr. 83.50
+2025-11-23· Bon de livraison 4676361
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr. 83.50
+2025-11-20·Bon de livraison 7526244
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr. 83.50
+2025-11-18· Bon de livraison 4038902
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr. 83.50
+2025-11-22·Bon de livraison 8019052
 Bugnon Sàrl Tél +41 (0)11 141 25 59 IDE: CHE-626.912.324
 Chemin des Prés 117 E-mail info@bugnon.ch
 1920 Martigny Site www.bugnon.ch
 --- page 2 ---
-BUG-956 Leasing véhicule utilitaire 560.00 / mois Fr. 1’680.00
-BUG-956 Leasing véhicule utilitaire 560.00 / mois Fr. 6’720.00
-BUG-956 Leasing véhicule utilitaire 560.00 / mois Fr. 1680.00
-BUG-607 Pneu hiver 215/65 R16 C | sl 145.00 / pc Fr. 1450.00
-BUG-607 Pneu hiver 215/65 R16 C 145.00 / pc Fr. 2900.00
-BUG-607 Pneu hiver 215/65 R16 C | 250 145.00 / pc Fr. 36’250.00
-BUG-607 Pneu hiver 215/65 R16 C 145.00 / pc Fr. 5220.00
-BUG-607 Pneu hiver 215/65 R16 C ES 145.00 / pc Fr. 580.00
-BUG-607 Pneu hiver 215/65 R16 C a 145.00 / pc Fr. 145.00
-BUG-607 Pneu hiver 215/65 R16 C 145.00 / pc Fr. 36’250.00
-Total HT 99’507.15
-TVA 8.1% sur 99’507.15 8°060.08
-Montant dü Fr. 107’567.23
+Référence Prestation Qté Prix unit. Montant
+BUG-601 Diesel 208 2.35/l Fr. 488.80
+2025-11-22· Bon de livraison 3849218
+BUG-601 Diesel 1 2.35/l Fr.2.35
+2025-11-30·Bon de livraison 5035955
+BUG-956 Leasing véhicule utilitaire 3 560.00/mois Fr. 1'680.00
+2025-11-28·Bon de livraison 5262674
+BUG-956 Leasing véhicule utilitaire 12 560.00/mois Fr. 6'720.00
+2025-11-18·Bon de livraison 6663215
+BUG-956 Leasing véhicule utilitaire 3 560.00/mois Fr. 1'680.00
+2025-11-21·Bon de livraison 2751064
+BUG-607 Pneu hiver 215/65 R16 C 10 145.00/pc Fr. 1'450.00
+2025-11-24· Bon de livraison 8732989
+BUG-607 Pneu hiver 215/65 R16 C 20 145.00/pc Fr. 2'900.00
+2025-11-28·Bon de livraison 1311105
+BUG-607 Pneu hiver 215/65 R16 C 250 145.00/pc Fr. 36'250.00
+2025-11-22·Bon de livraison 3616647
+BUG-607 Pneu hiver 215/65 R16 C 36 145.00/pc Fr. 5'220.00
+2025-11-28· Bon de livraison 9313303
+BUG-607 Pneu hiver 215/65 R16 C 4 145.00/pc Fr. 580.00
+2025-11-25· Bon de livraison 5062907
+BUG-607 Pneu hiver 215/65 R16 C 1 145.00/pc Fr. 145.00
+2025-11-26·Bon de livraison 1100531
+BUG-607 Pneu hiver 215/65 R16 C 250 145.00/pc Fr. 36'250.00
+2025-11-27·Bon de livraison 5443721
+Total HT 99'507.15
+TVA 8.1% sur 99'507.15 8'060.08
+Montant dû Fr. 107'567.23
 Échéance: 2025-12-26
 Meilleures salutations
-E ARE IMRE SE SE MA EIA
 Bugnon Sàrl Tél +41 (0)11 141 25 59 IDE: CHE-626.912.324
 Chemin des Prés 117 E-mail info@bugnon.ch
 1920 Martigny Site www.bugnon.ch
 --- page 3 ---
-Récépissé i Section paiement Compte / Payable à
-O na à ; CH73 3145 à) 4001 1663 5
-CH73 3145 2388 4001 1663 5 Gi] RE A ol son ses ri el
-Bugnon Särl X “Arr pil ME SI us Li
-Chemin des Prés 117 A ides CH pe eae 5 igny
-CH-1920 Martigny ; , .I'l_ 3 ip a Référence
-Référence i Rie ie 26 21167 73018 63396 64111 42349
-26 21167 73018 63396 64111 42349 ; ri er) El Tis
-Payabie par ; vier ni ci cgl [ls informations supplémentaires
-Elsinore Research AG eat the, nee Facture 2025-0060
-Nasa de ET E Gi Me LE Payable par
-W . Lul ok,
-
-Ceca ; ms sight a on a vet a Elsinore Research AG
-
-; 7 blo ph ui Austrasse 39
-
-i [ga - Mali CH-4052 Basel
+Récépissé Section paiement Compte / Payable à
+CH73 3145 2388 4001 1663 5
+Compte / Payable à
+CH73 3145 2388 4001 1663 5 Bugnon Sàrl
+Bugnon Sàrl Chemin des Prés 117
+Chemin des Prés 117 CH-1920 Martigny
+CH-1920 Martigny Référence
+Référence 26 21167 73018 63396 64111 42349
+26 21167 73018 63396 64111 42349
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 2025-0060
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Monnaie Montant Monnaie Montant
-CHF 107 567.23 : CHF 107 567.23
-
+CHF 107 567.23 CHF 107 567.23
 Point de dépôt

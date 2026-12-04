@@ -1,52 +1,50 @@
 --- page 1 ---
 Arnold Revision AG
-ici Oberdorfstrasse 136
-Arnold Revision ce
+Arnold Revision Oberdorfstrasse 136
+8840 Einsiedeln
 Schweiz
 Tel. 096 964 43 82
 E-Mail rechnungen@arnold-revision.ch
-W www.arnold-revision.ch
-Arnold Revision AG Oberdorfstrasse 136 - 8840 Einsiedeln = _
+Wwww.arnold-revision.ch
+Arnold Revision AG · Oberdorfstrasse 136 · 8840 Einsiedeln
 Elsinore Research AG
 z. Hd. Kreditorenbuchhaltung
 Austrasse 39
 4052 Basel
 Schweiz
 Rechnung 0023/2026
-Beleg-Nr. Rechnungsdatum Fällig am Ihre Bestellung Kontakt Periode
-0023/2026 10.03.26 20.03.26 32504/05 D. Graf 01.02.26 — 28.02.26
+Beleg-Nr.: 0023/2026; Rechnungsdatum: 10.03.26; Fällig am: 20.03.26; Ihre Bestellung: 32504/05; Kontakt: D. Graf; Periode: 01.02.26-28.02.26
 Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
 Pos. Bezeichnung Code Mng. Preis MWST Summe
 1 Lohnabrechnung pro Mitarbeitende ARN-131 12.00 28.50 / St. 8.1 % CHF 342.00
 2 Revisionshonorar eingeschränkte Revision ARN-657 1.00 13 000.00 / 8.1 % CHF 13 000.00
 Psch.
 Mehrwertsteuer
-_MWST _Netto Steuerbetrag ;
-_8.1 % 13 342.00 1ı 080.70
+MWST Netto Steuerbetrag
+8.1 % 13 342.00 1 080.70
 Total netto 13 342.00
 Steuerbetrag 1 080.70
 Total CHF 14 422.70
 Freundliche Grüsse
-eee
-Arnold Revision AG - Oberdorfstrasse 136 - 8840 Eins; pg: E-Mail rechnungen@arnold-revision.ch - W wwwarnold-revision.ch- MWST-Nr
-i e ist Einsiedeln
+Arnold Revision AG · Oberdorfstrasse 136 · 8840 Einsiedel 2.E-Mail rechnungen@arnold-revision.ch·W www.arnold-revision.ch·MWST-Nr.:
+erichtsstand ist Einsiedeln.
 --- page 2 ---
-....._..„.><............„..........................:‚.......................„.........................._................._.„.........................................................
-Empfangsschein i Zahlteil Konto / Zahlbar an
-Kanto | Zahiber an CH15 2423 1161 6218 03199
-CH15 2423 1161 6218 0319 9 | A A DÌ ii pate en
-Arnold Revision AG % Matt ‘O prs gt Q CH da ras del
-Oberdorfstrasse 136 c n° Pi Zi TUE E x iedeln
-CH-8840 Einsiedeln Port Ti peter 2 Relerens
-Referenz ; OSr af = Ar RF27 1185 1519 9628
-RF27 1185 1519 9628 : PP ute
-Zahlbar durch n o Ce Kr r i LL: Zusätzliche Informationen
-Elsinore Research AG i 35 ner HLTE ' | Rechnung 0023/2026
-sprl = a PRE ur Gel di Zahlbar durch
-
-; Er LL “| Elsinore Research AG
-: . Th =o Or Austrasse 39
-OL ra ae CH-4052 Basel
-Währung Betrag Wahrung Betrag
-CHF 14 422.70 ! CHF 14 422.70
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH15 2423 1161 6218 0319 9
+Konto / Zahlbar an
+CH15 2423 1161 6218 0319 9 Arnold Revision AG
+Arnold Revision AG Oberdorfstrasse 136
+Oberdorfstrasse 136 CH-8840 Einsiedeln
+CH-8840 Einsiedeln Referenz
+Referenz RF27 1185 1519 9628
+RF27 1185 1519 9628
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 0023/2026
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 14 422.70 CHF 14 422.70
 Annahmestelle

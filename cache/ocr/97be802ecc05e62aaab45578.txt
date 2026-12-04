@@ -3,16 +3,16 @@ Aciers Berset Sàrl
 Route de Genève 150
 1890 Saint-Maurice
 Suisse
-Tél. +41(0)18 8763315 E factures@aciers-bersetch wwwaaciers-berset.ch
+Tél. +41 (0)18 876 33 15 E factures@aciers-berset.ch www.aciers-berset.ch
 N° facture 0001/2025 Elsinore Research AG
-Échéance 18.03.2025 phone PE
-ustrasse
+Échéance 18.03.2025 Comptabilité fournisseurs
+Austrasse 39
 Bon de commande 4553700041 4052 Basel
 Votre contact K. Mercier Suisse
-Votre n° IDE:CHE-030.006.295 TVA
-Saint-Maurice, 16.02.2025
+Votre n°IDE: CHE-030.006.295 TVA
+Saint-Maurice,16.02.2025
 Facture
-Nous nous permettons de vous facturer :
+Nous nous permettons de vous facturer:
 Référence Prestation Quantité Unité Prix Montant
 AUT-379 Capteur de proximité inductif 10 pces 63.00 630.-
 AUT-107 Lecteur de codes-barres 24 pces 215.00 5160.-
@@ -24,9 +24,9 @@ TVA à 8.1% sur 10185.- 824.99
 Montant total CHF 11009.99
 Paiement à 30 jours date de facture.
 Coordonnées bancaires
-IBAN: CH16 1768 9534 4701 05601
+IBAN: CH16 1768 9534 4701 0560 1
 Réf. de paiement: RF75 5899 1363 4112
 Avec nos salutations distinguées
-Aciers Berset Sär Tél. +41 (0)18 876 3315 N° TVA: CHE-819.243.075 TVA For juridique : Saint-Maurice
-Route de Genève 150 E factures@aciers-berset.ch
+Aciers Berset Särl Tél. +41 (0)18 876 33 15 N° TVA: CHE-819.243.075 TVA Forjuridique:Saint-Maurice.
+Route de Genève 150 Efactures@aciers-berset.ch
 1890 Saint-Maurice www.aciers-berset.ch

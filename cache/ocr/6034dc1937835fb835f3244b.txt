@@ -1,34 +1,31 @@
 --- page 1 ---
 Automatisme Perret SA Téléphone 034 374 96 25
-© E admin@automatisme-perret.ch
-Rue du Nord 120 f .
-2 Site www.automatisme-perret.ch
+E admin@automatisme-perret.ch
+Rue du Nord 120
+Site www.automatisme-perret.ch
 1290 Versoix
 Suisse
-lsinore Research AG
-N° FACTURE, 0001/2024 À l'att. de la comptabilité fournisseurs
-N° DE COMMANDE  PO-689481 Austrasse 39
+Elsinore Research AG
+N°FACTURE 0001/2024 À l'att. de la comptabilité fournisseurs
+N° DE COMMANDE PO-689481 Austrasse 39
 RÉF. CLIENT 40.856 4052 Basel
 À PAYER AVANT LE 18.07.2024 Suisse
-Versoix, 18.06.2024
+Versoix,18.06.2024
 Facture
 PRIX MONTANT
-RÉF. DÉSIGNATION QTÉ. U. TVA
-UNITAIRE HT
-eee
-AUT-379 Capteur de proximité inductif 60.00 pièce(s) 63.00 A 3’780.00
-09.06.2024 - Bon de livraison 98561-1
+RÉF. DÉSIGNATION QTÉ. U. UNITAIRE TVA HT
+AUT-379 Capteur de proximité inductif 60.00 pièce(s) 63.00 A 3'780.00
+09.06.2024 · Bon de livraison 98561-1
 AUT-418 Alimentation 24 V CC, 10 A 1.00 pièce(s) 205.00 A 205.00
-10.06.2024 - Bon de livraison 72242-8
-A= TVA 8.10%
-DÉTAIL TVA TOTAL HORS TVA CHF 3’985.00
+10.06.2024· Bon de livraison 72242-8
+A=TVA 8.10%
+DÉTAIL TVA TOTAL HORS TVA CHF 3'985.00
 TVA BASE IMPOSABLE MONTANT TVA
-— — - - MONTANT TVA 322.79
-8.10% 3’985.00 322.79
-COORDONNEES BANCAIRES
-IBAN: CH8022087885399920677
+MONTANT TVA 322.79
+8.10% 3'985.00 322.79
+COORDONNÉES BANCAIRES
+IBAN:CH8022087885399920677
 RÉF. DE PAIEMENT: RF30 0951 3924 5622
 Meilleures salutations
-eee
-Automatisme Perret SA - Rue du Nord 120 - 1290 Versoix - Téléphone 034 374 96 25 - E admin@automatisme-perret.ch - Site www.automatisme-
-perret.ch - IDE: CHE-507.488.237 - For juridique : Versoix.
+Automatisme Perret SA· Rue du Nord 120 · 1290 Versoix· Téléphone 034 374 96 25 · E admin@automatisme-perret.ch · Site www.automatisme-
+perret.ch·IDE: CHE-507.488.237·Forjuridique:Versoix.

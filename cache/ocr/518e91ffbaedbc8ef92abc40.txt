@@ -1,57 +1,59 @@
 --- page 1 ---
+BF
 Baelbiet Food Service AG
 Alpenstrasse 4
 CH-4133 Pratteln
-Company UID: CHE-935134.841
+Company UID: CHE-935.134.841
 Phone +41 (0)27 563 74 67 E-mail info@baelbiet-food-service.com
 W www.baelbiet-food-service.com
-Baelbiet Food Service AG : Alpenstrasse 4 - 4133 Pratteln
+Baelbiet Food Service AG· Alpenstrasse 4· 4133 Pratteln
 Elsinore Research AG
 Attn: Accounts Payable
 Austrasse 39
 CH-4052 Basel
 Customer UID: CHE-030.006.295
 Tax Invoice 0019/2026
-Period 01.02.2026 - 28.02.2026 : Handled by T. Cretton : Dispatch note 1834656 :
-Customer no. 429006 : Invoice date 12.03.2026 : Payment due 11.05.2026
+Period 01.02.2026-28.02.2026Handled byT. Cretton·Dispatch note 1834656
+Customer no.429006·Invoice date 12.03.2026·Payment due 11.05.2026
 Please find below our invoice for the following:
-No. Service Part no. Quantity Unit Unit VAT het amount
-cost %
-1 Event service staff BAS-330 120 hr 49.50 A CHF 5'940-
-24.02.2026 : Dispatch note 1166384
-2 Event service staff BAS-330 120 hr 49.50 A CHF 5'940-
-26.02.2026 - Dispatch note 9319936
+Unit VAT
+No. Service Part no. Quantity Unit cost % Net amount
+1 Event service staff BAS-330 120 hr 49.50 A CHF 5'940.-
+24.02.2026·Dispatch note 1166384
+2 Event service staff BAS-330 120 hr 49.50 A CHF 5'940.-
+26.02.2026· Dispatch note 9319936
 3 Event service staff BAS-330 1.5 hr 49.50 A CHF 74.25
-06.03.2026 - Dispatch note 4309828
+06.03.2026· Dispatch note 4309828
 4 Gruyère cheese BAS-249 512.3 kg 24.50 B CHF 12'551.35
-04.03.2026 : Dispatch note 2484250
+04.03.2026·Dispatch note 2484250
 5 Gruyère cheese BAS-249 400 kg 24.50 B CHF 9'800.-
-01.03.2026 - Dispatch note 7519648
-6 Gruyère cheese BAS-249 48.75 kg 24.50 B CHF 1194.38
-23.02.2026 - Dispatch note 9847995
+01.03.2026· Dispatch note 7519648
+6 Gruyère cheese BAS-249 48.75 kg 24.50 B CHF 1'194.38
+23.02.2026· Dispatch note 9847995
 7 Freshly squeezed orange juice BAS-640 1'500 litres 5.10 B CHF 7'650.-
-06.03.2026 - Dispatch note 9758827
+06.03.2026· Dispatch note 9758827
 8 Croissants, pack of 50 BAS-207 150 units 38.00 B CHF 5'700.-
-23.02.2026 - Dispatch note 9931737
-9 Delivery flat fee BAS-565 1:18 20.00 B CHF 20.-
-01.03.2026 - Dispatch note 3252059
-10 Delivery flat fee BAS-565 Tots 20.00 B CHF 20.-
-02.03.2026 - Dispatch note 9545572
+23.02.2026· Dispatch note 9931737
+9 Delivery flat fee BAS-565 1 LS 20.00 B CHF 20.-
+01.03.2026· Dispatch note 3252059
+Delivery flat fee BAS-565 1 LS 20.00 B CHF 20.-
+02.03.2026· Dispatch note 9545572
 11 Delivery flat fee BAS-565 1 LS 20.00 B CHF 20.-
-27.02.2026 - Dispatch note 6661327
+27.02.2026· Dispatch note 6661327
 --- page 2 ---
-No. Service Part no. Quantity Unit us a Net amount
+Unit VAT
+No. Service Part no. Quantity Unit Net amount
+cost %
 12 Sandwich platter, 20 pieces BAS-293 8 units 62.50 B CHF 500.-
-03.03.2026 - Dispatch note 8780867
-13 Sandwich platter, 20 pieces BAS-293 200 units 62.50 B CHF 12'500.-
-02.03.2026 - Dispatch note 9384062
-14 Sandwich platter, 20 pieces BAS-293 250 units 62.50 B CHF 15'625-
-26.02.2026 : Dispatch note 7200071
-A= VAT 810% B = VAT 2.60%
+03.03.2026· Dispatch note 8780867
+13 Sandwich platter, 20 pieces BAS-293 200 units 62.50 B  CHF 12'500.-
+02.03.2026· Dispatch note 9384062
+14 Sandwich platter, 20 pieces BAS-293 250 units 62.50 B CHF 15'625.-
+26.02.2026·Dispatch note 7200071
+A = VAT 8.10% B = VAT 2.60%
 Net amount 77'534.98
 Plus VAT 8.10% on 11'954.25 968.29
-Plus VAT 2.60% on 65'580.73 170510
-mt
+Plus VAT 2.60% on 65'580.73 1'705.10
 Invoice total CHF 80'208.37
 Banking
 IBAN: CH8318774663193889669

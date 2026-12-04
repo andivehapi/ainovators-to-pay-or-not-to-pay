@@ -1,8 +1,8 @@
 --- page 1 ---
 Page 1/2
-Telephone 070 797 25 59
-Kunz Waste Management GmbH E-mail billing@kunz-waste-management.ch
-Sagereistrasse 16 W www.kunz-waste-management.ch
+Kunz Waste Management GmbH Telephone 070 797 25 59
+E-mail billing@kunz-waste-management.ch
+KW Sägereistrasse 16 W www.kunz-waste-management.ch
 4900 Langenthal
 Switzerland
 Date of supply 07.02.2026 Elsinore Research AG
@@ -13,43 +13,37 @@ Invoice 0002/2026
 Date of issue 18.02.2026
 Due date 04.04.2026
 We are pleased to invoice you for the following:
-Service Quantity UoM Unit cost VAT rate | Total
-Window cleaning 4'h 63.50 8.1 %| 254.-
-KUN-743 | | | | |
-10 m* container rental 1 | months 140.00 8.1 %| 140.-
-KUN-842 | | | | |
-26.01.2026 - Delivery no. LS-817615
-10 m* container rental 1 | months 140.00 8:1:%1 140
-KUN-842 | | |
-07.02.2026 - Delivery no. LS-556630
+Service Quantity UoM Unit cost VAT rate Total
+Window cleaning 4 h 63.50 8.1 % 254.-
+KUN-743
+10 m³ container rental 1 months 140.00 8.1 % 140.-
+KUN-842
+26.01.2026 · Delivery no. LS-817615
+10 m³ container rental 1 months 140.00 8.1 % 140.-
+KUN-842
+07.02.2026· Delivery no. LS-556630
 Subtotal 534.- Fr.
-VAT at 8.1 % on 534. 43.25
-Invoice total 5I7:.25- Er.
-Kunz Waste Management GmbH - Sagereistrasse 18 4900 Langenthal Telephone 070 797 25 59 - E-mail biling Ricci apri ch w Gavi se ai à: :
-Company UID: CHE-044.574.950 MWST - Place of jurisdiction: Langenthal.
+VAT at 8.1 % on 534.- 43.25
+Invoice total 577.25 Fr.
+Kunz Waste Management GmbH·Sägereistrasse 16-4900 Langenthal-Telephone 070 797 25 59·E-mail billing@kunz-waste-management.ch·W www.kunz-waste-management.ch
+Company UID: CHE-044.574.950 MWST·Place of jurisdiction: Langenthal.
 --- page 2 ---
-Receipt i Payment part Account / Payable to
-
-: CH19 3161 6229 6881 3856 2
-Account / Payable to H
-CH19 3161 6229 6881 3856 2 3 E - " 1 244 O] Ponti eo GmbH
-Kunz Waste Management GmbH V Uta reg a ELLE :
-Sägereistrasse 16 x Sari F dar CH-4900 Langenthal
-CH-4900 Langenthal A Thi he, es pr mr RPM
-Reference : ELA Prà 7 ' 96 14078 40194 00839 91657 25144
-96 14078 40194 00839 91657 25144 : td ] ri “ *,
-Payable by ; hg i . PE al Additional information
-Elsinore Research AG ; cot di =“ = Ha: pai al Invoice 0002/2026
-Austrasse 39 dn go: CA + En Nas:
-
-5 : CE 7 a Da
-
-stai i LE se LT È a a Elsinore Research AG
-
-; Ta “20 aio Austrasse 39
-
-; [a]: pri < È pat ES CH-4052 Basel
+Receipt Payment part Account / Payable to
+CH19 3161 6229 6881 3856 2
+Account / Payable to
+CH19 3161 6229 6881 3856 2 Kunz Waste Management GmbH
+Kunz Waste Management GmbH Sägereistrasse 16
+Sägereistrasse 16 CH-4900 Langenthal
+CH-4900 Langenthal Reference
+Reference 96 14078 40194 00839 91657 25144
+96 14078 40194 00839 91657 25144
+Payable by Additional information
+Elsinore Research AG Invoice 0002/2026
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 577.25 i CHF 577.25
-
-Acceptance point ;
+CHF 577.25 CHF 577.25
+Acceptance point

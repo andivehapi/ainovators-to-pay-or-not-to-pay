@@ -1,14 +1,29 @@
 --- page 1 ---
-I fie Ruchet Precision Sarl
-146 Elsinore Research AG
-11.03.2026 ( OD \ unts Payable
+Page 1 of 2
+T 087 885 64 96
+Ruchet Precision Sàrl E invoices@ruchet-precision.com
+Rue du Simplon 86 Wwww.ruchet-precision.com
+2016 Cortaillod
+Switzerland
+Client ID90462 Elsinore Research AG
+Billing period 01.03.2026 - 31.03.2026 Accounts Payable
+Austrasse 39
+Handled by R. Barras 4052 Basel
+Order date 17.04.2026 Switzerland
+Issue date 24.04.2026
+Invoice no. 0018/2026
 Tax Invoice 0018/2026
-Item tina a Unit Price Tax Amount
-code y CHF rate CHF
-RUC-229 ID measurement report 100 LS 270.00 A 270
-k 89 ; er coating RAL X 1 200.00 | 18.50 A 46 200.
-otal excl. VA 46 470. "MI
-N 64.0 Tax rate Base Tax
-8.10% 46470 176407 |
-L sets mn de |
+We are pleased to invoice you for the following:
+Item Item Qty. Unit Price Tax Amount
+code CHF rate CHF
+RUC-229 3D measurement report 1.00 LS 270.00 A 270.-
+RUC-891 Powder coating RAL 7035 1200.00 m² 38.50 A 46 200.-
+A = VAT 8.10%
+Total excl. VAT 46 470.- VAT breakdown
+Tax 3 764.07 Tax rate Base Tax
+8.10% 46470.- 3764.07
 Balance due CHF 50 234.07
+Due date:23.06.2026
+Ruchet Precision Sàrl T 087 885 64 96 Company UID: CHE-261535.751 Place of jurisdiction: Cortaillod.
+Rue du Simplon 86 Einvoices@ruchet-precision.com
+2016 Cortaillod Wwww.ruchet-precision.com

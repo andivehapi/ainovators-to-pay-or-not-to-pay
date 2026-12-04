@@ -1,44 +1,49 @@
 --- page 1 ---
-Pagina 1di 1
+Pagina 1 di 1
 Assicurazione Verbano SA
-® Assicurazione Verbano Via Generale Guisan 71
+Assicurazione Verbano Via Generale Guisan 71
 6616 Losone
 Svizzera
 Telefono +41 93 708 42 01
 E-mail contabilita@assicurazione-verbano.com
 W www.assicurazione-verbano.com
 Num. fattura 2026-0005 Elsinore Research AG
-Ordine del 19.01.2026 Pr sr a
-ase
+Ordine del 19.01.2026 Austrasse 39
+4052 Basel
 Data fattura 27.02.2026 Svizzera
 Data di scadenza 19.03.2026 Vs. IDI: CHE-030.006.295
 Fattura
 Spettabile Ditta,
-Pos. Articolo Descrizione articolo ata UM. Pr Aliquota POO
-fo ae SNA cs Fam AE N SA E SE TR RE En D a
+Pos. Articolo Descrizione articolo Qtà U.M. Prezzo Aliquota Importo
+un. Fr. Fr.
 1 ASS-522 Premio responsabilità civile aziendale 1.00 forfait 990.00 A 990.00
+A=IVA0%
 Totale escl. IVA 990.00
 IVA al 0% su 990.00 0.00
 Totale IVA incl. 9'900.00 Fr.
 Termine di pagamento: 20 giorni netti
 Ringraziando per la fiducia, porgiamo distinti saluti.
-Assicurazione Verbano SA - Via Generale Guisan 71 - 6616 Losone : Telefono +41 93 708 42 01 - E-mail contabilita@assicurazione
-verbano.com - W www.assicurazione-verbano.com : N. IVA: CHE-695.653.623
-Ricevuta i Sezione pagamento Conto / Pagabile a
-: CHO07 2362 5385 6827 6026 3
-Conto / Pagabile a H
-CHO7 2362 5385 6827 6026 3 i ID ey LE A ol Assicurazione Verbano SA
-Assicurazione Verbano SA $ AT i] Pra: x Via Generale Guisan 71
-Via Generale Guisan 71 : PHI hay Qu a CH-6616 Losone
-CH-6616 Losone .35 ha ps REA rien
-Riferimento ; H E H RF51 9093 6106 8596
-RF51 9093 6106 8596 ; ate x ETAT
-Pagabile da i a LEA CA . - à Informazioni supplementari
-Elsinore Research AG ; Ha pi Les ST Fattura 2026-0005
-agenzia tect ts CA Eri] Pagabie da
-CH-4052 Basel : Lx na Air
-i rl: 4 Fa AL Elsinore Research AG
-; ae Leg = o ‘ni, 0 Austrasse 39
-i ithe AAR Chi 1052 Basel
-Valuta importo i Valuta Importo
-CHF 9900.00 ; CHF 9900.00
+Assicurazione Verbano SA· Via Generale Guisan 71· 6616 Losone·Telefono +41 93 708 42 01· E-mail contabilita@assicurazione-
+verbano.com·W www.assicurazione-verbano.com·N.IVA:CHE-695.653.623
+Ricevuta Sezione pagamento Conto / Pagabile a
+CH07 2362 5385 6827 6026 3
+Conto / Pagabile a Assicurazione Verbano SA
+CH07 2362 5385 6827 6026 3
+Via Generale Guisan 71
+Assicurazione Verbano SA
+CH-6616 Losone
+Via Generale Guisan 71
+CH-6616 Losone Riferimento
+Riferimento RF51 9093 6106 8596
+RF51 9093 6106 8596
+Informazioni supplementari
+Pagabile da
+Elsinore Research AG Fattura 2026-0005
+Austrasse 39
+Pagabile da
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Valuta Importo Valuta Importo
+CHF 9 900.00 CHF 9 900.00
+Punto di accettazione

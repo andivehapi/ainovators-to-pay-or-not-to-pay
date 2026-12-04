@@ -1,44 +1,68 @@
 --- page 1 ---
 Comunicazioni Bianhi S.n.c.
-alt Comunicazioni Bianhi a dé a i
+Comunicazioni Bianhi Via delle Industrie, 81
 1-60121 Ancona
-T062 6540884 Email contabilita@comunicazioni-bianhi.ch Web wwwcomunicazioni-bianhi.ch
-n eee eee eee
-omunicazioni Bianhi S.nc. - Via delle industrie, 81 60121 Ancona
+T 062 654 08 84Email contabilita@comunicazioni-bianhi.chWeb www.comunicazioni-bianhi.ch
+Comunicazioni Bianhi S.n.c.-Via delle Industrie, 81- 60121 Ancona
 NUMERO FATTURA 0060/2025
-Isinore Research AG
-
-DATA ORDINE 10.09.2025 strasse 39
-
-BOLLA N. LS-754341 H-4052 Basel
-
-VOSTRO REFERENTE  E.Pellandini
-
+Elsinore Research AG
+DATA ORDINE 10.09.2025 Austrasse 39
+BOLLA N. LS-754341 CH-4052 Basel
+VOSTRO REFERENTE E. Pellandini
 DATA DI SCADENZA 30.10.2025
-
 Ancona, 30.09.2025
 Fattura
 Gentili Signori,
 Con la presente vi addebitiamo quanto segue:
-PREZZO
-DESCRIZIONE ARTICOLO
-UN.
-——@—@—@—@1111111111.—11<<m_6w#111 A ———____—______—_—_——_—_—.É—_—_—m—____É___—_—_—_—_—_____t@m
-Comunicazioni Bianhi S.n.c. - Via delle Industrie, 81 - 60121 Ancona - T 062 654 08 84 - Email contabilita@comunicazioni-bianhi.ch - Web
-www.comunicazioni-bianhi.ch - IVA: CHE-426.548.951 IVA - Foro competente: Lugano.
+PREZZO %
+N. DESCRIZIONE ARTICOLO CODICE QUANTITÀ UM UN. IVA IMPONIBILE
+1 Costi di roaming UE COM-870 1 forf. 9.60 8.10% 9.60
+13.09.2025 · Bolla n. LS-446843
+2 Telefonia fissa SIP trunk COM-301 12 mesi 61.00 8.10% 732.-
+13.09.2025 · Bolla n. LS-569217
+3 Telefonia fissa SIP trunk COM-301 1 mesi 61.00 8.10% 61.-
+08.09.2025 · Bolla n. LS-543720
+4 Telefonia fissa SIP trunk COM-301 1 mesi 61.00 8.10% 61.-
+19.09.2025 · Bolla n. LS-745050
+5 Telefonia fissa SIP trunk COM-301 3 mesi 61.00 8.10% 183.-
+18.09.2025 · Bolla n. LS-479397
+6 Telefonia fissa SIP trunk COM-301 1 mesi 61.00 8.10% 61.-
+15.09.2025 ·Bolla n. LS-939569
+7 Telefonia fissa SIP trunk COM-301 1 mesi 61.00 8.10% 61.-
+14.09.2025 · Bolla n. LS-595014
+8 Telefonia fissa SIP trunk COM-301 1 mesi 61.00 8.10% 61.-
+Comunicazioni Bianhi S.n.c.-Via delle Industrie, 81· 60121 Ancona ·T 062 654 08 84 · Email contabilita@comunicazioni-bianhi.ch · Web
+www.comunicazioni-bianhi.ch-IVA: CHE-426.548.951 IVA·Foro competente: Lugano.
 --- page 2 ---
-git Nee he TOTALE NETTO EUR 3'629.60
-%IVA BASE IMPONIBILE IMPORTO IVA
-- —— —— — IMPORTO IVA 294.-
-8.10% 3629.60 294-
+N. DESCRIZIONE ARTICOLO CODICE QUANTITÀ UM PREZZO % IMPONIBILE
+UN. IVA
+07.09.2025 · Bolla n. LS-787475
+9 Internet in fibra ottica 10 Gbit/s COM-864 6 mesi 100.00 8.10% 600.-
+12.09.2025 · Bolla n. LS-266162
+10 Internet in fibra ottica 10 Gbit/s COM-864 6 mesi 100.00 8.10% 600.-
+17.09.2025 · Bolla n. LS-580344
+11 Internet in fibra ottica 10 Gbit/s COM-864 1 mesi 100.00 8.10% 100.-
+12.09.2025 · Bolla n. LS-214617
+12 Internet in fibra ottica 10 Gbit/s COM-864 3 mesi 100.00 8.10% 300.-
+14.09.2025 · Bolla n. LS-247392
+13 Internet in fibra ottica 10 Gbit/s COM-864 1 mesi 100.00 8.10% 100.-
+15.09.2025 · Bolla n. LS-404975
+14 Internet in fibra ottica 10 Gbit/s COM-864 3 mesi 100.00 8.10% 300.-
+09.09.2025 · Bolla n. LS-138490
+15 Internet in fibra ottica 10 Gbit/s COM-864 1 mesi 100.00 8.10% 100.-
+12.09.2025 · Bolla n. LS-682807
+16 Internet in fibra ottica 10 Gbit/s COM-864 3 mesi 100.00 8.10% 300.-
+14.09.2025 - Bolla n. LS-494140
+DETTAGLIO IVA
+TOTALE NETTO EUR 3'629.60
+% IVA BASE IMPONIBILE IMPORTO IVA
+IMPORTO IVA 294.-
+8.10% 3'629.60 294.-
 TOTALE DA PAGARE EUR 3'923.60
 Pagabile entro 30 giorni netto.
 COORDINATE BANCARIE
-IBAN: CH6715011323503553132
+IBAN:CH6715011323503553132
 RIFERIMENTO DI PAGAMENTO: RF74 0888 3449 0240
-DR mine [a]
-[DE À rrr
 Cordiali saluti
-i n
-Comunicazioni Bianhi S.n.c. - Via delle Industrie, 81 - 60121 Ancona - T 062 654 08 84 - Email contabilita@comunicazioni-bianhi.ch - Web
-www.comunicazioni-bianhi.ch - IVA: CHE-426,548.951 IVA - Foro competente: Lugano.
+Comunicazioni Bianhi S.n.c.·Via delle Industrie, 81· 60121 Ancona ·T 062 654 08 84· Email contabilita@comunicazioni-bianhi.ch· Web
+www.comunicazioni-bianhi.ch-IVA: CHE-426.548.951 IVA·Foro competente: Lugano.

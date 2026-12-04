@@ -1,5 +1,9 @@
 --- page 1 ---
-Morand & Rochat Särl “pe inane Te
+Phone +41 94 323 28 67
+Morand & Rochat Sàrl E invoices@morand-rochat.ch
+Avenue du Collège 135 www.morand-rochat.ch
+3960 Sierre
+Switzerland
 Elsinore Research AG
 Accounts Payable
 Austrasse 39
@@ -7,48 +11,65 @@ Austrasse 39
 Switzerland
 Sierre, 14.06.2025
 Invoice
-Delivery date Dispatch note Account manager Invoice # Pay by
-11.06.2025 87885-7 T. Pasche 00022 14.07.2025
-TT, ___——_————@——_———€_€e_————————rrrrrrT LL
-# Part no Service Qty CHE VAI CHF
+Delivery date: 11.06.2025; Dispatch note: 87885-7; Account manager: T. Pasche; Invoice #: 00022; Pay by: 14.07.2025
+# Part no. Service Qty CHF Rate VAT Amount CHF
 1 MOR-285 Grid usage 8'420 0.078/ 8.1% 656.76
 kWh
-2 MOR-885 Green electricity guarantee of origin 87'500 0.0175/ 81% 1'531.25
+2 MOR-885 Green electricity guarantee of origin 87'500 0.0175 / 8.1% 1'531.25
 kWh
+31.05.2025-Dispatch note43802-4
 3 MOR-885 Green electricity guarantee of origin 5'600 0.0175/ 8.1% 98.00
 kWh
+11.06.2025·Dispatch note 78025-6
 4 MOR-885 Green electricity guarantee of origin 3'250 0.0175/ 8.1% 56.88
 kWh
-5 MOR-235 District heating 187760 0.095/ 81% 1'782.20
+31.05.2025· Dispatch note 98493-2
+5 MOR-235 District heating 18'760 0.095/ 8.1% 1'782.20
 kWh
-6 MOR-235 District heating 112400 0.095/ 81% 10'678.00
+11.06.2025·Dispatch note 89523-0
+6 MOR-235 District heating 112'400 0.095/ 8.1% 10'678.00
 kWh
-7 MOR-235 District heating 37250 0.095/ 8.1% 308.75
+11.06.2025 - Dispatch note 40076-5
+7 MOR-235 District heating 3'250 0.095/ 8.1% 308.75
 kWh
+06.06.2025-Dispatchnote 11144-7
+Morand & Rochat Sarl Phone +41 94 323 28 67 Company UID: CHE-685.994.241 Place of jurisdiction: Sierre.
+Avenue du Collège 135 Einvoices@morand-rochat.ch
+3960 Sierre www.morand-rochat.ch
 --- page 2 ---
+Rate Amount
+Part no. Service Qty CHF VAT CHF
 8 MOR-235 District heating 36'800 0.095/ 8.1% 3'496.00
 kWh
-9 MOR-453 Drinking water 12 2.35/ 26% 28.20
-uf
+10.06.2025·Dispatch note 88871-5
+9 MOR-453 Drinking water 12 2.35 / 2.6% 28.20
+m³
 Total before VAT 18'636.04
 VAT at 8.1% on 18'607.84 1'507.24
 VAT at 2.6% on 28.20 0.73
-ee SS ——
 Amount due CHF 20'144.01
 Payment terms: 30 days net
 Kindly remit CHF 20'144.01 to CH95 3005 9625 7620 3274 2 by 14.07.2025.
 Thank you for your business.
-Receipt Payment part Account | Payable to
-Account | Payable : CH95 3005 9625 7620 3274 2
-cnosalooseszzmzoszuz î «Tara Morand & Rochat Sari
-Morand & Rochat Sart i is Patt Avenue du Collège 135
-Avenue du Collège 135 , _:j""l.* r ALE à CH-3960 Sierre
-Reterence ı eo 4 DS GET 4984788 13692 04753 77934 03977
-49 84788 13692 04753 77934 03977 i LC Er: LL
-Payable by Oras + | 6540 Additional information
-Elsinore Research AG : -__ F7 re invoice 00022
-Austrasse 39 ; 7 +" Ae ®
-CH-4052 Basel ; don ra, ae ak w la
-; DErı Tahoe Austrasse 39
-} ."'v- S eu CH-4052 Basel
-CHF 2014401 i CHF 2014401
+Morand & Rochat Sarl Phone +41 94 323 28 67 Company UID: CHE-685.994.241 Place of jurisdiction: Sierre.
+Avenue du Collège 135 E invoices@morand-rochat.ch
+3960 Sierre www.morand-rochat.ch
+Receipt Payment part Account / Payable to
+CH95 3005 9625 7620 3274 2
+Account / Payable to Morand & Rochat Sàrl
+CH95 3005 9625 7620 3274 2 Avenue du Collège 135
+Morand & Rochat Sàrl CH-3960 Sierre
+Avenue du Collège 135
+CH-3960 Sierre Reference
+Reference 49 84788 13692 04753 77934 03977
+49 84788 13692 04753 77934 03977
+Additional information
+Payable by Invoice 00022
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 20 144.01 CHF 20 144.01
+Acceptance point

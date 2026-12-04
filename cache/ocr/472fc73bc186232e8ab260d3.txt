@@ -1,30 +1,71 @@
 --- page 1 ---
+Page 1 sur 2
 Auttomatisme Perret SA
-Elsinore Research AG N MMAN 6€ 18
+Rue du Nord 120
+1290 Versoix
+Suisse
+Tél 071 o07 52 76 E-mail info@auttomatisme-perret.chSite www.auttomatisme-perret.ch
+Elsinore Research AG BON DE COMMANDE667718
+A l'att. de la comptabilité fournisseurs
+Austrasse 39
+4052 Basel
+Suisse
 Facture
-CODE TOTAL
-LIGNE LIBELLÉ QUANTITÉ PRIX UNIT.
-ARTICLE LIGNE
-TAUX TVA BASE HT TVA
+DATE DE FACTURATION N°FACTURE
+19.07.24 0002/2024
+LIGNE CODE LIBELLÉ QUANTITÉ PRIX UNIT. TOTAL LIGNE
+ARTICLE
+1 AUT-541 Commutateur réseau 24 ports 10 545.00/pce Fr. 5'450.00
+30.06.24 - Bon de livraison DN 534484
+2 AUT-379 Capteur de proximité inductif 63.00/pce Fr.756.00
+28.06.24 - Bon de livraison DN 700462
+3 AUT-418 Alimentation 24 V CC, 10 A 50 205.00 /pce Fr.10'250.00
+07.07.24 - Bon de livraison DN 275812
+4 AUT-325 Servomoteur 1.5 kW 30 1'050.00 / Fr. 31'500.00
+pce
+04.07.24 - Bon de livraison DN 555424
+5 AUT-904 Cable réseau Cat. 6A 12 145/m Fr.17.40
+25.06.24 - Bon de livraison DN 497860
+6 AUT-107 Lecteur de codes-barres 60 215.00/pce Fr. 12'900.00
+28.06.24 - Bon de livraison DN 544925
+7 AUT-703 Écran tactile 10 pouces 1 965.00/pce Fr. 965.00
+25.06.24 · Bon de livraison DN 852508
+DÉTAILTVA
+TAUXTVA BASEHT TVA
+8.1% 61'838.40 5'008.g1
+Auttomatisme Perret SA TeL. 071 007 52 76 N° TVA: CHE-313-358.926 TVA For juridique: Genève.
+Rue du Nord 120 E-mail info@auttomatisme-perret.ch
+1290 Versoix Site www.auttomatisme-perret.ch
 --- page 2 ---
-“Si <<
-TOTAL À PAYER Pr. 66’847.31
->< °
-Sec pare Compte | Payable à
-Riodpios® _ —. CH14 3159 0351 5426 8944 5
-Compte | Payabie à m dea Autiomatisme Perret SA
-CH14 3159 0351 5426 8944 5 ID) hac Vo w È [] ue du Nord 121
-Auttomatisme Perret SA X bar Li i» oa 2°45 NET CH-1290 Versoix
-Rue du Nord 120 4 A] na MINS 2 nt oh De
-290 x „ IS #1 nes
-ere a Tu È A «5 63897 67527 10985 14925 31345
-5 63897 67527 10985 14925 31345 > .f.:_ Lg
-ras Tr 7 A ee Facture 0002/202
-Elsinore Research AG ty) { rate „|
-Austrasse 39 - ag ce À sh cai Payable par
-CH-4052 Basel LES, Su TE Elsinore Research AG
-ae dirs wee cris  Austasse 39
-ID) + va 4 re > + CH-4052 Basel
-Monnaæ Montani Monnæe Montant
-CHF 66 847.31 CHF 6684731
-Pont de depot
+Page 2 sur 2
+TOTALHT
+61'838.40
+TVA
+5'008.91
+TOTALÀPAYER
+Fr.66'847.31
+Délai de paiement : 30 jours.
+DATE D'ÉCHÉANCE: 18.08.24
+Meilleures salutations
+Auttomatisme Perret SA TiL. 071 007 52 76 N* TVA: CHE-313-358.926 TVA For juridique : Genive.
+Rue du Nord 120 E-mail info@auttomatisme-perret.ch
+1290 Versoix Site www.auttomatisme-perret.ch
+Récépissé Section paiement Compte / Payable à
+CH14 3159 0351 5426 8944 5
+Compte / Payable à Auttomatisme Perret SA
+CH14 3159 0351 5426 8944 5 Rue du Nord 120
+Auttomatisme Perret SA X CH-1290 Versoix
+Rue du Nord 120
+CH-1290 Versoix Référence
+Référence 55 63897 67527 10985 14925 31345
+55 63897 67527 10985 14925 31345
+Informations supplémentaires
+Payable par Facture 0002/2024
+Elsinore Research AG
+Austrasse 39 Payable par
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+CHF 66 847.31 CHF 66 847.31
+Point de dépôt

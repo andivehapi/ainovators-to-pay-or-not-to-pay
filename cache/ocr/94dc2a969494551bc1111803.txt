@@ -1,79 +1,115 @@
 --- page 1 ---
-Bugnon Sarl DA
-Chemin des Prés 117 GR
-1920 Martigny
-Sursse
+Bugnon Sàrl Tél +41 (0)11 141 25 59
+E-mailinfo@bugnon.ch
+Bugnon Suisse 1920 Martigny Chemin des Prés 117 Site www.bugnon.ch
 Elsinore Research AG Date de commande 2026-04-25
 Austrasse 39
 4052 Basel
 Suisse
 N° TVA client: CHE-030.006.295
 Facture
-Facture n° 2026-0022 - Date de facturation 2026-05-21
+Facture n° 2026-0022 · Date de facturation 2026-05-21
 Référence Prestation Qté Prix unit. Montant
-BUG-607 Pneu hiver 215/65 R16 C 2 145.00 / pc Fr. 290.00
-BUG-607 Pneu hiver 215/65 R16 C 250 145.00 / pc Fr. 36°250.00
-BUG-607 Pneu hiver 215/65 R16 C 50 145.00 / pc Fr. 7°250.00
-BUG-607 Pneu hiver 215/65 R16 C 50 145.00 / pc Fr. 7°250.00
-BUG-607 Pneu hiver 215/65 R16 C i 145.00 / pc Fr. 145.00
-BUG-607 Pneu hiver 215/65 R16 C 200 145.00 / pc Fr. 29'000.00
-BUG-607 Pneu hiver 215/65 R16 C 10 145.00 / pc Fr. 1°450.00
-BUG-607 Pneu hiver 215/65 R16 C 20 145.00 / pc Fr. 2°900.00
-BUG-176 Présentation au contrôle technique 1 83.50 / fort Fr. 83.50
-BUG-176 Presentation au contröle technique 1 83.50 / fort Fr. 83.50
-BUG-200 Changement et stockage des pneus 1 185.00 / fort Fr. 185.00
-BUG-200 Changement et stockage des pneus i 185.00 / fort Fr. 185.00
-la 26 14 & + . » + =
-Bug Sa ét «4 ' 10€
+BUG-607 Pneu hiver 215/65 R16 C 2 145.00/pc Fr.290.00
+2026-05-08 - Bon de livraison 9186913
+BUG-607 Pneu hiver 215/65 R16 C 250 145.00/pc Fr. 36'250.00
+2026-05-08 - Bon de livraison 9058221
+BUG-607 Pneu hiver 215/65 R16 C 50 145.00/pc Fr. 7'250.00
+2026-05-11 - Bon de livraison 7391579
+BUG-607 Pneu hiver 215/65 R16 C 50 145.00/pc Fr. 7'250.00
+2026-05-10 -Bon de livraison 9958484
+BUG-607 Pneu hiver 215/65 R16 C 1 145.00/pc Fr. 145.00
+2026-05-07 - Bon de livraison 2798098
+BUG-607 Pneu hiver 215/65 R16 C 200 145.00/pc Fr. 29'000.00
+2026-05-12 - Bon de livraison 2343197
+BUG-607 Pneu hiver 215/65 R16 C 10 145.00/pc Fr. 1'450.00
+2026-05-07 - Bon de livraison 6279890
+BUG-607 Pneu hiver 215/65 R16 C 20 145.00/pc Fr. 2'900.00
+2026-05-13- Bon de livraison 3964998
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr.83.50
+2026-05-15-Bon de livraison 2683438
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr.83.50
+2026-05-05 - Bon de livraison 7071928
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2026-05-03 · Bon de livraison 2668422
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr.185.00
+2026-05-14 - Bon de livraison 1497630
+Bugnon Sarl Tél +41 (0)11 141 25 59 IDE:CHE-626.912.325
+Chemin des Prés 117 E-mail info@bugnon.ch
+1920 Martigny Site www.bugnon.ch
 --- page 2 ---
-| BUG-200 | Changement et stockage des pneus 1 185.00 / fort | Fr. 185.00
-| BUG-200 | Changement et stockage des pneus | 1 | 185.00 / fort | Fr. 185.00 |
-BUG-200 | Changement et stockage des pneus 1 185.00 / fort. Fr 18500 |
-BUG-200 Changement et stockage des pneus 1 185.00 / fort Fr. 185.00
-BUG-200 | Changement et stockage des pneus i 185.00 / fort Fr. 185.00
-BUG-200 Changement et stockage des pneus 1 | 185.00 / fort. Fr. 185.00
-BUG-750 Huile moteur 5W-30 25 16.50/1 Fr. 412.50
-BUG-750 Huile moteur SW 30 60 16.50/1 Fr. 990.00
-BUG-750 Huile moteur SW 30 20 | 16.50/1 Fr. 330.00
-BUG-750 Huile moteur 5W-30 30 16.50 /1 Fr. 495.00
-BUG-750 Huile moteur SW-30 20 16.50/1 Fr. 330.00 |
-BUG-750 Huile moteur SW-30 1000 16.50 /1 | Fr. 16°500.00 |
-BUG-750 Huile moteur SW 30 200 16.50/1 Fr. 3°300.00
-BUG-750 Huile moteur SW 30 20 16.50/1 Fr. 330.00
-BUG-371 Main-d'œuvre mécanicien 25 120.00 / hrs Fr. 300.00
-BUG-371 Main-d'œuvre mécanicien 3 120.00 / hrs Fr. 360.00
-BUG-371 Main-d'œuvre Mecank en 3 120.00 / hrs Fr. 360.00
-BUG-371 Main-d'œuvre mecanic en 1 120.00 / hrs Fr. 120.00
-BUG-371 Main-d'œuvre mécanicien 25 120.00 / hrs Fr. 300.00
-BUG-371 Main-d'œuvre mécanicien 32 120.00 / hrs Fr. 3'840.00
-10€
+Référence Prestation Qté Prix unit. Montant
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2026-05-10-Bon de livraison 7166679
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2026-05-05 - Bon de livraison 9445381
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2026-05-05 - Bon de livraison 3803968
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2026-05-06 - Bon de livraison 8584349
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2026-05-15 - Bon de livraison 9982686
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2026-05-07 - Bon de livraison 1483526
+BUG-750 Huile moteur 5W-30 25 16.50/l Fr. 412.50
+2026-05-08 - Bon de livraison 9630030
+BUG-750 Huile moteur 5W-30 60 16.50/l Fr.990.00
+2026-05-14 - Bon de livraison 8483829
+BUG-750 Huile moteur 5W-30 20 16.50/l Fr. 330.00
+2026-05-13 -Bon de livraison 1851153
+BUG-750 Huile moteur 5W-30 30 16.50/l Fr. 495.00
+2026-05-15 - Bon de livraison 9566622
+BUG-750 Huile moteur 5W-30 20 16.50/l Fr. 330.00
+2026-05-11 - Bon de livraison 5472296
+BUG-750 Huile moteur 5W-30 1'000 16.50/l Fr. 16'500.00
+2026-05-12 - Bon de livraison 5797212
+BUG-750 Huile moteur 5W-30 200 16.50/l Fr. 3'300.00
+2026-05-06 - Bon de livraison 8284635
+BUG-750 Huile moteur 5W-30 20 16.50/l Fr. 330.00
+2026-05-15 - Bon de livraison 9902246
+BUG-371 Main-d'cœuvre mécanicien 2.5 120.00/hrs Fr. 300.00
+2026-05-05 - Bon de livraison 4689366
+BUG-371 Main-d'cœuvre mécanicien 3 120.00/hrs Fr. 360.00
+2026-05-09 - Bon de livraison 2340390
+BUG-371 Main-d'ceuvre mécanicien 3 120.00/hrs Fr. 360.00
+2026-05-08 - Bon de livraison 6234011
+BUG-371 Main-d'œuvre mécanicien 1 120.00/hrs Fr. 120.00
+2026-05-14 - Bon de livraison 9795903
+BUG-371 Main-d'ceuvre mécanicien 2.5 120.00/hrs Fr. 300.00
+2026-05-03 - Bon de livraison 3133462
+BUG-371 Main-d'cœuvre mécanicien 32 120.00/hrs Fr. 3'840.00
+2026-05-03 - Bon de livraison 3622500
+Bugnon Sårl Tél +41 (0)11 141 25 59 IDE:CHE-626.912.325
+Chemin des Prés 117 E-mail info@bugnon.ch
+1920 Martigny Site www.bugnon.ch
 --- page 3 ---
 Référence Prestation Qté Prix unit. Montant
-BUG-371 Main-d'œuvre mécanicien 24 120.00 / hrs Fr. 2’880.00
-Total HT 117°029.50
-TVA 8.1% sur 117°029.50 9°479.39
-—. ?tl<222({
-Montant dü Fr. 126”508.89
+BUG-371 Main-d'ceuvre mécanicien 24 120.00/hrs Fr. 2'880.00
+2026-05-03- Bon de livraison 7468592
+Total HT 117'029.50
+TVA 8.1% sur 117'029.50 9'479.39
+Montant dû Fr.126'508.89
 Échéance: 2026-06-04
 Meilleures salutations
-” ‘ IDE: CHE-626.912
-Récépissé Section paiement Compte | Payable à
+Bugnon Sarl Tél +41 (0)11 141 25 59 IDE: CHE-626.912.325
+Chemin des Prés 117 E-mail info@bugnon.ch
+1920 Martigny Site www.bugnon.ch
+Récépissé Section paiement Compte / Payable à
 CH73 3145 2388 4001 1663 5
-Compte | Payabie à
-Bugnon Sari
-CH73 3145 2388 4001 1663 5 ID Di sd NAS] Chemin des Prés 117
-Bugnon Sart X Ia Ca CH-1920 Martigny
-Chemin des Prés 117 I, È ie
-. '
-CH-1920 Martigny 4 RES à F SE Reference
-Mises i ER Een 34 00590 35005 28121 49387 50931
-34 00590 35005 28121 49387 50931 a MR
-- Dara + ’ n. Informations suppitmenta:res
-rs 1 A Sai. Facture 2026-0022
-Elsinore Research AG ha ET A
-Austrasse 39 D — A . Payabie par
-CH-4052 Basel ' ch certi 274 Elsinore Research AG
-rr re - du, < CH-4052 Basel
-Monnae Montant : Monnaie Montant
-CHF 126 508.89 : CHF 126 508.89
-Pom de dépôt
+Compte / Payable à Bugnon Sarl
+CH73 3145 2388 4001 1663 5 Chemin des Prés 117
+Bugnon Sarl CH-1920 Martigny
+Chemin des Prés 117
+CH-1920 Martigny Référence
+Référence 34 00590 35005 28121 49387 50931
+34 00590 35005 28121 49387 50931
+Informations supplémentaires
+Payable par Facture 2026-0022
+Elsinore Research AG
+Austrasse 39 Payable par
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+CHF 126 508.89 CHF 126 508.89
+Point de dépôt

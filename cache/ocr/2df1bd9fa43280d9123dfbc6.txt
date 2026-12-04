@@ -1,31 +1,28 @@
 --- page 1 ---
 1/3
 Istituto Mendrisiotto SA
-Via Campagna 5
+IM Via Campagna 5
 6830 Chiasso
 Svizzera
-Tel. +41 68 3396370 E-mail contabilita@istituto-mendrisiotto.ch W www.istituto-mendrisiotto.ch
-eS
-Istituto Mendrisiotto SA - Via Campagna 5 - 6830 Chiasso
+Tel. +41 68 339 63 70 E-mail contabilita@istituto-mendrisiotto.ch W www.istituto-mendrisiotto.ch
+Istituto Mendrisiotto SA · Via Campagna 5 · 6830 Chiasso
 Elsinore Research AG
-Ufficio contabilita
+Ufficio contabilità
 Austrasse 39
 4052 Basel
 Svizzera
-Chiasso, 31.05.2026
+Chiasso,31.05.2026
 Fattura
-Rif. ordine PO-403346 Numero fattura 0001/2026
+Rif. ordinePO-403346 Numero fattura0001/2026
 Data ordine 28.04.2026 Scadenza 30.06.2026
 Gentili Signori,
 Con la presente vi addebitiamo quanto segue:
-Cod. Prezzo | Aliquota
-Descrizione Q.tà | Unità | q Imponibile
-art. | un. IVA |
-IST-552 | Tassa d'esame certificato 40.00 | pz. 180.00 0% 7'200.-
-|
-IST-742 | Dispensa del corso 150.00 | pz. | 105.00 | 2.6%] 15750.-
-IST-688 | Quota corso programmazione PLC 500.00 | pz. 915.00 | ox| 457'500.-
-e Eee iAWiOiioaiift«<—OL.'ii}:..
+Cod. Prezzo Aliquota
+Descrizione Q.tà Unità Imponibile
+art. un. IVA
+IST-552 Tassa d'esame certificato 40.00 pz. 180.00 0 % 7'200.-
+IST-742 Dispensa del corso 150.00 pz. 105.00 2.6 % 15'750.-
+IST-688 Quota corso programmazione PLC 500.00 pz. 915.00 0 % 457'500.-
 Istituto Mendrisiotto SA Tel. +41 68 339 63 70 IDI: CHE-772.111.300 Foro competente: Chiasso.
 Via Campagna 5 E-mail contabilita@istituto-mendrisiotto.ch
 6830 Chiasso W www.istituto-mendrisiotto.ch
@@ -33,44 +30,35 @@ Via Campagna 5 E-mail contabilita@istituto-mendrisiotto.ch
 2/3
 Castelletto IVA
 Aliquota IVA Base imponibile Imposta
-0% 464700.- 0.-
+0% 464'700.- 0.-
 2.6 % 15'750.- 409.50
 Totale escl. IVA Fr. 480'450.-
 Imposta 409.50
-eee eee en e
 Totale fattura Fr. 480'859.50
 Pagabile entro 30 giorni netto.
 Cordiali saluti
-= _—————-——_+/_----._.:7--:{V+W+W(::[‘II ini ii tazza
-Istituto Mendrisiotto SA Tel. +41 68 339 63 70 IDI: CHE-772.111.300 Foro competente: Chiasso
+Istituto Mendrisiotto SA Tel. +41 68 339 63 70 IDI: CHE-772.111.300 Foro competente: Chiasso.
 Via Campagna 5 E-mail contabilita@istituto-mendrisiotto.ch
 6830 Chiasso W www.istituto-mendrisiotto.ch
 --- page 3 ---
-......_..-4-}<....v.‘.--......v‚-..--.......v._4--....:‚..._---........v_.---......‚.-.---......‚V_A----.......AA---.........---.-........-----.......----.-.....v.------....v.‚------....
-
-Ricevuta i Sezione pagamento Conto / Pagabile a
-‘Costo | Pegebile a ; CH13 1635 3104 0543 7785 4
-CH13 1635 3104 0543 7785 4 i EFE Jo U
-Istituto Mendrisiotto SA ¥ pov Le, I - es S ;g(‘)Pägf‘a
-Via Campagna 5 ; Pid tl FA Ft À oA ' E mes
-CH-6830 Chiasso i pe i TS = }} Riferimento
-
-: 4 } Lu” Hi. .
-Riferimento HT RF84 2600 8039 4863
-RF84 2600 8039 4863 i KELSO PL: AE
-Pagabile da a I xi nl a i = Informazioni supplementari
-Elsinore Research AG HN OCR AT “Po, LE Ar“ Fattura 0001/2026
-Austrasse 39 : sa, vie Se ef
-
-. = 1" Le . P
-CH-4052 Basel ; È 4 n a, at Le Pagabile da
-
-: 1’ TERME MTS = Elsinore Research AG
-
-; -F 5 mé “ol Austrasse 39
-
-; FIX PTT CH-4052 Basel
-Valuta Importo Valuta Importo
-CHF 480 859.50 ! CHF 480 859.50
-
+Ricevuta Sezione pagamento Conto / Pagabile a
+CH13 1635 3104 0543 7785 4
+Conto / Pagabile a
+Istituto Mendrisiotto SA
+CH13 1635 3104 0543 7785 4
+Istituto Mendrisiotto SA Via Campagna 5
+CH-6830 Chiasso
+Via Campagna 5
+CH-6830 Chiasso Riferimento
+Riferimento RF84 2600 8039 4863
+RF84 2600 8039 4863
+Pagabile da Informazioni supplementari
+Elsinore Research AG Fattura 0001/2026
+Austrasse 39
+CH-4052 Basel Pagabile da
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+ValutaImporto Valuta Importo
+CHF 480 859.50 CHF 480 859.50
 Punto di accettazione

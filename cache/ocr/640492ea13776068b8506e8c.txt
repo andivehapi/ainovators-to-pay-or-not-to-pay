@@ -1,8 +1,10 @@
 --- page 1 ---
+1/2
 Tecnica Mombelli SA
 Via Bellinzona 46
 CH-6928 Manno
-Tel 012 230 8158 E-mail info@tecnica-mombelli.com Sito www.tecnica-mombelli.com
+Tel 012 230 81 58 E-mail info@tecnica-mombelli.com Sito www.tecnica-mombelli.com
+Tecnica Mombelli SA - Via Bellinzona 46 · 6928 Manno
 Elsinore Research AG
 Alla c.a. contabilità fornitori
 Austrasse 39
@@ -13,40 +15,38 @@ SCADENZA 19.12.25
 N. FATTURA 00153
 Gentili Signori,
 PRATICA GESTITA DA T. Pedrazzini
-: z PI
-RIGA ARTICOLO ARTICOLO QTÀ UNITÀ ipa ALIQUOTA TOTALE CHF
-1 TEC-607 Manuale tecnico degli azionamenti 2 DE 57.50 2.6% 115.00
+RIGA ARTICOLO ARTICOLO QTÀ UNITÀ PREZZO ALIQUOTA TOTALE CHF
+CHF
+1 TEC-607 Manuale tecnico degli azionamenti 2 pz. 57.50 2.6% 115.00
 2 TEC-639 Pannello touch 10 pollici 500 pz. 485.00 8.1% 242'500.00
-3 TEC-455  Servomotore 1,5 kW DE 700.00 8.1% 1'400.00
-4 TEC-257 Modulo PLC 40 pz. 300.00 8.1% 12’000.00
-5 TEC-875 PC industriale 10 pz. 1'050.00 8.1% 10’500.00
+3 TEC-455 Servomotore 1,5 kW 2 pz. 700.00 8.1% 1'400.00
+4 TEC-257 Modulo PLC 40 pz. 300.00 8.1% 12'000.00
+5 TEC-875 PC industriale 10 pz. 1'050.00 8.1% 10'500.00
 CASTELLETTO IVA SUBTOTALE 266'515.00
 ALIQUOTA IMPONIBILE IMPOSTA IMPOSTA 21'581.39
-2.6% 115.00 2.99 ——
+2.6% 115.00 2.99
 8.1% 266'400.00 21'578.40 IMPORTO TOTALE CHF 288'096.39
 Condizioni di pagamento: 30 giorni netto
 Ringraziando per la fiducia, porgiamo distinti saluti.
-Tecnica Mombelli SA Tel 012 230 81 58 IDIII_
-Via Bellinzona 46 E-mail info@tecnica-mombelli.com
+Tecnica Mombelli SA Tel 012 230 81 58 IDI/1
+Via Bellinzona 46 E-mailinfo@tecnica-mombelli.com
 6928 Manno Sito www.tecnica-mombelli.com
 --- page 2 ---
-Ricevuta i Sezione pagamento Conto / Pagabile a
-Conto / Pagabile a CH90 3166 6636 4760 77685
-CH90 3166 6636 4760 7768 5 i Gi: gt FR: Gi Spoor Mombell SA
-Tecnica Mombelli SA Ÿ +: "+ kia D FLE - sey renee
-Via Bellinzona 46 ae ee! a BFL à sde
-CH-6928 Manno ; My matte Pi e
-Riferimento ; “+ LE nag LS, 7280864 23101 55352 10063 14802
-72 80864 23101 55352 10063 14802 o ® Hn «fi
-Pagabile da i JRE sh = Y a Informazioni supplementari
-at ; a J = 5 Fattura 00153
-Elsinore Research AG : PEA ag pres cr eo attura
-Austrasse 39 : doi + JT . Fi È x
-CH-4052 Basel ; =. Ee Piet he à Pagebbie da
-; LUTTE ae te P Elsinore Research AG
-: fi dof oe Austrasse 39
-; E ta mania CH-4052 Basel
-; De: rome
+Ricevuta Sezione pagamento Conto / Pagabile a
+CH90 3166 6636 4760 7768 5
+Conto / Pagabile a
+CH90 3166 6636 4760 7768 5 Tecnica Mombelli SA
+Tecnica Mombelli SA Via Bellinzona 46
+Via Bellinzona 46 CH-6928 Manno
+CH-6928 Manno Riferimento
+Riferimento 72 80864 23101 55352 10063 14802
+72 80864 23101 55352 10063 14802
+Pagabile da Informazioni supplementari
+Elsinore Research AG Fattura 00153
+Austrasse 39 Pagabile da
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Valuta Importo Valuta Importo
-CHF 288 096.39 : CHF 288 096.39
-Punto di accettazione ;
+CHF 288 096.39 CHF 288 096.39
+Punto di accettazione

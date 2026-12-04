@@ -1,9 +1,7 @@
 --- page 1 ---
 Page 1 sur 2
 Zufferey Conciergerie Sàrl
-Rue du Simplon 26
-2388 La Chaux-de-Fonds
-Suisse
+C Suisse Rue du Simplon 26 2300 La Chaux-de-Fonds
 IDE/TVA: CHE-558.828.651 TVA
 Téléphone +41 (0)49 080 23 72
 E facturation@zufferey-conciergerie.ch
@@ -14,60 +12,61 @@ Date de livraison 8 mai 2026 Austrasse 39
 Suisse
 Facture
 Date Date d'échéance Numéro de facture
-17 mai 2026 16 juillet 2026 2026-8831
-Code Prix Taux! Montant
-N article Désignation Qté. unit. TVA CHF
-CHF
-1 |ZUF-413 | Service de sécurité ronde 2 heure(s)|71.50|8.1% 143.-
-| | de nuit | |
-5 mai 202€ BL r BL5368€
-2 |ZUF-413 | Service de sécurité ronde 80 heure(s)|71.50|8.1%| 5 720.-
-| | de nuit | |
-| 30 avril 2026 - BL n° BL732319 |
-3 |ZUF-162 | Nettoyage des vitres 168 heure(s) | 59.08 8.1%| 9 440.-
-8 mai 202€ BL r BL59958€
-4 |ZUF-162 | Nettoyage des vitres 40 heure(s) | 59.08 8.1%| 2 360.—|
-1 mai 2026 - BL n° BL756980
-|5 |ZUF-162 | Nettoyage des vitres 19 heures) 59.00 | 8.1% | 590 .- |
-5 mai 2026 - BL n° BL518411
-6 ZUF-162 | Nettoyage des vitres |0.75 heure(s) | 59.00 8.1% | 44.25 |
-[7 [ZUF-291|Nettoyage en profondeur | 1 200 m2| 4.95/8.1%| 5 940.-|
-| halle de production |
-26 avril 2826 BL n° BL301431 |
-8 | ZUF-291 Nettoyage en profondeur 365 m2 4.95|8.1% 1 806.75
-| | halle de production | |
+17 mai 2026 16 juillet 2026 2026-0031
+Prix
+N° Code Désignation Qté. unit. Taux Montant
+article CHF TVA CHF
+1 ZUF-413 Service de sécurité ronde 2 heure(s) 71.50 8.1% 143.-
+de nuit
+5 mai 2026 . BL n° BL536867
+2 ZUF-413 Service de sécurité ronde 80 heure(s) 71.50 8.1% 5 720.-
+de nuit
+30 avril 2026 BL n° BL732319
+3 ZUF-162 Nettoyage des vitres 160 heure(s) 59.00 8.1% 9 440.-
+8 mai 2026 . BL n° BL599506
+4 ZUF-162 Nettoyage des vitres 40 heure(s) 59.00 8.1% 2 360.-
+1 mai 2026 · BL n° BL756980
+5 ZUF-162 Nettoyage des vitres 10 heure(s) 59.00 8.1% 590.-
+5 mai 2026 . BL n° BL518411
+6 ZUF-162 Nettoyage des vitres 0.75 heure(s) 59.00 8.1% 44.25
+26 avril 2026 BL n° BL231853
+7 ZUF-291 Nettoyage en profondeur 1 200 m2 4.95 8.1% 5 940.-
+halle de production
+26 avril 2026 BL n° BL301431
+8 ZUF-291 Nettoyage en profondeur 365 m2 4.95 8.1% 1 806.75
+halle de production
+2 mai 2026 · BL n° BL267189
 --- page 2 ---
 Page 2 sur 2
-| | Prix
-| | Code n ; È È Taux| Montant
-N° Désignation té. | unit.
-article 9 Q CHF TVA CHF
-9 |ZUF-291 Nettoyage en profondeur 8.5 m2) 4.95|8.1% 42.08
-halle de production | | | | |
+Code Prix Taux Montant
+N° article Désignation Qté. unit. TVA CHF
+CHF
+9 ZUF-291 Nettoyage en profondeur 8.5 m2 4.95 8.1% 42.08
+halle de production
 27 avril 2026 BL n° BL608512
 Récapitulatif TVA Montant net 26 086.08
 Taux TVA Base HT Montant TVA Montant TVA 2 112.97
 8.1% 26 086.08 2 112.97
 Total TTC CHF 28 199.05
 Meilleures salutations
-RE aetna ata i. 0
-Récépissé i Section paiement Compte / Payable à
-Compte / Payable à i CH67 1973 9267 1055 7246 4
-; . . Zufferey Conciergerie Sàrl
-CH67 1973 9267 1055 7246 4 ; ı T oe LA
-Zufferey Conciergerie Sàrl Xx ID) ine ACTES Sg la] paren 26 Li
-Rue du Simplon 26 n Re 5 ot he TE i a Chaux-de-Fonds
-CH-2300 La Chaux-de-Fonds : ho ts SE = 1 RP
-Référence fi Fa +: sp! RF80 5933 9130 7995
-RF80 5933 9130 7995 : .+rt Lee “oor
-; O LL Informations supplementaires
-Payable par : — Ce 5 oo
-Elsinore Research AG ; él‚‘:'i'l_"‘ a at Facture 2026-0031
-Austrasse 39 : eg feria Pat
-g ; ey TT n Payable par
-er an : ret Fi CERTA a sa Elsinore Research AG
-: W part Dir T Austrasse 39
-; E F ET l CH-4052 Basel
+For juridique : La Chaux-de-Fonds.
+Récépissé Section paiement Compte / Payable à
+CH67 1973 9267 1055 7246 4
+Compte / Payable à
+CH67 1973 9267 1055 7246 4 Zufferey Conciergerie Sàrl
+Zufferey Conciergerie Sàrl Rue du Simplon 26
+Rue du Simplon 26 CH-2300 La Chaux-de-Fonds
+CH-2300 La Chaux-de-Fonds
+Référence
+Référence RF80 5933 9130 7995
+RF80 5933 9130 7995
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 2026-0031
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Monnaie Montant Monnaie Montant
-CHF 28 199.05 : CHF 28 199.05
+CHF 28 199.05 CHF 28 199.05
 Point de dépôt

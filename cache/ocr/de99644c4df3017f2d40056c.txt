@@ -1,9 +1,9 @@
 --- page 1 ---
 Pagina 1 di 3
-Resort Galli S r ila T+39 046 060 2438
-. . E-mail amministrazione@resort-galli.it
-Via Matteotti, 66 w sia
-e Sito www.resort-galli.it
+Resort Galli S.r.l. T+39 046 060 2438
+E-mail amministrazione@resort-galli.it
+Via Matteotti, 66
+Sito www.resort-galli.it
 60121 Ancona
 Italia
 Elsinore Research AG
@@ -11,50 +11,72 @@ Contabilità fornitori
 Austrasse 39
 4052 Basel
 Svizzera
-Ancona, 30.05.2026
+Ancona,30.05.2026
 Fattura 0030/2026
 FATTURA N. 0030/2026
 Con la presente vi addebitiamo quanto segue:
 DOCUMENTO DI TRASPORTO 79978-8
 PREZZO
-N IMPONIBILE
-ARTICOLO QUANTITA UN.
+% IMPONIBILE
+N. CODICE ARTICOLO QUANTITÀ U.M. UN.
+IVA EUR
 EUR
-EUR
-COM-994 | Costi di attivazione | 00 fort. | 125,00 125,00
-COM-994 | Costi di attivazione | 100] fort. | 125,00 sw] 126,00|
-COM-462 | Collegamento sedi VPN | 100 /mesi 880,00 880,00
-5 | COM-462 | Collegamento sedi VPN | 100] mes 880,00 880,00
-e | COM-462 | Collegamento sedi VPN 12,00 mesi 880,00 10.560,00
-Tr rr rr iP —i.le:*‘‘OOONO _A{____rr—— ee
-Resort Galli S.r.l. Via Matteotti, 66 - 60121 Ancona - T +39 046 060 2438 - E-mail amministrazione@resort-galli.it - Sito www.resort-galli.it -
-IVA (CH): CHE-286.664.910 - P. IVA IT77766240749 - REA MR-747362 - Sede legale: Ancona
+1 COM-994 Costi di attivazione 1,00 forf. 125,00 8,1% 125,00
+22.05.2026 · Documento di trasporto 98199-2
+2 COM-994 Costi di attivazione 1,00 forf. 125,00 8,1% 125,00
+20.05.2026 · Documento di trasporto 69742-1
+3 COM-994 Costi di attivazione 1,00 forf. 125,00 8,1% 125,00
+22.05.2026 · Documento di trasporto 35129-0
+4 COM-462 Collegamento sedi VPN 1,00 mesi 880,00 8,1% 880,00
+19.05.2026 · Documento di trasporto 25473-1
+5 COM-462 Collegamento sedi VPN 1,00 mesi 880,00 8,1% 880,00
+11.05.2026 · Documento di trasporto 46488-8
+6 COM-462 Collegamento sedi VPN 12,00 mesi 880,00 8,1% 10.560,00
+23.05.2026 · Documento di trasporto 24137-6
+Resort Galli S.r.l. · Via Matteotti, 66·60121 Ancona·T+39 046 060 2438 · E-mail amministrazione@resort-galli.it· Sito www.resort-galli.it-
+IVA (CH): CHE-286.664.910 · P. IVA IT77766240749 · REA MR-747362· Sede legale: Ancona
 --- page 2 ---
 Pagina 2 di 3
 PREZZO
-EUR EUR
-7 [oma ores | fn) fon) au
-E [vole] ef] onu
-1 Tenta | olmi sofun] ou
-DE
-DDC CE CE
-aloncon[onismmie | voler] of] se
-DDC CI CE
-feocen[onamm ] voler] eu] se
-OC | voler] ef] se
-DEEE CI CE
-DSC CI CE
-afemen[oncmmu | voler] ef] on
-DDC CI CE
-| Resort Galli S.rl.- Via Matteotti, 66 - 60121 Ancona T +39 046 060 2438 - E-mail amministrazione@resort-galliit- Sito www.resort-galliit- _
-IVA (CH): CHE-286.664.910 - P. IVA IT77766240749 - REA MR-747362 - Sede legale: Ancona
+% IMPONIBILE
+N. CODICE ARTICOLO QUANTITÀ U.M. UN.
+IVA EUR
+EUR
+7 COM-462 Collegamento sedi VPN 1,00 mesi 880,00 8,1% 880,00
+11.05.2026· Documento di trasporto 27656-7
+8 COM-462 Collegamento sedi VPN 1,00 mesi 880,00 8,1% 880,00
+11.05.2026 · Documento di trasporto 85248-3
+9 COM-462 Collegamento sedi VPN 1,00 mesi 880,00 8,1% 880,00
+21.05.2026 · Documento di trasporto 85887-6
+10 COM-462 Collegamento sedi VPN 6,00 mesi 880,00 8,1% 5.280,00
+18.05.2026 · Documento di trasporto 89251-1
+11 COM-462 Collegamento sedi VPN 1,00 mesi 880,00 8,1% 880,00
+23.05.2026 · Documento di trasporto 17120-5
+12 COM-870 Costi di roaming UE 1,00 forf. 9,60 8,1% 9,60
+21.05.2026 · Documento di trasporto 57816-3
+13 COM-870 Costi di roaming UE 1,00 forf. 9,60 8,1% 9,60
+17.05.2026 · Documento di trasporto 37357-2
+14 COM-870 Costi di roaming UE 1,00 forf. 9,60 8,1% 9,60
+20.05.2026 · Documento di trasporto 72246-1
+15 COM-870 Costi di roaming UE 1,00 forf. 9,60 8,1% 9,60
+11.05.2026 · Documento di trasporto 75315-1
+16 COM-870 Costi di roaming UE 1,00 forf. 9,60 8,1% 9,60
+18.05.2026· Documento di trasporto 49098-9
+17 COM-870 Costi di roaming UE 1,00 forf. 9,60 8,1% 9,60
+11.05.2026 · Documento di trasporto 23971-5
+18 COM-870 Costi di roaming UE 1,00 forf. 9,60 8,1% 9,60
+20.05.2026·Documento di trasporto 30393-0
+19 COM-870 Costi di roaming UE 1,00 forf. 9,60 8,1% 9,60
+Resort Galli S.r.l.·Via Matteotti, 66·60121 Ancona·T+39 046 060 2438· E-mail amministrazione@resort-galli.it·Sito www.resort-galli.it·
+IVA (CH): CHE-286.664.910·P. IVA IT77766240749 · REA MR-747362· Sede legale: Ancona
 --- page 3 ---
 Pagina 3 di 3
 PREZZO
-x % | IMPONIBILE
-ARTICOLO QUANTITA UN.
+% IMPONIBILE
+N. CODICE ARTICOLO QUANTITÀ U.M. UN.
 IVA EUR
 EUR
+20.05.2026· Documento di trasporto 98809-2
 TOTALE NETTO 21.571,80
 IVA 8,1% DI 21.571,80 1.747,32
 IMPORTO TOTALE 23.319,12 EUR
@@ -64,5 +86,5 @@ DATI BANCARI
 CONTO IBAN: CH94 1957 4260 9839 9636 4
 RIFERIMENTO DI PAGAMENTO: RF89 1563 0967 6530
 Cordiali saluti
-Resort Galli S.r.l. - Via Matteotti, 66 - 60121 Ancona - T +39 046 060 2438 - E-mail amministrazione@resort-galli.it - Sito www.resort-galli.it
-IVA (CH): CHE-286.664.910 - P. IVA IT77766240749 - REA MR-747362 - Sede legale: Ancona
+Resort Galli S.r.l. ·Via Matteotti, 66· 60121 Ancona·T +39 046 060 2438 · E-mail amministrazione@resort-galli.it·Sito www.resort-galli.it
+IVA (CH): CHE-286.664.910·P. IVA IT77766240749· REA MR-747362· Sede legale: Ancona

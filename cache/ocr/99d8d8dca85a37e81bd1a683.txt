@@ -1,54 +1,59 @@
 --- page 1 ---
-Page | of 2
-Ruchet Precision Sarl T 087 885 64 96
-Rue du Simplon 86 È invoices@ruchet precision.com
-2016 Cortaillod W www.ruchet precision.com
+Page 1 of 2
+Ruchet Precision Sàrl T 087 885 64 96
+Rue du Simplon 86 Einvoices@ruchet-precision.com
+2016 Cortaillod W www.ruchet-precision.com
 Switzerland
 Client ID 90462 Elsinore Research AG
-Billing period 01012025 - 31.01.2025 Accounts Payable
-Handled by R Barras Austrasse 39
+Billing period 01.01.2025 - 31.01.2025 Accounts Payable
+Handled by R. Barras Austrasse 39
 Order date 03.02.2025 4052 Basel
 Switzerland
 Issue date 24.02.2025
-Invoice no 0011/2025
+Invoice no. 0011/2025
 Tax Invoice 0011/2025
-We are pleased to invoice you for the following
-Item
-Item . Unk Price Tax Amount
-code ary CHF rate CHF
-20.02 2025 - Delivery note LS-37674
-RUC-829 Turned part to drawing 100000 pc 16.50 A 16 500.-
-09.02 202 Delivery note rm
-RUC-165 Milled aluminium part to drawing 24.00 pe 130.00 A 3 120.-
-RUC-229 3D measurement report LOO LS 270.00 A 270.
-14.02 2035 )bedrvery note sex
-RUC-229 3D measurement report 100 LS 270.00 A 270.-
-RUC-229 3D measurement report L00 LS 270.00 \ 270
-16.02.2085 delivery note 46804
-RUC-117 Setup costs L00 LS 380.00 \ 380.-
-RUC-117 Setup costs 100 LS 380.00 A 380
-A * VAT 8.10%
-Total excl. VAT 21 206.50 o
-=
-Tax 17773 re
-510% 21 206 50 17773
+We are pleased to invoice you for the following:
+Item Item Qty. Unit Price Tax Amount
+code CHF rate CHF
+RUC-829 Turnedpart to drawing 1.00 pc 16.50 A 16.50
+20.02.2025· Delivery note LS-376741
+RUC-829Turned part to drawing 1000.00 pc 16.50 A 16 500.-
+09.02.2025 - Delivery note LS-499859
+RUC-165 Milled aluminium part to drawing 24.00 pc 130.00 A 3 120.-
+RUC-229 3D measurement report 1.00 LS 270.00 A 270.-
+14.02.2025 · Delivery note LS-876902
+RUC-229 3D measurement report 1.00 LS 270.00 A 270.-
+19.02.2025 · Delivery note LS-291937
+RUC-229 3D measurement report 1.00 LS 270.00 A 270.-
+16.02.2025 · Delivery note LS-346809
+RUC-117 Setup costs 1.00 LS 380.00 A 380.-
+12.02.2025·Delivery note LS-218583
+RUC-117 Setup costs 1.00LS 380.00 A 380.-
+11.02.2025 ·Delivery note LS-222476
+A = VAT 8.10%
+Total excl. VAT 21 206.50 VAT breakdown
+1 717.73 Tax rate Base Tax
+Tax 8.10% 21 206.50 1717.73
 Balance due CHF 22 924.23
 Due date: 25.04.2025
-Ruchet Precision Sàr J87 BES 64 96 - 7
-Rue du Simpion 86 E invoicesi net-precisk
-2016 Cortaillod W www.ruchet-pre COM
+Ruchet Precision Sàrl T 087 885 64 96 Company U Place of jurisdiction: Cortaillod.
+Rue du Simplon 86 Einvoices@ruchet-precision.com
+2016 Cortaillod W www.ruchet-precision.com
 --- page 2 ---
-Receipt i Payment part Account / Payable to
-Account | Payable to ; CH40 2364 5705 3913 1866 1
-CH40 2364 5705 3913 1866 1 } ID) K z 4_ umane
-Ruchet Precision Sart 2 $ i AUX CHR sp dci
-Rue du Simpion 86 N rt. DÉS ? i ET - ‘ortaitiod
-CH-2016 Cortaillod 2 - A ts TE
-pente | 10% 4 4 ’ + Tax invoice 0011/2025
-Elsinore Research AG ; ‘FE Ho E # Tan
-Austrasse 39 ; AL: sn +) gun: Payabie by
-CH-4052 Basel : n “ 7 (ES as Elsinore Research AG
-. Er ale Ma Austrasse 39
-i e ps Mg CH-4052 Basel
-| ey .
+Receipt Payment part Account / Payable to
+CH40 2364 5705 3913 1866 1
+Account / Payable to Ruchet Precision Sarl
+CH40 2364 5705 3913 1866 1
+Ruchet Precision Sàrl Rue du Simplon 86
+CH-2016 Cortaillod
+Rue du Simplon 86
+CH-2016 Cortaillod Additional information
+Payable by Tax Invoice 0011/2025
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
 CHF 22 924.23 CHF 22 924.23
+Acceptance point

@@ -1,49 +1,71 @@
 --- page 1 ---
-@ Tognola & Figli
+Tognola & Figli
 Tognola & Figli Sagl
 Via ai Ronchi 24
 CH-6982 Agno
-Tel 049 848 34 72 E-mail tatture@tognoa figlich Sito www tognola figlich
-Tograta & Figh Sagl via ai Ronchi 2 092 AG È
+Tel. 049 848 34 72 E-mail fatture@tognola-figli.ch Sito www.tognola-figli.ch
+Tognola & Figi Sagi- Via ai Ronchi 24-8982 Agno
 Elsinore Research AG
 Ufficio contabilità
 Austrasse 39
 CH-4052 Basel
 Fattura 0001/2025
-0110.2025 - 3110.2025 B Ruffoni LS-261160 0411.2025
-0412.2025
-Vi fatturiamo le seguenti prestazioni
+PERIODO DI RIFERIMENTO: 01.10.2025-31.10.2025; CONTATTO: B. Ruffoni; DOCUMENTO DI TRASPORTO: LS-261160; DATA DOCUMENTO: 04.11.2025
+PAGABILE ENTRO IL
+04.12.2025
+Vi fatturiamo le seguenti prestazioni:
 POS. CODICE PRESTAZIONE Q.TÀ UM PREZZO IVA IMPONIBILE
-_°__————————_———————_—— t  —__——ékk _rrr——————k2n2kt
-1 VIL-906 Supplemento carburante 100 acorpo 8200 81% 82.00
-2 VIL-906 = Supplemento carburante 100 acorpo 8200 81% 82.00
-3 VIL-906 Supplemento carburante 100 acorpo 8200 81% 82.00
-4 ViL-906 = Supplemento carburante 100 acorpo 82.00 81% 82.00
-5 ViL-906 Supplemento carburante 100 acorpo 8200 81% 82.00
-6 VIL-906 Supplemento carburante 100 acorpo 8200 81% 8200
-7 VIL-906 Supplemento carburante 100 acorpo 8200 81% 82.00
-8 VIL-906  Supplemento carburante 100 acorpo 8200 81% 82.00
-9 ViL-921 Preavviso e consegna su appuntamento 100 acorpo 3150 81% 3150
-10 VIL-921 Preavviso e consegna su appuntamento 100 acorpo 5150 81% 3150
-n VIL-921 Preavviso e consegna su appuntamento 100 acorpo 3150 81% 31.50
+1 VIL-906 Supplemento carburante 1.00 a corpo 82.00 8.1% 82.00
+1710 2025 - Documento di trasporto LS-626308
+2 VIL-906 Supplemento carburante 1.00 a corpo 82.00 81% 82.00
+18.10 2025- Documento di trasporto LS-476993
+3 VIL-906 Supplemento carburante 1.00 acorpo 82.00 8.1% 82.00
+16.10.2025 - Documento di trasporto LS-198451
+4 VIL-906 Supplemento carburante 1.00 a corpo 82.00 8.1% 82.00
+18.10.2025 - Documento di trasporto LS-815126
+5 VIL-906 Supplemento carburante 1.00 a corpo 82.00 8.1% 82.00
+1730 2025 - Documento di trasporto LS-508933
+6 VIL-906 Supplemento carburante 1.00 a corpo 82.00 8.1% 82.00
+20.10.2025- Documento di trasporto LS-970254
+7 VIL-906 Supplemento carburante 1.00 acorpo 82.00 8.1% 82.00
+1310.2025 - Documento di trasporto LS-605565
+8 VIL-906 Supplemento carburante 1.00 a corpo 82.00 8.1% 82.00
+24.10.2025 - Documento di trasporto LS-827806
+9 VIL-921 Preavviso e consegna su appuntamento 1.00 acorpo 31.50 8.1% 31.50
+19.10.2025 - Documento di trasporto LS-687922
+10 VIL-921 Preavviso e consegna su appuntamento 1.00 acorpo 31.50 8.1% 31.50
+2510.2025- Documento di trasporto LS-926271
+11 VIL-921 Preavviso e consegna su appuntamento 1.00 acorpo 31.50 8.1% 31.50
+Tognola & Figli Sagi Tel.0498483472 IDI/IVA: CHE-693.111.245 IVA Foro competente: Agno
+Via ai Ronchi 24 E-mail fatture@tognola-figli.ch
+6982 Agno Sito www.tognola-figli.ch
 --- page 2 ---
 POS. CODICE PRESTAZIONE Q.TÀ UM PREZZO IVA IMPONIBILE
-12 ViL-921 Preavviso e consegna su appuntamento 100 acorpo 3150 81% 31.50
-3 VIL-921 Preavviso e consegna su appuntamento 100 acorpo 3150 81% 31.50
-14 VIL-921 Preavviso e consegna su appuntamento 100 acorpo 3150 81% 31.50
-15 VIL-921  Preawviso e consegna su appuntamento 100 acorpo 3150 81% 3150
-%6 ViL-921 Preavviso e consegna su appuntamento 100 acorpo 3150 81% 3150
-7 VIL-943 = Supplemento TTPCP 100 acorpo 4650 81% 46.50
-18 VIL-943 = Supplemento TTPCP 100 acorpo 4650 81% 4650
-19 VIL-943 = Supplemento TTPCP 100 acorpo 46.50 81% 46.50
-stent a IMPONIBILE EUR 047 50
-| IMA IMPONIBILE IVA IVA 84.85
-81% 104750 8485 .__—_—pe€ —*“@a€(«@q———
-o TOTALE FATTURA EUR 1132.35
-Pagabile entro 30 giorni netto
+2110 2025-Documento di trasporto LS-643431
+12 VIL-921 Preavviso e consegna su appuntamento 1.00 acorpo 31.50 8.1% 31.50
+18.10.2025- Documento di trasporto LS-395015
+13 VIL-921 Preavviso e consegna su appuntamento 1.00 a corpo 31.50 8.1% 31.50
+1910.2025-Documento di trasporto LS-448871
+14 VIL-921 Preavviso e consegna su appuntamento 1.00 acorpo 31.50 8.1% 31.50
+20.10.2025· Documento di trasporto LS-775888
+15 VIL-921 Preavviso e consegna su appuntamento 1.00 a corpo 31.50 8.1% 31.50
+2410.2025-Documento di trasporto LS-242175
+16 VIL-921 Preavviso e consegna su appuntamento 1.00 a corpo 31.50 8.1% 31.50
+24.10 2025-Documento di trasporto LS-645710
+17 VIL-943 Supplemento TTPCP 1.00 acorpo 46.50 8.1% 46.50
+1710.2025-Documento di trasporto LS-838456
+18 VIL-943 Supplemento TTPCP 1.00 acorpo 46.50 8.1% 46.50
+2310.2025 - Documento di trasporto LS-800926
+19 VIL-943 Supplemento TTPCP 1.00 a corpo 46.50 8.1% 46.50
+16.10 2025-Documento di trasporto LS-533511
+RIEPILOGO IVA IMPONIBILE EUR 1'047.50
+IVA IMPONIBILE IVA IVA 84.85
+81% 1'047.50 84.85
+TOTALEFATTURA EUR1'132.35
+Pagabile entro 30 giorni netto.
 BANCA
-COORDINATE IBAN:CH7724973327099096858
-Distinti saluti
-Tognola & Figli Sagl Toi. 049 848 34 72 IDIZIVA; CHE-693.171.2465 IVA Foro competente: Agno.
-Via ai Ronchi 24 E-mad fatture@tognoia-figh ch
-6982 Agno Sito www.tognola-figli. ch
+COORDINATEIBAN:CH7724973327099096858
+Distintisaluti
+Tognola & Figli Sagi Tel. 049 848 34 72 IDI/IVA:CHE-693111.245 IVA Foro competente: Agno.
+Via ai Ronchi 24 E-mail fatture@tognola-figli.ch
+6982 Agno Sito www.tognola-figli.ch

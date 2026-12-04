@@ -1,42 +1,47 @@
 --- page 1 ---
-Communication Perret Sarl 161060 06 55 76
+Communication Perret Sàrl Tél 060 963 55 76
 E factures@communication-perret.ch
-Orand-Rue 53 Site www.communication-perret.ch
-CH-2800 Delémont x k
-N° IDE: CHE-564.186.430
-Communication Perret Sàrl - Grand-Rue 53 2800 Delémont _ E
+CP Grand-Rue 53 CH-2800 Delémont Site www.communication-perret.ch
+N°IDE: CHE-564.186.430
+Communication Perret Sàrl · Grand-Rue 53 · 2800 Delémont
 Elsinore Research AG
 Comptabilité fournisseurs
 Austrasse 39
 CH-4052 Basel
 Delémont, 06.08.24
 Facture
-Numéro de facture Date d'échéance Date de prestation BL n° Code client
-0042/2024 26.08.24 01.08.24 BL626781 88.856
-% Montant
-PLA-693 | Collaborateur temporaire électronicien I2000/n | 6550|81%| 1310.00
-PLA-618 | Forfait de frais de montage | 200|j | 8550|81% 171.00
-PLA-618 | Forfait de frais de montage | 200]j | 8550] 81% 171.00
-PLA-618 | Forfait e frais de montage Dioofi | asso] e1%| 9550
-PLA-618 | Forfait de frais de montage [1000]j | 8550] 81% | 855.00
-PLA-444 | Collaborateur temporaire aide de 81% 1'376.00
+Numéro de facture: 0042/2024; Date d'échéance: 26.08.24; Date de prestation: 01.08.24; BL n°: BL626781; Code client: 88.856
+Réf. Désignation Qté Unité Prix % Montant
+EUR TVA HT EUR
+PLA-693 Collaborateur temporaire électronicien 20.00 h 65.50 8.1 % 1'310.00
+PLA-618 Forfait de frais de montage 2.00 j 85.50 8.1 % 171.00
+24.07.24 · BL n° BL892522
+PLA-618 Forfait de frais de montage 2.00 j 85.50 8.1 % 171.00
+30.07.24 · BL n° BL608395
+PLA-618 Forfait de frais de montage 1.00 j 85.50 8.1 % 85.50
+24.07.24 · BL n° BL149173
+PLA-618 Forfait de frais de montage 10.00 j 85.50 8.1 % 855.00
+21.07.24 · BL n° BL289028
+PLA-444 Collaborateur temporaire aide de 32.00 h 43.00 8.1 % 1'376.00
 production
-PLA-444 | Collaborateur temporaire aide de 81%
+31.07.24 · BL n° BL727163
+PLA-444 Collaborateur temporaire aide de 1.00 h 43.00 8.1 % 43.00
 production
-PLA-444 | Collaborateur temporaire aide de 81% 172.00
+25.07.24 · BL n° BL967980
+PLA-444 Collaborateur temporaire aide de 4.00 h 43.00 8.1 % 172.00
 production
-PLA-444 | Collaborateur temporaire aide de 80.00 81% 3'440.00
+25.07.24 · BL n° BL925912
+PLA-444 Collaborateur temporaire aide de 80.00 h 43.00 8.1 % 3'440.00
 production
+28.07.24 · BL n° BL459000
 Montant net 7'623.50
 TVA 8.1 % de 7'623.50 617.50
-Total a payer EUR 8'241.00
+Total à payer EUR 8'241.00
 --- page 2 ---
-Delai de paiement : 20 jours.
+Délai de paiement : 20 jours.
 Banque
 N° de compte (IBAN): NL56 VLCJ 2234 3342 41
 Code BIC/SWIFT: VLCJNLNK
-ORE DÌ
-2 4 da im KV
-; ay, sea
-abet od
+Scannez pour payer
 Nous vous remercions de votre confiance.
+For juridique : Delémont.

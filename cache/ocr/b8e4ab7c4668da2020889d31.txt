@@ -1,41 +1,45 @@
 --- page 1 ---
-Krüger Gebäudereinigung e.K. cis ni
-Lerchenweg 34 n www.krueger-gebaeudereinigung.ch
+Telefon +41 27 192 44 15
+Krüger Gebäudereinigung e.K. E-Mail buchhaltung@krueger-gebaeudereinigung.ch
+Lerchenweg 34 www.krueger-gebaeudereinigung.ch
 8953 Dietikon
 Schweiz
-Datum 2026-01-10 Krager Gebiludereinigung eK. Lerchemeeg 34: 1953 Dietihon
+Datum 2026-01-10 Krüger Gebäudereinigung e.K. - Lerchenweg 34 - 8953 Dietikon
 Rechnung Nr. 0001/2026 Elsinore Research AG
-=. Hd. Kreditorenbuchhaltung
+z. Hd. Kreditorenbuchhaltung
 Austrasse 39
 4052 Basel
 Schweiz
 Faktura
 Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
-Leistungszeitraum 2025-12-01 - 2025-12-31 * Lieferung Nr. DN 508254
+Leistungszeitraum 2025-12-01-2025-12-31·Lieferung Nr. DN 508254
 Artikel Beschreibung Anzahl ME Preis Betrag
-7 ARN-657 Revisionshonorar eingeschränkte Revision 1 pausch. 13°000.00 CHF 13'000.00
-n _‚—.!'.“.‚_‚.__„._._____._‚———‚-'_-— Steuer 1°053.00
-oa Bitte überweisen Sie CHF 14053.00 bis 2026-01-20 auf unser Konto CHS331144682090573283.
-Re Mit freundlichen Grüssen
-Krüger Gebsudereinigung e-K- Telefon +41 27 192 44 15 UID: CHE-979.738.702 MWST Gerichtsstand ist Dietikon.
-Lerchenweg 34 E-Mail buchhaltung@krueger gebseudereinigung.ch
-8953 Dietikon www.krueger-gebacudereinigung.ch
+ARN-657 Revisionshonorar eingeschränkte Revision 1 pausch. 13'000.00 CHF 13'000.00
+Steuerbeträge Total exkl. MwSt. 13'000.00
+MwSt. % Bemessungsgrundlage Steuer Steuer 1'053.00
+8.10% 13'000.00 1'053.00
+Zu bezahlen CHF14'053.00
+Bitte überweisen Sie CHF 14'053.00 bis 2026-01-20 auf unser Konto CH5331144682090573283.
+Mit freundlichen Grüssen
+Krüger Gebäudereinigung e.K. Telefon +41 27 192 44 15 UID: CHE-979.738.702 MWST Gerichtsstand ist Dietikon.
+Lerchenweg 34 E-Mail buchhaltung@krueger-gebaeudereinigung.ch
+8953 Dietikon www.krueger-gebaeudereinigung.ch
 --- page 2 ---
-Re
-i Sa
-RIA
-54 de . ............................:....................................._.___‚____
-4 Npfangsschein i Zahlteil
-| Konto/Zahibaran ; Konto / Zahlbar an
-_ Lerchenweg 34 x ho 40) Lerchenweg 34
-… CH-8953 Dietikon i fu ich Pri we CH-8953 Dietikon
-Son RE RES man
-4 36088 63240 07916 3 Ti 4A
-F Smet mt 20 50374 36088 63240 07916 32876
-Elsinore Research AG H = wi 4 de 4, Zusatziiche Informationen
-H e d ra Elsinore Research AG
-i [O] Sele jo Austrasse 39
-i LE 919 CH-4052 Basel ;
-3
-3
-Währung Betrag i wm i
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH53 3114 4682 0905 7328 3
+Konto / Zahibar an Krüger Gebäudereinigung e.K.
+CH53 3114 4682 0905 7328 3 Lerchenweg 34
+Krüger Gebäudereinigung e.K. X CH-8953 Dietikon
+Lerchenweg 34
+CH-8953 Dietikon Referenz
+Referenz 30 50374 36088 63240 07916 32876
+30 50374 36088 63240 07916 32876
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Faktura 0001/2026
+Austrasse 39 Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 14 053.00 CHF 14 053.00
+Annahmestelle

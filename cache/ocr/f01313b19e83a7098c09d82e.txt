@@ -1,35 +1,35 @@
 --- page 1 ---
 Sutter Folien GmHb T +41 76 215 37 48
-Mail buchhaltung@ sutter-folien ch
-Oberdorfstrasse 92 W www.sutter-folien h
-2502 Biel/Bienne idea ‘
+Mail buchhaltung@sutter-folien.ch
+Oberdorfstrasse 92 W www.sutter-folien.ch
+2502 Biel/Bienne
 Schweiz
-Sutter Folien GmHb Oberdortstrase 9 #2 Biel Bienne
+Sutter Folien GmHb·Oberdorfstrasse 92·2502 Biel/Bienne
 Elsinore Research AG
-ZH. Fi inanzabteilung
+z.H. Finanzabteilung
 Austrasse 39
-4052 Base]
+4052 Basel
 Schweiz
 Rechnung
-Faktura-Nr Ihre Kundennummer Auftrags-Nr Periode
-0039/2025 C74556 4549768282 01.07.2025 — 31.07.2025
+Faktura-Nr. Ihre Kundennummer Auftrags-Nr. Periode
+0039/2025 C74556 4549768282 01.07.2025-31.07.2025
 Rechnungsdatum
 27.08.2025
-Fùr die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
-| Beschreibung | Menge | Einh. | Stückpreis | Summe |
-| Klischeekosten Bedruckung 1|PA 97.50 97.50
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+Beschreibung Menge Einh. Stückpreis Summe
+Klischeekosten Bedruckung 1 PA 97.50 97.50
 SUT-194
-| 14.08.2025 Lieferschein LS-349757 > È 5 “DARE |
-| Klebeband PP braun, 36 Rollen 15 | st. 79.50 1192.50
+14.08.2025·Lieferschein LS-349757
+Klebeband PP braun, 36 Rollen 15 St. 79.50 1 192.50
 SUT-574
-| 07.08.2025 - Lieferschein 15 192520 5 È S i ed
+07.08.2025·Lieferschein LS-192520
 Zwischensumme CHF 1 290.00
-zuzùglich MWST 8.1% auf 1 290.00 104.49
+zuzüglich MWST 8.1% auf 1 290.00 104.49
 Total CHF 1 394.49
 Zahlungsfrist: 10 Tage netto
-Falligkeit: 06.09.2025
+Fälligkeit:06.09.2025
 Wir danken Ihnen für Ihr Vertrauen.
-Sutter Folien GmHb T +41 76 215 37 48 IBAN UID-Nr. Gerichtsstand ist Biel
-Oberdorfstrasse 92 Mail buchhaltung@sutter CH64 1724 1806 3538 69791 CHE-873935 379 Bienne.
+Sutter Folien GmHb T +41 76 215 37 48 IBAN: UID-Nr.: Gerichtsstand ist Biel/
+Oberdorfstrasse 92 Mail buchhaltung@sutter- CH64 1724 1806 3538 6979 1 CHE-873.935.379 Bienne.
 2502 Biel/Bienne folien.ch
-W www.sutter-folien ch
+W www.sutter-folien.ch

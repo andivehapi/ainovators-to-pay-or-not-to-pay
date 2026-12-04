@@ -1,28 +1,29 @@
 --- page 1 ---
-Jura bernois Electronics Sarl
+Jura bernois Electronics Sàrl
 Avenue des Alpes 121
 2610 Saint-Imier
 Switzerland
 Phone 025 741 41 39
 E-mail info@jura-bernois-electronics.ch
 Website www.jura-bernois-electronics.ch
-Date of supply 20.03.2026 Jura bernois Electronics Sarl : Avenue des Alpes 121 2610 Saint Imier_
+Jura bernois Electronics Sàrl · Avenue des Alpes 121· 2610 Saint-Imier
+Date of supply 20.03.2026
 Ordered on 16.02.2026 Elsinore Research AG
 Dispatch note LS-612520 Accounts Payable
-Handled by S. Chappuis Austrasse 39
-È b 00001 4052 Basel
-Invoice number switzerland
+Austrasse 39
+Handled by S. Chappuis 4052 Basel
+Invoice number 00001 Switzerland
 Date 26.03.2026 Your VAT No.: CHE-030.006.295 MWST
 VAT Invoice 00001
 Please find below our invoice for the following:
 # Item Quantity Price VAT Line total
-1 | 24-port network switch 4 440.00/pc 8.1%| 1'760.- Fr.
+1 24-port network switch 4 440.00/pc 8.1 % 1'760.- Fr.
 JUR-149
-2 Industrial PC 3 2'600.00/pc| 8.1% 7'800.- Fr.
+2 Industrial PC 3 2'600.00 / pc 8.1 % 7'800.- Fr.
 JUR-218
-3 Control cable 5 x 1.5 mm? 50 7.45 / metres! 8.1% 372.50 Fr.
-| JUR-706
-4 Power supply 24 V DC, 10 A 1 110.00/pc| 8.1% ALO En
+3 Control cable 5 x 1.5 mm² 50 7.45/ metres 8.1 % 372.50 Fr.
+JUR-706
+4 Power supply 24 V DC, 10 A 1 110.00/pc 8.1 % 110.- Fr.
 JUR-348
 Subtotal 10'042.50
 VAT at 8.1 % on 10'042.50 813.44
@@ -30,5 +31,8 @@ Amount due 10'855.94 Fr.
 Please pay within 10 days of the invoice date.
 Payment due: 05.04.2026
 Thank you for your business.
-Jura bernois Electronics Särl Phone 025 741 41 39 Account (IBAN JID Pla £ iuriediction: S
+Jura bernois Electronics Sàrl Phone 025 741 41 39 Account (IBAN): UID: Place of jurisdiction: Saint-
+Avenue des Alpes 121 E-mail info@jura-bernois- CH13 1583 3708 3439 5576 9 CHE-862.230.955 MWST Imier.
+2610 Saint-Imier electronics.ch
+Website www.jura-bernois-
 electronics.ch

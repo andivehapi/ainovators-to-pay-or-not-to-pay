@@ -1,11 +1,13 @@
 --- page 1 ---
-Page 1 of2
+Page 1 of 2
+MW
 Martinoli Waste Management Sagl
 Via Luini 73
 CH-6814 Lamone
-Tel. +41 (0)14 526 1495 Email accounts@martinoli-waste-management.com Web www.martinoli-waste-management.com
-Your reference:  ORD-462800 Elsinore Research AG
-Delivered on: 30.04.2024 Attn: Accounts Payable
+Tel. +41 (0)14 526 14 95 Email accounts@martinoli-waste-management.com Web www.martinoli-waste-management.com
+Your reference: ORD-462800 Elsinore Research AG
+Attn: Accounts Payable
+Delivered on: 30.04.2024
 Austrasse 39
 CH-4052 Basel
 Your VAT No.: CHE-030.006.295 MWST
@@ -14,38 +16,35 @@ Tax Invoice
 Invoice number: 00001
 Dear Sir or Madam,
 We are pleased to invoice you for the following:
-SEY-529 Expenses and disbursements 24.00 / flat REA |
-[2 |sEv9g1 | Bookkeeping and year-end closing F 135.00 / hr 270.00
-[3 | SEY-917 | Limited statutory audit fee 12 000.00 / flat 12 000.00
-Subtotal 12 294.00 oa
+No. Code Particulars Qty. Rate Fr. Line total Fr.
+1 SEY-529 Expenses and disbursements 1 24.00/flat 24.00
+2 SEY-991 Bookkeeping and year-end closing 2 135.00/hr 270.00
+3 SEY-917 Limited statutory audit fee 1 12 000.00 / flat 12 000.00
+Subtotal 12 294.00 Tax summary
+Tax rate Base Tax
+Tax 995.81 8.1 % 12 294.00 995.81
 Total incl. VAT Fr. 13 289.81
 Please pay within 30 days of the invoice date.
 Please transfer Fr. 13 289.81 by 06.06.2024 to account CH91 1259 9857 6361 2862 6.
 Thank you for your business.
-SEEDE
 Martinoli Waste Management Sagl Tel. +41 (0)14 526 14 95 UID/VAT: CHE-703.932.168 MWST Place of jurisdiction: Lamone.
-Via Luini 73 Email accounts @martinoli-waste-management.com
+Via Luini 73 Email accounts@martinoli-waste-management.com
 6814 Lamone Web www.martinoli-waste-management.com
 --- page 2 ---
 Receipt Payment part Account / Payable to
-Account / Payable to CH91 1259 9857 6361 2862 6
-CH91 1259 9857 6361 2862 6 IDE: = te EF] putin dica Managemen S80)
-Martinoli Waste Management Sagl - LC EL IT H
-Via Luini 73 x n PE ti RECATA fl CH-6814 Lamone
-Choa amolo [3 “+ k x of =" Fry “4 Additional information
-Payable by ; ä_ß L ko; TER. i Tax Invoice 00001
-Elsinore Research AG : + a Ter er
-Austrasse 39 : D n e payable by
-CH-4052 Basel : "!'__":- i =. LE m® Elsinore Research AG
-
-: E mi 5 a Austrasse 39
-
-i CHIC PS CH-4052 Basel
-
-| PRESE je
-
-s n C T
-Currency Amount ' Currency Amount
-CHF 1328981 : CHF 13 289.81
-
+CH91 1259 9857 6361 2862 6
+Account / Payable to Martinoli Waste Management Sagl
+CH91 1259 9857 6361 2862 6
+Via Luini 73
+Martinoli Waste Management Sagl CH-6814 Lamone
+Via Luini 73
+CH-6814 Lamone Additional information
+Payable by Tax Invoice 00001
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 13 289.81 CHF 13 289.81
 Acceptance point

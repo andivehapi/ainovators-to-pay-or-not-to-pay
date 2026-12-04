@@ -4,7 +4,7 @@ Energie Quadri Sagl
 Via Prati 32
 6942 Savosa
 Svizzera
-Telefono +41 (0)42 6786411 E-mail info@energie-quadri.ch W www.energie-quadri.ch
+Telefono +41 (0)42 678 64 11 E-mail info@energie-quadri.ch W www.energie-quadri.ch
 Elsinore Research AG
 Ufficio contabilità
 Austrasse 39
@@ -15,53 +15,64 @@ FATTURA N. 00049 DOCUMENTO DI TRASPORTO BL841482
 CODICE CLIENTE 80.613 DATA 17.05.25
 CONSEGNATO IL 07.05.25 SCADENZA 27.05.25
 Con la presente vi addebitiamo quanto segue:
-| coDICE | ARTICOLO | gral um | PREZZO UN. | IMPONIBILE
-ENE-503 | Teleriscaldamento 3250.00 552.50 Fr.
-| ENE-503 | Teleriscaldamento 5600.00 952.- Fr.
-ENE-503 | Teleriscaldamento 24300.00 4131.- Fr.
-ENE-272 | Energia tariffa bassa 210500.00 48415.- Fr.
-ENE-272 | Energia tariffa bassa 24300.00 fawn [0.23] 5589.-Fr.
-ENE-272 | Energia tariffa bassa 5600.00 1288.- Fr.
-ENE-272 | Energia tariffa bassa 87500.00 20125.- Fr.
-ENE-274 | Energia tariffa alta 87500.00 0.315 | 27562.50 Fr.
-ENE-274 | Energia tariffa alta 3250.00 0.315 1023.75 Fr
-PE roll ESS
+CODICE ARTICOLO Q.TÀ UM PREZZO UN. IMPONIBILE
+ENE-503 Teleriscaldamento 3250.00 kWh 0.17 552.50 Fr.
+27.04.25 · Documento di trasporto BL714331
+ENE-503 Teleriscaldamento 5600.00 kWh 0.17 952.- Fr.
+06.05.25· Documento di trasporto BL837881
+ENE-503 Teleriscaldamento 24300.00 kWh 0.17 4131.- Fr.
+28.04.25· Documento di trasporto BL714403
+ENE-272 Energia tariffa bassa 210500.00 kWh 0.23 48415.- Fr.
+25.04.25· Documento di trasporto BL830557
+ENE-272 Energia tariffa bassa 24300.00 kWh 0.23 5589.- Fr.
+07.05.25· Documento di trasporto BL577174
+ENE-272 Energia tariffa bassa 5600.00 kWh 0.23 1288.- Fr.
+03.05.25· Documento di trasporto BL740027
+ENE-272 Energia tariffa bassa 87500.00 kWh 0.23 20125.- Fr.
+25.04.25·Documento di trasporto BL480278
+ENE-274 Energia tariffa alta 87500.00 kWh 0.315 27562.50 Fr.
+29.04.25·Documento di trasporto BL251532
+ENE-274 Energia tariffa alta 3250.00 kWh 0.315 1023.75 Fr.
 Energie Quadri Sagl Telefono +41 (0)42 678 64 11 IDI: CHE-613.345.573 IVA
 Via Prati 32 E-mail info@energie-quadri.ch
 6942 Savosa W www.energie-quadri.ch
 --- page 2 ---
 2/2
-w ARTICOLO m PREZZO UN. | IMPONIBILE
-ENE-274 | Energia tariffa alta 87500.00 0.315 | 27562.50 Fr.
-ENE-446 | Tassa di base contatore 12.00 | mese | 75.50 906.- Fr.
-ENE-446 | Tassa di base contatore 75.50 226.50 Fr.
-DETTAGLIO VA TOTALE ESCL. IVA 138333.75
-UOTA IVA IMPONIB R A
-ALIQUOTA IVA PONIBILE IMPORTO IVA IMPORTO IVA 11205.03
-8.1% 138333.75 11205.03
+CODICE ARTICOLO Q.TÀ UM PREZZO UN. IMPONIBILE
+05.05.25· Documento di trasporto BL252655
+ENE-274 Energia tariffa alta 87500.00 kWh 0.315 27562.50 Fr.
+03.05.25· Documento di trasporto BL668853
+ENE-446 Tassa di base contatore 12.00 mese 75.50 906.- Fr.
+04.05.25·Documento di trasporto BL341754
+ENE-446 Tassa di base contatore 3.00 mese 75.50 226.50 Fr.
+05.05.25· Documento di trasporto BL626537
+DETTAGLIO IVA TOTALE ESCL. IVA 138333.75
+ALIQUOTA IVA IMPONIBILE IMPORTO IVA IMPORTO IVA 11205.03
+8.1 % 138333.75 11205.03
 TOTALE IVA INCL. 149538.78 Fr.
 Termine di pagamento: 10 giorni netti
 Cordiali saluti
 Energie Quadri Sagl Telefono +41 (0)42 678 64 11 IDI: CHE-613.345.573 IVA
 Via Prati 32 E-mail info@energie-quadri.ch
-6942 Savosa Wwww.energie-quadri.ch
-CORI E E a ne ee le OU Ni à
+6942 Savosa W www.energie-quadri.ch
 Ricevuta Sezione pagamento Conto / Pagabile a
-Z ; CH90 3097 6488 3207 1526 3
-Conto / Pagabile a Ei À dri Sagl
-CH90 3097 6488 3207 1526 3 : EN ee, [0 hades n 590
-Energie Quadri Sagl X eee F LT Hi a nu 5
-Via Prati 32 : nhs JE . # et x avosa
-CH-6942 Savosa | hi rl mx US iterimento
-Riferimento ; — Or Hee! 05 04124 84146 39998 49143 29307
-05 04124 84146 39998 49143 29307 BG, LI + a
-Pagabile da - n 2m; IE pla z D Informazioni supplementari
-Elsinore Research AG i 2h LE Tip: ma 1 Fattura 00049
-Austrasse 39 ; «R De, = È
-CH-4052 Basel | a + rg PA da
-; - rig i x C Elsinore Research AG
-: = FE o P oo Austrasse 39
-i Ok, e Poe Ls CH-4052 Basel
+CH90 3097 6488 3207 1526 3
+Conto / Pagabile a
+CH90 3097 6488 3207 1526 3 Energie Quadri Sagl
+Via Prati 32
+Energie Quadri Sagl CH-6942 Savosa
+Via Prati 32
+CH-6942 Savosa
+Riferimento
+Riferimento 05 04124 84146 39998 49143 29307
+05 04124 84146 39998 49143 29307
+Pagabile da Informazioni supplementari
+Elsinore Research AG Fattura 00049
+Austrasse 39
+CH-4052 Basel Pagabile da
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Valuta Importo Valuta Importo
-CHF 149538.78 ; CHF 149538.78
-Punto di accettazione ;
+CHF 149 538.78 CHF 149 538.78
+Punto di accettazione

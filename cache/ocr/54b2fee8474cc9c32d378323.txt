@@ -1,53 +1,95 @@
 --- page 1 ---
 Michiels Facility Services BV
-+ Place du Marché 94
+Place du Marché 94
 1763 Granges-Paccot
 Switzerland
+Phone +41 (0)13 407 26 13 E office@michiels-facility-services.ch Web www.michiels-facility-services.ch
 Elsinore Research AG
 Accounts Payable
 Austrasse 39
 4052 Basel
 Switzerland
-Y VAT No.: CHE-030.006.295
+Your VAT No.: CHE-030.006.295
 Granges-Paccot, 18.02.2026
 Invoice
-Due dat« 20.03.2026
-We are pleased to invoice you for the following
-eliv 14.02.2026
+Due date: 20.03.2026
+Document no.: 00098
+We are pleased to invoice you for the following:
+Delivered on 14.02.2026
 # Particulars Qty Unit Rate VAT % Amount
-—————— zzz
-1 Machine loT data SIM 6 month(s) 6.00 81% 36.00
-2 Machine loT data SIM 2 months) 6.00 81% 12.00
-3 Machine loT data SIM 3 month(s) 6.00 81% 18.00
-4 Machine loT data SIM 1 month(s) 6.00 81% 6.00
+1 Machine loT data SIM 6month(s) 6.00 8.1% 36.00
+SHA-671
+02.02.2026 - Delivery note 3947975
+2 Machine IoT data SIM 2 month(s) 6.00 8.1% 12.00
+SHA-671
+05.02.2026·Delivery note 8403302
+3 Machine IoT data SIM 3month(s) 6.00 8.1% 18.00
+SHA-671
+11.02.2026·Delivery note 3108778
+4 Machine IoT data SIM 1 month(s) 6.00 8.1% 6.00
+SHA-671
+05.02.2026-Delivery note 6607532
+Michiels Facility Services BV Phone +41 (0)13 407 26 Account: Company UID: Place of jurisdiction:
+Place du Marché 94 13 CH9226841251653604339 CHE-887.055.177 Granges-Paccot.
+1763 Granges-Paccot E office@michiels-facility-
+services.ch
+Web www.michiels-
+facility-services.ch
 --- page 2 ---
-* Particulars Qty Unit Rate VAT % Amount
-5 eyes lof data SIM 3 month(s) 6.00 81% 18.00
-6 : Ma(hme lot = = 12 month(s) 6.00 81% 72.00
-7 | ee : <> 1 monthi(s) 6.00 81% 6.00
-8 | - unlimited mobile plan 1 month(s) 68.50 81% 68.50
-9 | i cus mobile plan 1 monthis) 68.50 81% 68.50
-10 ie fee 1 lumpsum 260.00 81% 260.00
-11 me fee 1 lump sum 260.00 8.1% 260.00
-12 7 = fibre as 1 monthis) 350.00 81% 350.00
-13 | sas nee 3 monthis) 350.00 81% 1050.00
-i così - — 2 monthis) 350.00 81% 700.00
-i = Sam x — 6 monthis) 350.00 81% 2100.00
+# Particulars Qty Unit Rate VAT % Amount
+5 Machine IoT data SIM 3 month(s) 6.00 8.1% 18.00
+SHA-671
+12.02.2026 - Delivery note 6517923
+6 Machine IoT data SIM 12month(s) 6.00 8.1% 72.00
+SHA-671
+03.02.2026 · Delivery note 5601389
+7 Machine loT data SIM 1month(s) 6.00 8.1% 6.00
+SHA-671
+05.02.2026 - Delivery note 5025468
+8 Business unlimited mobile plan 1 month(s) 68.50 8.1% 68.50
+SHA-845
+08.02.2026· Delivery note 7396973
+9 Business unlimited mobile plan 1 month(s) 68.50 8.1% 68.50
+SHA-845
+12.02.2026 · Delivery note 7539154
+10 Activation fee 1 lump sum 260.00 8.1% 260.00
+SHA-441
+08.02.2026 · Delivery note 2523885
+11 Activation fee 1 lump sum 260.00 8.1% 260.00
+SHA-441
+12.02.2026 - Delivery note 6704325
+12 10 Gbit/s fibre internet 1 month(s) 350.00 8.1% 350.00
+SHA-547
+05.02.2026 - Delivery note 8329449
+13 10 Gbit/sfibre internet 3 month(s) 350.00 8.1% 1'050.00
+SHA-547
+02.02.2026· Delivery note 1760614
+14 10 Gbit/s fibre internet 2 month(s) 350.00 8.1% 700.00
+SHA-547
+11.02.2026 - Delivery note 3336820
+15 10 Gbit/s fibre internet 6 month(s) 350.00 8.1% 2'100.00
+SHA-547
+Michiels Facility Services BV Phone +41 (0)13 407 26 Account: Company UID: Place of jurisdiction:
+Place du Marché 94 13 CH9226841251653604339 CHE-887.055.177 Granges-Paccot.
+1763 Granges-Paccot E office@michiels-facility-
+services.ch
+Web www.michiels-
+facility-services.ch
 --- page 3 ---
-Li Particulars Qty Unit Rate VAT % Amount
-TT RAT IR a pi its mn»
-16 10 Gbit/s fibre internet 12 month(s) 350.00 81% 4200.00
-ak Net amount 9225.00 €
-VAT % VAT
-ser VAT 747.23
-81% 922500 74723 TEL ME
-Total incl. VAT 9972.23 €
+Particulars Qty Unit Rate VAT % Amount
+02.02.2026 · Delivery note 1718615
+16 10 Gbit/s fibre internet 12 month(s) 350.00 8.1% 4'200.00
+SHA-547
+11.02.2026·Delivery note 5336865
+VAT summary Net amount 9'225.00 €
+VAT % Net VAT VAT 747.23
+8.1% 9'225.00 747.23
+Total incl. VAT 9'972.23 €
 Payment terms: 30 days net
-QAR
-Thus O A
-arte Pager
-IRE
-* -0
-[OH te
-We appreciate your business
-Place du Marché 94 i TEL j
+We appreciate your business.
+Michiels Facility Services BV Phone +41 (0)13 407 26 Account: Company UID: Place of jurisdiction:
+Place du Marché 94 13 CH9226841251653604339 CHE-887.055.177 Granges-Paccot.
+1763 Granges-Paccot E office@michiels-facility-
+services.ch
+Web www.michiels-
+facility-services.ch

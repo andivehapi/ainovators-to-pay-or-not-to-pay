@@ -1,11 +1,11 @@
 --- page 1 ---
-H Telephone +41 99 122 94 12
-BBeffa & Nessi SA Email sales@bbeffa-nessi.ch
-Via ai Ronchi 43 Website www.bbeffa-nessi.ch
+BBeffa & Nessi SA Telephone +41 99 122 94 12
+Via ai Ronchi 43 Email sales@bbeffa-nessi.ch
+Website www.bbeffa-nessi.ch
 6963 Pregassona
 Switzerland
 UID/VAT: CHE-392.800.406 VAT
-BBeffa & Nessi SA Via ai Ronchi 43 - 6963 Pregassona À
+BBeffa & Nessi SA · Via ai Ronchi 43· 6963 Pregassona
 Elsinore Research AG
 Austrasse 39
 4052 Basel
@@ -13,34 +13,35 @@ Switzerland
 YOUR VAT NO.: CHE-030.006.295 VAT
 Pregassona, 21.12.2025
 Invoice 0088/2025
-YOUR ORDER CUSTOMER NUMBER CONTACT PAY BY
-84940/05 D157935 W. Solari 19.02.2026
+YOUR ORDER: 84940/05; CUSTOMER NUMBER: D157935; CONTACT: W. Solari; PAY BY: 19.02.2026
 Thank you for your order. We invoice you as follows:
 ITEM QUANTITY RATE FR. VAT % LINE TOTAL FR.
 VCI anti-corrosion bags, pack of 250 36 180.00/ea 8.1% 6480.00
 BEF-526
 TAX SUMMARY SUBTOTAL 6480.00
-: VAT % NET AMOUNT _VAT AMOUNT VAT AMOUNT 524.88
-8.1% 6480.00 524.88 SAS eine
+VAT % NET AMOUNT VAT AMOUNT
+VAT AMOUNT 524.88
+8.1% 6480.00 524.88
 AMOUNT DUE Fr. 7004.88
 Kind regards
-Place of jurisdiction Pregassona
+Place of jurisdiction: Pregassona.
 --- page 2 ---
-Receipt i Payment part Account / Payable to
-Account / Payable to i CH72 3125 5012 0901 2398 9
-CH72 3125 5012 0901 2398 9 i Gi; fiato SMIL pa Gh
-BBeffa & Nessi SA x res ros od ps ue
-Via ai Ronchi 43 a Pepe ta af st
-CH-6963 Pregassona 34 . l'_ Ra [Lee T ida
-Reference Se “La HE 06 86059 84067 35256 67962 93019
-06 86059 84067 35256 67962 93019 i Lx hi — Mat
-Payable by : Dra - O} Additional information
-Elsinore Research AG ; Ape rE ane "È Invoice 0088/2025
-Austrasse 39 ; u‘ - A di
-i = = ee = Payable by
-CH-4052 Basel ; 1 n ÉD Et Elsinore Research AG
-e iO LE de Austrasse 39
-; '-'- A cr Me CH-4052 Basel
-Currency Amount i Currency Amount
-CHF 7004.88 i CHF 7004.88
-Acceptance point -
+Receipt Payment part Account / Payable to
+CH72 3125 5012 0901 2398 9
+Account / Payable to BBeffa & Nessi SA
+CH72 3125 5012 0901 2398 9
+BBeffa & Nessi SA Via ai Ronchi 43
+Via ai Ronchi 43 CH-6963 Pregassona
+CH-6963 Pregassona Reference
+Reference 06 86059 84067 35256 67962 93019
+06 86059 84067 35256 67962 93019
+Payable by Additional information
+Elsinore Research AG Invoice 0088/2025
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 7 004.88 CHF 7 004.88
+Acceptance point

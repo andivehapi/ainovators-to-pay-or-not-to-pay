@@ -1,59 +1,61 @@
 --- page 1 ---
 Pag. 1/2
-. CT Tel +41 (0)85 275 22 70
-e Carrzozeria Lucchini SA E-mail contatto@carrzozeria-lucchini.ch
+Carrzozeria Lucchini SA Tel +41 (0)85 275 22 70
+E-mail contatto@carrzozeria-lucchini.ch
 Via Bosco 128 Sito www.carrzozeria-lucchini.ch
-Bi 6500 Bellinzona
+6500 Bellinzona
 Svizzera
-Carrzozeria Lucchini SA - Via Bosco 128 - 6500 Bellinzona
+Carrzozeria Lucchini SA· Via Bosco 128 · 6500 Bellinzona
 Elsinore Research AG
 Ufficio contabilità
 Austrasse 39
 4052 Basel
 Svizzera
-N. IVA cliente: CHE-030.006.295 IVA
-Bellinzona, 14.03.2025
+N. IVA cliente: CHE-030.006.295IVA
+Bellinzona,14.03.2025
 Fattura
-Num. fattura Data di scadenza Periodo di riferimento
-00001 24.03.2025 01.02.2025 - 28.02.2025
+Num. fattura: 00001; Data di scadenza: 24.03.2025; Periodo di riferimento: 01.02.2025-28.02.2025
 Vostro referente DDT n.
 E. Pellandini LS-715026
-Descrizione articolo Codice Quantità PU; rsa Imponibile
+Descrizione articolo Codice Quantità P.U. Aliquota Imponibile
+IVA
 Leasing furgone CAR-241 6.00 mesi 475.00 A 2'850.00
-04.03.2025 - DDT n. LS-492019
+04.03.2025 ·DDT n.LS-492019
 Leasing furgone CAR-241 3.00 mesi 475.00 A 1'425.00
-03.03.2025 - DDT n. LS-974718
+03.03.2025 · DDT n. LS-974718
 Leasing furgone CAR-241 3.00 mesi 475.00 A 1'425.00
-02.03.2025 - DDT n. LS-861521
+02.03.2025 ·DDT n. LS-861521
 Presentazione al collaudo CAR-674 1.00 forfait 165.00 A 165.00
 A = IVA 8.10%
-eo Imponibile Fr. 5'865.00
-Aliquota IVA Netto Imposta.
-8.10% 5'865.00 475.07 clash 7
+Dettaglio IVA Imponibile Fr. 5'865.00
+Aliquota IVA Netto Imposta
+Imposta 475.07
+8.10% 5'865.00 475.07
 Importo totale Fr. 6'340.07
 Termine di pagamento: 10 giorni netti
 Distinti saluti
-Carrzozeria Lucchini SA - Via Bosco 128 - 6500 Bellinzona - Tel +41 (0)85 275 22 70 - E-mail
-contatto@carrzozeria-lucchini.ch - Sito www.carrzozeria-lucchini.ch - IDI: CHE-205.486.680 IVA - Foro
+Carrzozeria Lucchini SA · Via Bosco 128 · 6500 Bellinzona · Tel +41 (0)85 275 22 70 · E-mail
+contatto@carrzozeria-lucchini.ch· Sito www.carrzozeria-lucchini.ch ·IDI: CHE-205.486.680 IVA ·Foro
 competente: Bellinzona.
 --- page 2 ---
-Ricevuta i Sezione pagamento Conto / Pagabile a
-ß : CH94 3096 0489 5369 7221 9
-Conto / Pagabile a c ia L hini SA
-CH94 3096 0489 5369 7221 9 : [a] Ept To ID) ali: 5 “its
-Carrzozeria Lucchini SA T A 0 WE Der. SSIS
-Via Bosco 128 ; Tire Et Ea Cure CH-6500 Bellinzona
-CH-6500 Bellinzona AT Li Le ra piferimento
-Riferimento ee te = tite 92 01373 76895 00826 05100 19439
-92 01373 76895 00826 05100 19439 | Se fet id
-Pagabile da Fs o Ca! at CS Informazioni supplementari
-Elsinore Research AG : RTS TC: t A Fattura 00001
-A ; ST a a
-pie ; -u'ill +0. PI pagabile da
-CH-4052 Basel i ®C 5 3
-: ere Cr Usi, “ pr,” Elsinore Research AG
-: . ir, 4 LÉ . fus Austrasse 39
-i IDE bird ee ore Lee” — CH-4052 Basel
-Valuta Importo f Valuta Importo
-CHF 6 340.07 : CHF 6340.07
+Ricevuta Sezione pagamento Conto / Pagabile a
+CH94 3096 0489 5369 7221 9
+Conto / Pagabile a
+CH94 3096 0489 5369 7221 9 Carrzozeria Lucchini SA
+Carrzozeria Lucchini SA Via Bosco 128
+CH-6500 Bellinzona
+Via Bosco 128
+CH-6500 Bellinzona
+Riferimento
+Riferimento 92 01373 76895 00826 05100 19439
+92 01373 76895 00826 05100 19439
+Pagabile da Informazioni supplementari
+Elsinore Research AG Fattura 00001
+Austrasse 39
+CH-4052 Basel Pagabile da
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Valuta Importo Valuta Importo
+CHF 6 340.07 CHF 6 340.07
 Punto di accettazione

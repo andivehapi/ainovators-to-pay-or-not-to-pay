@@ -1,37 +1,47 @@
 --- page 1 ---
-Kunz Waste Management GmbH . Telephone 070 797 25 59
-Sagererstra 16 E-mail baling Khkunz-waste management cf
-4900 Langenthal W werw kun?-waste-management h
+Page 1/2
+Kunz Waste Management GmbH Telephone 070 797 25 59
+Sägereistrasse 16 E-mail billing@kunz-waste-management.ch
+W www.kunz-waste-management.ch
+4900 Langenthal
 Switzerland
 Date of supply 17.12.2025 Elsinore Research AG
 Austrasse 39
 4052 Basel
 Switzerland
 Invoice 0067/2025
-Date of issue 18.122025
+Date of issue 18.12.2025
 Due date 01.02.2026
-We are pleased to invoice you for the following
+We are pleased to invoice you for the following:
 Service Quantity UoM Unit cost VAT rate Total
-Deep cleaning of production hall 480 m' 5.80 8.1% 2'784.-
-Window cleaning 1.5 h 63.50 8.1% 95.25
-10 m’ container rental 1 months 140.00 8.1% 140.-
+Deep cleaning of production hall 480 m² 5.80 8.1 % 2'784.-
+KUN-413
+Window cleaning 1.5 h 63.50 8.1 % 95.25
+KUN-743
+10 m³ container rental 1 months 140.00 8.1 % 140.-
 KUN-842
-Subtotal 3°@19.25 Fr.
-VAT at 8.1 % on 3019.25 244.56
-invoice total 3'263.81 Fr.
+Subtotal 3'019.25 Fr.
+VAT at 8.1 % on 3'019.25 244.56
+Invoice total 3'263.81 Fr.
+Kunz Waste Management Gmb· Sägereistrasse 16 - 4900 Langenthal Telephone 070 797 25 59 - E-mail biing@kunz-waste-management.ch
+Company UID: CHE-044 574.950 MWST - Place of jurisdiction: Langenthal
 --- page 2 ---
-Receipt i Payment part Account | Payable to
-È di } CHI9 3161 6229 6881 3856 2
-CH19 3161 6229 6881 3856 2 ; [DE HIT FEAR] Spore Management Gb
-Kunz Waste Management GmbH be ba ToT) a Sager
-Sagererstrasse 16 ï evel ee 21 CH-4900 Langenthai
-CH-4900 Langenthai j wire VE
-Reterence ; aa LIL i PA 79 02226 23233 90893 77828 69733
-79 02226 23233 90893 77828 69733 | FAI TRI
-Payetto by ; A ; + ts (ATH Additional information
-Elsinore Research AG j LS rh re PE RA Invoice 0067/2025
-Austrasse 39 | LIRE RASE ©
-CH-4052 Base! i = "È dae de hes
-î Na Pato Austrasse 39
-; [D LT RL ee CH-4052 Basel
-CHF 326381 i CHE 32638
+Receipt Payment part Account / Payable to
+CH19 3161 6229 6881 3856 2
+Account / Payable to Kunz Waste Management GmbH
+CH19 3161 6229 6881 3856 2
+Kunz Waste Management GmbH Sägereistrasse 16
+Sägereistrasse 16 CH-4900 Langenthal
+CH-4900 Langenthal Reference
+Reference 79 02226 23233 90893 77828 69733
+79 02226 23233 90893 77828 69733
+Payable by Additional information
+Elsinore Research AG Invoice 0067/2025
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 3 263.81 3 263.81
+Acceptance point

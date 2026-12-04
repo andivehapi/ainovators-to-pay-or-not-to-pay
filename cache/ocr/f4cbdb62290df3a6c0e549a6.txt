@@ -1,10 +1,9 @@
 --- page 1 ---
 Lehmann GmbH Tel. +41 54 483 72 31
-L ei Mail office@lehmann.ch
-Lehmann sensi = Web www.lehmann.ch
-8050 Zurich
+Mail office@lehmann.ch
+Lehmann 8050 Zürich Luzernerstrasse 61 Web www.lehmann.ch
 Schweiz
-Lehmann GmbH - Luzernerstrasse 61 - 8050 Zürich FAKTURADATUM 10.04.2026
+Lehmann GmbH·Luzernerstrasse 61·8050 Zürich FAKTURADATUM 10.04.2026
 Elsinore Research AG RECHNUNG NR. 2026-0008
 z. Hd. Kreditorenbuchhaltung
 Austrasse 39
@@ -13,65 +12,67 @@ Schweiz
 IHRE MWST-NR.: CHE-030.006.295
 Rechnung 2026-0008
 Sehr geehrte Damen und Herren
-Fur die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
-PERIODE 01.03.2026 - 31.03.2026 - KUNDEN-NR. K-66285 - BESTELLDATUM 06.03.2026
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+PERIODE 01.03.2026-31.03.2026·KUNDEN-NR. K-66285·BESTELLDATUM 06.03.2026
 LEISTUNG ARTIKELNUMMER MENGE ME EINZELPREIS MWST GESAMT
-LSVA-Zuschlag LEH-861 1.00 Psch. 145.00 81% 145.00
-Treibstoffzuschlag LEH-950 1.00 Psch. 18.00 81% 18.00
-Stückgutversand LEH-271 112.50 kg 1258.1590 140.63
-04.04.2026 - Lieferschein-Nr. 89606-8
-Stückgutversand LEH-271 1250.00 kg 125 220: 90; 156250
-03.04.2026 - Lieferschein-Nr. 40815-5
-Stückgutversand LEH-271 75.00 kg 125 81% 93:75
-02.04.2026 : Lieferschein-Nr. 50009-6
-Stückgutversand LEH-271 18.60 kg 25281906 2325
-03.04.2026 - Lieferschein-Nr. 37888-4
-Stückgutversand LEH-271 2 480.00 kg 1.25 8.1% 3100.00
+LSVA-Zuschlag LEH-861 1.00 Psch. 145.00 8.1 % 145.00
+Treibstoffzuschlag LEH-950 1.00 Psch. 18.00 8.1 % 18.00
+Stückgutversand LEH-271 112.50 kg 1.25 8.1 % 140.63
+04.04.2026·Lieferschein-Nr.89606-8
+Stückgutversand LEH-271 1 250.00 kg 1.25 8.1 % 1 562.50
+03.04.2026·Lieferschein-Nr.40815-5
+Stückgutversand LEH-271 75.00 kg 1.25 8.1 % 93.75
+02.04.2026·Lieferschein-Nr.50009-6
+Stückgutversand LEH-271 18.60 kg 1.25 8.1 % 23.25
+03.04.2026·Lieferschein-Nr.37888-4
+Stückgutversand LEH-271 2 480.00 kg 1.25 8.1 % 3 100.00
 Lehmann GmbH Tel. +41 54 483 72 31 UID-NR.: CHE-245.092.086
 Luzernerstrasse 61 Mail office@lehmann.ch
 8050 Zürich Web www.lehmann.ch
 --- page 2 ---
 LEISTUNG ARTIKELNUMMER MENGE ME EINZELPREIS MWST GESAMT
-29.03.2026 - Lieferschein-Nr. 59561-6
-Stückgutversand LEH-271 75.00 kg 1.25 8.19 93.75
-04.04.2026 - Lieferschein-Nr. 45366-7
-Stückgutversand LEH-271 2.50 kg 125 81% 3513
-07.04.2026 - Lieferschein-Nr. 40074-9
-Stückgutversand LEH-271 400.00 kg 1.25 81% 500.00
-31.03.2026 - Lieferschein-Nr. 58096-6
-Stückgutversand LEH-271 512.30 kg 1.25 81% 640.38
-09.04.2026 : Lieferschein-Nr. 67996-0
-Stückgutversand LEH-271 4.80 kg 195% 81% 6.00
-02.04.2026 - Lieferschein-Nr. 85674-1
-Zollabfertigung LEH-639 1.00 Psch. 50.00 81% 50.00
-30.03.2026 : Lieferschein-Nr. 65582-2
-Zollabfertigung LEH-639 1.00 Psch. 50.00 81% 50.00
-08.04.2026 - Lieferschein-Nr. 58948-0
-MWST-ZUSAMMENSTELLUNG EE
-_MWST_BEMESSUNGSGRUNDLAGE _STEUERBETRAG_
-8.1% 6 426.39 520.54
-=...
+29.03.2026·Lieferschein-Nr.59561-6
+Stückgutversand LEH-271 75.00 kg 1.25 8.1 % 93.75
+04.04.2026·Lieferschein-Nr.45366-7
+Stückgutversand LEH-271 2.50 kg 1.25 8.1 % 3.13
+07.04.2026·Lieferschein-Nr.40074-9
+Stückgutversand LEH-271 400.00 kg 1.25 8.1 % 500.00
+31.03.2026·Lieferschein-Nr.58096-6
+Stückgutversand LEH-271 512.30 kg 1.25 8.1 % 640.38
+09.04.2026·Lieferschein-Nr.67996-0
+Stückgutversand LEH-271 4.80 kg 1.25 8.1 % 6.00
+02.04.2026·Lieferschein-Nr.85674-1
+Zollabfertigung LEH-639 1.00 Psch. 50.00 8.1 % 50.00
+30.03.2026·Lieferschein-Nr.65582-2
+Zollabfertigung LEH-639 1.00 Psch. 50.00 8.1 % 50.00
+08.04.2026·Lieferschein-Nr.58948-0
+MWST-ZUSAMMENSTELLUNG NETTOBETRAG CHF 6 426.39
+MWST BEMESSUNGSGRUNDLAGE STEUERBETRAG
+STEUERBETRAG 520.54
+8.1 % 6 426.39 520.54
+ZU BEZAHLEN CHF 6 946.93
 ZAHLBAR BIS: 25.05.2026
+Lehmann GmbH Tel. +41 54 483 72 31 UID-NR.: CHE-245.092.086
 Luzernerstrasse 61 Mail office@lehmann.ch
 8050 Zürich Web www.lehmann.ch
 --- page 3 ---
-Empfangsschein i Zahlteil Konto / Zahlbar an
-Kônio j Zahibes an ; CH22 3003 8301 5082 1128 4
-CH22 3003 8301 5082 1128 4 ; E = l a, DRE E Lenmann GmbH
-Lehmann GmbH $ eco lodi “naar 61
-Luzernerstrasse 61 \ ra ot x TE É ä üricl
-CH-8050 Zürich Tate Bir jer Hes SHE
-Referenz i rm chi : A es 80 50088 09597 23056 62144 84387
-80 50088 09597 23056 62144 84387 | ray Lp oi Oo
-Zahlbar durch : 10 ey Fr. [ro de of Zusätzliche Informationen
-Elsinore Research AG : Taian = CEA 7, it Rechnung 2026-0008
-
-i ALS SET. Pl Elsinore Research AG
-
-; F Falle Bag Austrasse 39
-
-: E C CH-4052 Basel
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH22 3003 8301 5082 1128 4
+Konto / Zahlbar an
+CH22 3003 8301 5082 1128 4 Lehmann GmbH
+Lehmann GmbH Luzernerstrasse 61
+Luzernerstrasse 61 CH-8050 Zürich
+CH-8050 Zürich
+Referenz
+Referenz 80 50088 09597 23056 62144 84387
+80 50088 09597 23056 62144 84387
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 2026-0008
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Währung Betrag Währung Betrag
-CHF 6946.93 ; CHF 6946.93
-
+CHF 6 946.93 CHF 6 946.93
 Annahmestelle

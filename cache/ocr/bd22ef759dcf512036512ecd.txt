@@ -1,41 +1,47 @@
 --- page 1 ---
 Page 1 sur 2
-Tél +41 95 009 29 03
-“sm aang SA Courriel info@hotels-leman.com
-Versobi W www.hotels-leman.com
+Hôtels Léman SA Tél +41 95 009 29 03
+Courrielinfo@hotels-leman.com
+HL Rue des Moulins 88 W www.hotels-leman.com
+1290 Versoix
 Suisse
-Hôtels Léman SA - Rue des Moulins 88 - 1290 Versoix
-Elsi R hAG Dea de facture —
-Comptabilité fournisseurs N° de livraison LS-754
-Austrasse 39 Date de commande 03.08.2025 |
-4052 Basel Date de prestation 07.09.2025 |
+Hôtels Léman SA·Rue des Moulins 88·1290 Versoix
+Elsinore Research AG Date de facture 07.09.2025
+Comptabilité fournisseurs N° de livraison LS-754799
+Austrasse 39 Date de commande 03.08.2025
+4052 Basel Date de prestation 07.09.2025
 Suisse Réf. client K-42514
-N° facture 0057/2025
+N°facture 0057/2025
 Facture
 Madame, Monsieur,
-Nous nous permettons de vous facturer :
-
-Description e P.U. Montant HT
-it ii d RR ee
-|1 |Dinermenu | 10.00| 50.50 / pièce(s)| EUR 505.00|
-
+Nous nous permettons de vous facturer:
+N° Description Qté P.U. Montant HT
+1 Dîner menu 10.00 50.50 / pièce(s) EUR 505.00
+HOT-358
 Récapitulatif TVA Total HT 505.00
-en cause Montant total EUR 505.00
+Taux TVA Base imposable TVA TVA 40.91
+8.10% 505.00 40.91
+Montant total EUR 505.00
 Date d'échéance: 17.09.2025
-| Hôtels Léman SA - Rue des Moulins 88 - 1290 Versoix - Tél +41 96 009 29 03 - Courtel inlo@hotels loman com. W wwwholelelemancom NT IDE. —
-CHE-844.252 864 TVA
+Hôtels Léman SA · Rue des Moulins 88· 1290 Versoix · Tél +41 95 009 29 03 · Courriel info@hotels-leman.com· W www.hotels-leman.com· N° IDE:
+CHE-844.252.864TVA
 --- page 2 ---
-..........N...................................„..?..................................................................................................................................
-Récépissé ; Section paiement Compte | Payable à
-Compte | Payable $ CH58 3059 2499 2410 1211 1
-CHE 3050 2409 2410 1211 1 e ina EA TE] neo ere
-Hotels Léman SA X pe HET AH AL compiva
-otte i sati USF: dede. 7737542 25211 90256 82623 40124
-77 37542 25211 90256 82623 40124 ; TEE) + À ue
-: a 4 Petter: Oy Informations supplémentaires
-renin [+ tts a
-CH-4052 Basel ; = + nt Payable par
-i 7 CME ene M Elsinore Research AG
-i prio pro Austrasse 39
-[i] e tagli CH-4052 Basel
-EUR 505.00 i EUR 505.00
+Récépissé Section paiement Compte / Payable à
+CH58 3059 2499 2410 1211 1
+Compte / Payable à Hôtels Léman SA
+CH58 3059 2499 2410 1211 1 Rue des Moulins 88
+Hôtels Léman SA CH-1290 Versoix
+Rue des Moulins 88
+CH-1290 Versoix Référence
+Référence 77 37542 25211 90256 82623 40124
+77 37542 25211 90256 82623 40124
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 0057/2025
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+EUR 505.00 EUR 505.00
+Point de dépôt

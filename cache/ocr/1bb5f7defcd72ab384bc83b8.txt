@@ -1,53 +1,88 @@
 --- page 1 ---
 Page 1/2
-Tel +41 78 427 38 52
+TeL +41 78 427 38 52 E-mail billing@mottier-machining.ch Mottier Machining Sàrl
+www.mottier-machining.ch Rue Saint-Pierre 32
 1950 Sion
 Switzerland
-E Elsinore Research AG
-n 19.03.2024 08.04.2024 00001 À
-ei Period 01.02.2024 - 29.02.2024
+Elsinore Research AG
+Austrasse39
+4052 Basel
+Switzerland
+Invoice
+Issue date: 19.03.2024; Payment due: 08.04.2024; Document no.: 00001
+Period 01.02.2024-29.02.2024
 Details Quantity Unit cost Total
-———  zTcrcrrr- r&
-Hardening and tempering 236.80 3.10/kg Fr. 734.08
-MOT-198 5 da ;
+Hardening and tempering 236.80 3.10/kg Fr.734.08
+MOT-198
 Powder coating RAL 7035 365.00 31.50/sqm Fr. 11'497.50
-MOT-538 S ;
-MOA ACT: TI i ss PB a ae
-Powder coating RAL 7035 1'200.00 31.50/sqm Fr. 37°800.00
-MOT-538 È E EE S RINO N MII
-- a SIT las
-Powder coating RAL 7035 365.00 31.50/sqm Fr. 11'497,50
-MOT-538 AIA AIA
-‘00032024 Delivery na &L2084) _____P—_—_——rP———_—r——r—rPP—_—T—T—_—_—_——————————— e
-Black anodising 1.00 5.35 / pe Fr. 5.35
-er
-14.03.2024 - Delivery no. BL134741
-Black anodising 150.00 5.35/ pc Fr. 802.50
+MOT-538
+07.03.2024 - Delivery no. BL897922
+Powder coating RAL 7035 1'200.00 31.50/sqm Fr.37'800.00
+MOT-538
+05.03.2024- Delivery no. BL136739
+Powder coating RAL 7035 365.00 31.50/sqm Fr. 11'497.50
+MOT-538
+06.03.2024-Delivery no. BL288447
+Black anodising 1.00 5.35/pc Fr.5.35
 MOT-649
-05.03.2024 - Delivery no. BL129691
-Black anodising 500.00 5.35/ pc Fr. 2675.00
+14.03.2024 · Delivery no. BL134741
+Black anodising 150.00 5.35/pc Fr.802.50
 MOT-649
-04.03.2024 . Detivery no. BL284732
+05.03.2024 - Delivery no. BL129891
+Black anodising 500.00 5.35/pc Fr. 2'675.00
+MOT-649
+04.03.2024 - Delivery no. BL284732
 Wire EDM 24.00 91.50/hr Fr. 2'196.00
-dee 5 _— "; "FF «"#"#©"©"©"©"=©" — (ee...
-Wire EDM 2 10.00 9150/hr Fr.91500 _
-SR prensa gie ae eke Sei Sa RA
-Riga us MTS RR o a E
-ERROR Sa Ces ee Rp QUER N gees
-VE
-ee A a COREA o shat pato
-CCR EGR I NI
+MOT-685
+09.03.2024- Delivery no. BL795187
+Wire EDM 10.00 91.50/hr Fr.915.00
+MOT-685
+11.03.2024 - Delivery no. BL273753
+80.00 140.00/hr Fr. 11'200.00
+5-axis CNC milling
+MOT-959
+07.03.2024 - Delivery no. BL926200
+0.50 140.00/hr Fr.70.00
+5-axis CNC milling
+MOT-959
+14.03.2024 Delivery no. BL.773824
+Tel. +41 78 427 38 52 VAT No.:CHE-464.856.000 Place of jurisdiction: Sion
+Mottier Machining Sarl
+Rue Saint-Pierre 32 E-mail billing@mottier-machining.ch
+1950 Sion www.mottier-machining.ch
 --- page 2 ---
-i Saris CNC miling 10.00 140.00 / hr Fr. 1'400.00
-94.03.2024 - Delivery na BL384174
-hited aluminium part to drawing 36.00 48.00 / pc Fr. 1728.00
-E ou mue 8232003
-six 6753093 > VAT amount 6'684.20 ese di
-i RI enna ert tata dé Ber i.
-Cristo ser | SET 3: f ay ©1950 Son ee aS
-RF44 7814 9228 2258 i HE Ame EUX RF4478149228 2258 mi
-man À . ES Neo ia, Additional Re
-; + “WO Na SE
-i a] EI } A: Austrasse 39 eae
-oF 0920513 i CHE 9920513 Si
-SESIA (cede sat x
+Page 2/2
+Details Quantity Unit cost Total
+5-axis CNC milling 10.00 140.00/hr Fr. 1'400.00
+MOT-959
+04.03.2024 - Delivery no. BL384174
+Milled aluminium part to drawing 36.00 48.00/pc Fr. 1'728.00
+MOT-212
+VAT summary Net total 82'520.93
+VAT % Base VAT amount VAT amount 6'684.20
+8.1% 82'520.93 6'684.20
+Invoice total Fr. 89'205.13
+Payment terms: 20 days net
+Kind regards
+Mottier Machining Sart Tel. +41 78 427 38 52 VAT No.: CHE-464.856.000 Place of jurisdiction: Sion.
+Rue Saint-Pierre 32 E-mail billing@mottier-machining.ch
+1950 Sion www.mottier-machining.ch
+Receipt Payment part Account / Payable to
+Account / Payable to CH84 1738 1373 1120 9330 4
+CH84 1738 1373 1120 9330 4 Mottier Machining Sarl
+Mottier Machining Sarl Rue Saint-Pierre 32
+Rue Saint-Pierre 32 CH-1950 Sion
+CH-1950 Sion
+Reference
+Reference RF44 7814 9228 2258
+RF44 7814 9228 2258
+Payable by Additional information
+Elsinore Research AG Invoice 00001
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 89 205.13 CHF 89 205.13
+Acceptance point

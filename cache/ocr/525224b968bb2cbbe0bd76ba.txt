@@ -1,21 +1,85 @@
 --- page 1 ---
-mumwn
+Page 1/2
+Almedia Connect Unipessoal Lda.
+Rua da Zona Industrial, 70
 3000-150 Coimbra
-Portugsi
-1723576777
-W
-Web
+Portugal
+T235767771
+E-mailaccounts@almedia-connect-unipessoal.pt
+Web www.almedia-connect-unipessoal.pt
 Elsinore Research AG
-F 3r e Department
-a 26a
-invoice
-ta item Quantity UoM Rate€ VAT Line total €
-6 10 Gbit/s fibre nternet 12 month(s 3950 B1% à 760.06
-7 10 Gbit/s fibre nternet z months 395.00 81% 1185.00
-wiss VAT N
+Finance Department
+Austrasse 39
+4052 Basel
+Switzerland
+Invoice
+Issue date Document no. Date of supply
+5 June 2026 00099 3 June 2026
+Item Quantity UoM Rate € VAT Line total €
+10 Gbit/s fibre internet 1 month(s) 395.00 8.1% 395.00
+ALM-650
+25 May 2026 - Delivery no. BL350228
+2 10 Gbit/s fibre internet 1 month(s) 395.00 8.1% 395.00
+ALM-650
+25 May 2026 - Delivery no. BL482577
+3 10 Gbit/s fibre internet 3 month(s) 395.00 8.1% 1,185.00
+ALM-650
+22 May 2026 - Delivery no. BL393675
+4 10 Gbit/s fibre internet 1 month(s) 395.00 8.1% 395.00
+ALM-650
+31 May 2026 - Delivery no. BL444584
+5 10 Gbit/s fibre internet 3 month(s) 395.00 8.1% 1,185.00
+ALM-650
+31 May 2026 - Delivery no. BL315162
+6 10 Gbit/s fibre internet 12 month(s) 395.00 8.1% 4,740.00
+ALM-650
+24 May 2026 - Delivery no. BL875395
+7 10 Gbit/s fibre internet 3 month(s) 395.00 8.1% 1,185.00
+ALM-650
+29 May 2026 - Delivery no. BL423055
+Almedia Connect Unipessoal Lda. T 235 767 771 Swiss VAT No. NIPCPT236531948
+Rua da Zona Industrial, 70 E-mail accounts@almedia-connect- CHE-621.442.370 Share capital EUR
+3000-150 Coimbra unipessoal pt 50.000
+Web www.almedia-connect-unipessoal.pt Registered office
+Coimbra
 --- page 2 ---
-a item Quantity UoM Rate€ VAT Linetotal€
+Page 2/2
+Item Quantity UoM Rate € VAT Line total €
+8 Activation fee 1 flat 50.00 8.1% 50.00
+ALM-301
+31 May 2026 - Delivery no. BL373669
+9 Activation fee 1 flat 50.00 8.1% 50.00
+ALM-301
+25 May 2026 - Delivery no. BL490121
+10 Activation fee 1 flat 50.00 8.1% 50.00
+ALM-301
+26 May 2026 - Delivery no. BL922975
+11 Activation fee 1 flat 50.00 8.1% 50.00
+ALM-301
+2 June 2026 - Delivery no. BL383844
+12 Activation fee 1 flat 50.00 8.1% 50.00
+ALM-301
+31 May 2026 - Delivery no. BL919728
+13 EU roaming charges 1 flat 99.50 8.1% 99.50
+ALM-618
+3 June 2026- Delivery no. BL958682
+14 EU roaming charges 1 flat 99.50 8.1% 99.50
+ALM-618
+23 May 2026 - Delivery no. BL719397
+Tax summary
 VAT Net amount VAT
+8.1% 9.929.00 804.25
+Total before VAT 9,929.00
+VAT 804.25
 Balance due 10,733.25 €
-ATTO
-ID) SO
+Payment due: 5 July 2026
+Bank details
+IBAN: PT50 8825 5468 9699 2357 4526 7
+SWIFT/BIC:FLUJPTWE
+Scan to pay
+Kind regards
+Aimedia Connect Unipessoal Lda T 235 767 771 Swiss VAT No. NIPCPT236531948
+Rua da Zona Industrial, 70 E-mail accounts@almedia-connect- CHE-621.442.370 Share capital EUR
+3000-150 Coimbra unipessoal pt 50.000
+Web www.almedia-connect-unipessoal.pt Registered office:
+Coimbra

@@ -1,47 +1,54 @@
 --- page 1 ---
 Recyclage Berset SA
-Rue de l'Industrie 149 ® Recyclage Berset
+Rue de l'Industrie 149 Recyclage Berset
 CH-1003 Lausanne
 Tél +41 (0)38 459 19 69
 Courriel info@recyclage-berset.ch
 Site www.recyclage-berset.ch
-Recyclage Berset SA - Rue de l'Industrie 149 - 1003 Lausanne
-R
+Recyclage Berset SA · Rue de l'Industrie 149 - 1003 Lausanne
 Elsinore Research AG
-Gai bilité
+Service comptabilité
 Austrasse 39
 CH-4052 Basel
 N° TVA client: CHE-030.006.295
 Facture
-N° facture Date de facturation À Payer avant le
-0057/2025 02.11.2025 01.01.2026
+N° facture: 0057/2025; Date de facturation: 02.11.2025; À payer avant le: 01.01.2026
 Madame, Monsieur,
-S i Période facturée 01.10.2025 — 31.10.2025 - Réf. client K-47169 . N° de livraison 8877256 -
-Ta Traité par T. Seydoux
+Période facturée 01.10.2025 – 31.10.2025 · Réf. client K-47169 · N° de livraison 8877256 
+Traité par T. Seydoux
 Prix unitaire Total
-Description Réf. uantité
-sg ee CHF CHF
-Essuie-mains en Papier, carton REC-166 200.00 54.50/ 10’900.00 È n°
-pièce(s) Re
-Sous-total 10'900.00 0
-TVA 8.1% sur 10’900.00 882.90 B
-Merci de virer CHF 11’782.90 d'ici au 01.01.2026 sur le compte ..;
-Nous vous remercions de votre confiance. SER aie
-Recyclage Berset SA . Rue de l'Industrie 149 - 1003 Lausanne - Tél +4) jel info@recyclage-berset.ch Rev
+Description Réf. Quantité
+CHF CHF
+Essuie-mains en papier, carton REC-166 200.00 54.50 / 10'900.00
+pièce(s)
+Sous-total 10'900.00
+TVA 8.1% sur 10'900.00 882.90
+Total CHF 11'782.90
+Merci de virer CHF 11'782.90 d'ici au 01.01.2026 sur le compte
+CH20 3158 2498 3403 3895 6.
+Nous vous remercions de votre confiance.
+Recyclage Berset SA · Rue de l'Industrie 149 · 1003 Lausanne · Tél +41 (028450 rriel info@recyclage-berset.ch
+·Site www.recyclage-berset.ch·N°TV
 --- page 2 ---
-22 || Récépissé ' cmoazlsa 2408.340836966
-pr i ni creare Recyclage Berset SA
-.… À Cris | OMS accro
-Rue de l'industrie 149 . Mega HE aa CH-1003 Lausanne
-Référence | Ad a es e È. 93 73117 51495 41330 68182 08367
-oes 93 73117 51495 41330 68182 08367 i fp Lite.
-oe Payable par i O _'l_'-._-.ﬂ_ Informations supplémentaires
-
-oe Elsinore Research AG | PE TTI ia © Facture 0057/2025
-; Austrasse 39 : A HE PTE D.
-
-C4-4082 bel NPR LS |] MC Payable par
-: mr J TELL Austrasse 39
-; -.-r s CH-4052 Basel
-CHF 1178290 i CHF 1178290
-Point de dépôt i
+Récépissé Section paiement Compte / Payable à
+CH20 3158 2498 3403 3895 6
+Compte / Payable à
+CH20 3158 2498 3403 3895 6 Recyclage Berset SA
+Rue de l'Industrie 149
+Recyclage Berset SA
+CH-1003 Lausanne
+Rue de l'Industrie 149
+CH-1003 Lausanne
+Référence
+Référence 93 73117 51495 41330 68182 08367
+93 73117 51495 41330 68182 08367
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 0057/2025
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+CHF 11 782.90 CHF 11 782.90
+Point de dépôt

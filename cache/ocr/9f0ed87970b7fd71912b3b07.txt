@@ -1,34 +1,49 @@
 --- page 1 ---
-Donau Getärnke GmbH 3 stiro
+Donau Getärnke GmbH Tel +352 69 32 04 65
+Everkauf@donau-getaernke.com
+Stadtstraße 14
+W www.donau-getaernke.com
+1100 Wien
+Österreich
 Elsinore Research AG
-Kreditorenbuchhaltung LEISTUNGSDATUM 28. Mai 2026
-Austrasse 39 AUFTRAGSDATUM 16. Mai 2026
-4052 Basel SACHBEARBEITER R. Ries
+Kreditorenbuchhaltung LEISTUNGSDATUM: 28. Mai 2026
+Austrasse 39 AUFTRAGSDATUM: 16. Mai 2026
+4052 Basel SACHBEARBEITER: R. Ries
 Schweiz RECHNUNGSNUMMER: 0047/2026
-FALLIGKEITSDATUM 21. Juni 2026
+FÄLLIGKEITSDATUM: 21. Juni 2026
 Wien, 1. Juni 2026
 Rechnung
-Vielen Dank für thren Auftrag. Wir berechnen Ihnen wie folgt
-POS. ARTIKEL ARTIKELBEZEICHNUNG ANZ. | EINH. E-PREIS BETRAG
-1 DON-383 Gipfeli, 50 Stick 3,00 | St 52,00 156,00
-2 DON-963 Kaffeebohnen 1 kg 150,00 | St 28,00 4.200,00
-3 DON-963 Kaffeebohnen 1 kg 25,00 | St 28,00 700,00
-u DON-963 Kaffeebohnen ı kg 2,00 | St 28,00 56,00
-5 DON-963 Kaffeebohnen 1 kg 1,00 | St 28,00 28,00
-6 DON-344 Sandwichpiatte, 20 Stück 500,00 | st 62,00 | 31.000,00
-7 DON-978 Früchtekorb Büro 50,00 | st 35,50 1.775,00
-8 DON-978 Früchtekorb Büro 5,00 | St 35,50 177,50
-9 DON-978 Früchtekorb Büro 48,00 | St 35,50 1.704,00
-10 DON-978 Früchtekorb Büro 30,00 | st 35,50 1.065,00
+Vielen Dank für Ihren Auftrag. Wir berechnen Ihnen wie folgt:
+POS. ARTIKEL ARTIKELBEZEICHNUNG ANZ. EINH. E-PREIS BETRAG
+1 DON-383 Gipfeli, 50 Stück 3,00 St. 52,00 156,00
+2 DON-963 Kaffeebohnen 1 kg 150,00 St. 28,00 4.200,00
+21. Mai 2026 · Lieferschein 35436-6
+3 DON-963 Kaffeebohnen 1 kg 25,00 St. 28,00 700,00
+24. Mai 2026 · Lieferschein 26348-8
+4 DON-963 Kaffeebohnen 1 kg 2,00 St. 28,00 56,00
+24. Mai 2026 · Lieferschein 16758-2
+5 DON-963 Kaffeebohnen 1 kg 1,00 St. 28,00 28,00
+28. Mai 2026 · Lieferschein 96066-8
+6 DON-344 Sandwichplatte, 20 Stück 500,00 St. 62,00 31.000,00
+7 DON-978 Früchtekorb Büro 50,00 St. 35,50 1.775,00
+16. Mai 2026 · Lieferschein 36482-9
+8 DON-978 Früchtekorb Büro 5,00 St. 35,50 177,50
+18. Mai 2026 · Lieferschein 99095-9
+9 DON-978 Früchtekorb Büro 48,00 St. 35,50 1.704,00
+23. Mai 2026 · Lieferschein 31160-2
+10 DON-978 Früchtekorb Büro 30,00 0St. 35,50 1.065,00
+23. Mai 2026 · Lieferschein 48790-8
+Donau Getärnke GmbH - Stadtstraße 14 - 1100 Wien · Tel +352 69 32 04 65 · E verkauf@donau-getaernke.com - W www donau-getaernke com - MWST:
+CHE-795.634.046
 --- page 2 ---
-ZWISCHENSUMME 40.861,50 EUR MEHRWERTSTEUE!
+ZWISCHENSUMME 40.861.50 EUR MEHRWERTSTEUER
 STEUER 1.062,40 MWST-SATZ BASIS STEUER
-SS + 1 k 26% 4086150 106240
+2.6% 40.861.50 1.062,40
 TOTAL INKL. MWST 41.923,90 EUR
 Zahlungsbedingungen: 20 Tage netto
 KONTOVERBINDUNG
-KONTO: LUS7 3738 6385 1232 9886
+KONTO:LU57 3738 6385 1232 9886
 BIC: GRASLUJI
-Mit freundiichen GrùBen
-Donau Getarnke GmbH Stadtstrafle 14 1100 Wien Tel +352 69 32 04 CE E verkaut Da Mu gQetaernne n Wwe à a getae me MWST
-HE -796 634 DE
+Mit freundlichen Grüßen
+Donau Getärnke GmbH - Stadtstraße 14 - 1100 Wien - Tel +352 69 32 04 65 · E verkauf@donau-getaernke.com · W www donau-getaernke.com - MWST:
+CHE-795.634.046

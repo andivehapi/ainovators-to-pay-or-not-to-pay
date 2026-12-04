@@ -1,42 +1,63 @@
 --- page 1 ---
-12
-ed Energie Quadri Sagl
-; z Via Prati 32
-; 6942 Savoas
+1/2
+Energie Quadri Sagl
+Via Prati 32
+6942 Savoas
 Svizzera
 Telefono +41 (0)42 678 64 11 E-mail info@energie-quadri.ch W www.energie-quadri.ch
 Elsinore Research AG
 Ufficio contabilità
 Austrasse 39
-: i 4052 Basel
-G Svizzera
-A ee FATTURA N. 00088 DOCUMENTO DI TRASPORTO BL716454
-ceo) CODICE CLIENTE 80.613 DATA 17.03.26
-Ra CONSEGNATO IL 09.03.26 SCADENZA 27.03.26
-CAS ENE-457 | Garanzia di origine energia verde 1840.00
-ae Fe 58.03.26 : Documento di trasporto BL754775
-+03
-«sc 76.02.26 - Documento di trasporto BL765791
-26.02.26 - Documento di trasporto BL347174
+4052 Basel
+Svizzera
+Fattura
+FATTURA N. 00088 DOCUMENTO DI TRASPORTO BL716454
+CODICE CLIENTE 80.613 DATA 17.03.26
+CONSEGNATO IL 09.03.26 SCADENZA 27.03.26
+Con la presente vi addebitiamo quanto segue:
+CODICE ARTICOLO Q.TÀ UM PREZZO UN. IMPONIBILE
+ENE-457 Garanzia di origine energia verde 48250.00 kWh 0.012 579.- Fr.
+05.03.26 · Documento di trasporto BL520353
+ENE-457 Garanzia di origine energia verde 1840.00 kWh 0.012 22.08 Fr.
+08.03.26· Documento di trasporto BL754775
+ENE-272 Energia tariffa bassa 8420.00 kWh 0.23 1936.60 Fr.
+25.02.26 · Documento di trasporto BL796482
+ENE-272 Energia tariffa bassa 18760.00 kWh 0.23 4314.80 Fr.
+26.02.26· Documento di trasporto BL765791
+ENE-446 Tassa di base contatore 1.00 mese 75.50 75.50 Fr.
+26.02.26 · Documento di trasporto BL906194
+ENE-446 Tassa di base contatore 3.00 mese 75.50 226.50 Fr.
+26.02.26· Documento di trasporto BL347174
 DETTAGLIO IVA TOTALE ESCL. IVA 7154.48
-ALIQUOTA IVA IMPONIBILE IMPORTOIVA JMPORTO IVA 579.51
-Energie Quadri Sagl Telefono +41 (0)42 678 64 11 IDI: CHE-673.345.573 IVA >
+ALIQUOTA IVA IMPONIBILE IMPORTO IVA IMPORTO IVA 579.51
+8.1 % 7154.48 579.51
+TOTALE IVA INCL. 7733.99 Fr.
+Energie Quadri Sagl Telefono +41 (0)42 678 64 11 IDI: CHE-673.345.573 IVA
 Via Prati 32 E-mail info@energie-quadri.ch
+6942 Savoas W www.energie-quadri.ch
 --- page 2 ---
-SC Termine di pagamento: 10 giorni netti
+2/2
+Termine di pagamento: 10 giorni netti
 Cordiali saluti
 Energie Quadri Sagl Telefono +41 (0)42 678 64 11 IDI: CHE-673.345.573 IVA
 Via Prati 32 E-mail info@energie-quadri.ch
-6942 Savoas w www.energie-quadri.ch
-ea oo
-Ricevuta i Sezione pagamento Conto / Pagabile a
-i CH90 3097 6488 3207 1526 3
-Conto / Pagabile a i Energie Quadri Sagl
-CH90 3097 6488 3207 1526 3 i | ae 40} Via Prati 32
-Energie Quadri Sag! x _J OSH re
-Via Prati 32 i Set aes cri ai
-64 26419 03477 69139 07611 45066 i (ein fey! ERI
-ba | TERA gt Oe ] Fattura 00088
-erge ; i a he Ar LE Pr Pagabile da e
-| À Gar Car LE pad] Austrasse 39 erie
-i ee
+6942 Savoas W www.energie-quadri.ch
+Ricevuta Sezione pagamento Conto / Pagabile a
+CH90 3097 6488 3207 1526 3
+Conto / Pagabile a Energie Quadri Sagl
+CH90 3097 6488 3207 1526 3 Via Prati 32
+Energie Quadri Sagl CH-6942 Savoas
+Via Prati 32
+CH-6942 Savoas Riferimento
+Riferimento 64 26419 03477 69139 07611 45066
+64 26419 03477 69139 07611 45066
+Informazioni supplementari
+Pagabile da Fattura 00088
+Elsinore Research AG
+Austrasse 39 Pagabile da
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Valuta Importo Valuta Importo
+CHF 7 733.99 CHF 7 733.99
+Punto di accettazione

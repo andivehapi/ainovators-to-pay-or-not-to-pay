@@ -1,59 +1,85 @@
 --- page 1 ---
-Kronborg Energie AG Be ll
-<> Hauptstrasse 28
-CH-8580 Amriswil ;
-kunft M. Egli
-Elsinore Research AG 77818/74
+Kronborg Energie AG Tel +41 41 439 50 32
+E-Mail verkauf@kronborg-energie.ch
+Hauptstrasse 28
+Web www.kronborg-energie.ch
+CH-8580 Amriswil
+Kronborg Energie AG · Hauptstrasse 28 · 8580 Amriswil Auskunft M. Egli
+Elsinore Research AG Bestellnummer 77818/74
 z. Hd. Kreditorenbuchhaltung
 Austrasse 39
 CH-4052 Basel
 Rechnung
+Rechnungsnummer Rechnungsdatum
 00009 18. April 2026
 Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
-i Sera it ‚. MWST
-
-Position Text Mng. Einheit Einzelpreis % Total
-1 Fernwärme 64100 kWh 0.135 8.1% 8'653.50
-2 Fernwärme 36'800 kWh 0.135 8.1%  4'968.00
-3 Fernwärme 87500 kWh 0.135 8.1% 11'812.50
-4 Fernwärme 87500 kWh 0.135 8.1% 11'812.50
+MWST
+Position Text Mng. Einheit Einzelpreis Total
+0%
+1 Fernwärme 64'100 kWh 0.135 8.1% 8'653.50
+KRO-336
+18. April 2026 · Lieferung Nr. BL903791
+2 Fernwärme 36'800 kWh 0.135 8.1%4'968.00
+KRO-336
+18. April 2026· Lieferung Nr. BL778169
+3 Fernwärme 87'500 kWh 0.135 8.1% 11'812.50
+KRO-336
+9. April 2026 · Lieferung Nr. BL446279
+4 Fernwärme 87'500 kWh 0.135 8.1% 11'812.50
+KRO-336
+16. April 2026 · Lieferung Nr. BL613785
 5 Netznutzung 87'500 kWh 0.096 8.1% 8'400.00
+KRO-754
+13. April 2026 · Lieferung Nr. BL148740
+Kronborg Energie AG Tel +41 41 439 50 32 Unternehmens-Nr.: CHE-676.848.037 Gerichtsstand ist Amriswil.
+Hauptstrasse 28 E-Mailverkauf@kronborg-energie.ch
+8580 Amriswil Web www.kronborg-energie.ch
 --- page 2 ---
-e __ MWST
-Position Text Mng. Einheit Einzelpreis % Total
-6 Netznutzung g'420 kWh 0.096 8.1% 808.32
-7 Netznutzung 3'250 kWh 0.096 8.1% 312.00
-8 Erdgas 18'760 kWh 0.16 81% 3'001 .60
+MWST Total
+Position Text Mng. Einheit Einzelpreis 0%
+8'420 kWh 0.096 8.1% 808.32
+6 Netznutzung
+KRO-754
+13. April 2026 - Lieferung Nr. BL733367
+3'250 kWh 0.096 8.1% 312.00
+7 Netznutzung
+KRO-754
+6. April 2026 · Lieferung Nr. BL782122
+8 Erdgas 18'760 kWh 0.16 8.1% 3'001.60
+KRO-220
 9 Trinkwasser 410 m3 2.15 2.6% 881.50
+KRO-863
+7. April 2026· Lieferung Nr. BL684286
 10 Trinkwasser 410 m3 2.15 2.6% 881.50
+KRO-863
+6. April 2026 · Lieferung Nr. BL853829
 Zwischensumme CHF 39'718.92
 MWST 8.1% von 49'768.42 4'031.24
+MWST 2.6% von 1'763.00 45.84
 Total inkl. MWST CHF 55'608.50
-Zahtt : 18. Mai 2026
+Zahlbar bis: 18. Mai 2026
+Kronborg Energie AG Tel +41 41 439 50 32 Unternehmens-Nr.: CHE-676.848.037 Gerichtsstand ist Amriswil.
+Hauptstrasse 28 E-Mail verkauf@kronborg-energie.ch
+8580 Amriswil Web www.kronborg-energie.ch
+0
+银
 --- page 3 ---
-.‚......„.*......._...„......_....‚.._.4......A_..l‚......._..„...._._...‚......„......_..‚........„................._............„......„.„...............„...................
-
-Empfangsschein i Zahiteil Konto / Zahlbar an
-CET ENTRE : CH66 3185 6854 7238 9290 7
-
-: . Kronborg Energie AG
-CH66 3185 6854 7238 9290 7 ‘ D Tal
-Kronborg Energie AG $ [reti o DE TL. ID) Hauptstrasse 28
-Hauptstrasse 28 ; +7 At of A; È 3 CH-8580 Amriswil
-CH-8580 Amriswil } 2 A] ti ET À Le CNE
-Reterenz ; LH | aries ict © 77136 86456 72492 96464 31371
-68 77136 86456 72492 96464 31371 : 24 yal - + Fot
-Zahibar durch er o nr dt | ‘Che - D -C Zusätzliche Informationen
-Elsinore Research AG : Pr arb (1. weet: I Rechnung 00009
-Austrasse 39 i “HT po eta E
-CH-4052 Basel ; PEA furs A, oo ie Ia Zahlbar durch
-
-: SL Ca 3 fhe x Elsinore Research AG
-
-î + Oi Var - Austrasse 39
-
-: E AI N CH-40852 Basel
+Empfangsschein Zahlteil Konto / Zahlbar an
+Konto / Zahlbar an CH66 3185 6854 7238 9290 7
+CH66 3185 6854 7238 9290 7 Kronborg Energie AG
+Kronborg Energie AG Hauptstrasse 28
+Hauptstrasse 28 x CH-8580 Amriswil
+CH-8580 Amriswil
+Referenz
+Referenz 68 77136 86456 72492 96464 31371
+68 77136 86456 72492 96464 31371
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 00009
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Währung Betrag Währung Betrag
-CHF 55 608.50 : CHF 55 608.50
-
+CHF 55 608.50 CHF 55 608.50
 Annahmestelle

@@ -1,39 +1,49 @@
 --- page 1 ---
-v2
+1/2
 Tecnica Mombelli SA
 Via Bellinzona 46
-CH-6928 Manno È
-Tei 012 230 81 58 E-mail info@tecnica-mombelli com Sito www.tecnica-mombelli.com :
-teceice Mi SA: Vi Betinsona EST
+CH-6928 Manno
+Tel 012 230 81 58 E-mail info@tecnica-mombelli.com Sito www.tecnica-mombelli.com
+Tecnica Mombelli SA - Via Bellinzona 46 - 6928 Manno
 Elsinore Research AG
 Alla c.a. contabilità fornitori
 Austrasse 39
 CH-4052 Basel
 Fattura
-DATA EMISSIONE 191.24
-SCADENZA 1912.24
+DATA EMISSIONE 19.11.24
+SCADENZA 19.12.24
 N. FATTURA 00063
 Gentili Signori,
 PRATICA GESTITA DA T. Pedrazzini
-RIGA ARTICOLO ARTICOLO QTA UNITÀ PREZZO CHF TOTALE CHF :
-1 TEC-455  Servomotore 15 kW 5 pz 700.00 3'500.00
+RIGA ARTICOLO ARTICOLO QTÀ UNITÀ PREZZO CHF TOTALE CHF
+1 TEC-455 Servomotore 1,5 kW 5 pz. 700.00 3'500.00
 CASTELLETTO IVA SUBTOTALE 3'500.00
-IMPOSTA 283.50
-see 1 —
+ALIQUOTA IMPONIBILE IMPOSTA IMPOSTA 283.50
+8.1% 3'500.00 283.50
 IMPORTO TOTALE CHF 3'783.50
 Condizioni di pagamento: 30 giorni netto
 Ringraziando per la fiducia, porgiamo distinti saluti.
-li Se tt
-Tecnica Mombelli SA Tel 012 230 8158
-ares E-mail info@tecnica-mombell. IDI/IVA: CHE-036.818.831 IVA
-0028 Hanno Sito rois —
+Tecnica Mombelli SA Tel 012 230 81 58
+Via Bellinzona 46 IDI/IVA: CHE-036.818.831 IVA
+E-mail info@tecnica-mombelli.com
+6928 Manno Sito www.tecnica-mombelli.com
 --- page 2 ---
-ee are
-Via Bellinzona 46 X art m LE in CS CH-6928 Manno ee
-MeL tes n DE 495134011579 22504 20936 75381
-49 51340 11579 22504 29936 75381 i PAAR. te
-pagabile loc + Mao pement
-] 0052 000 ee | i mafe Pagabileda
-El SSA ; "LL. Austrasse 39
-CHE 378350 È CHE 378350
-Punto di accettazione i
+Ricevuta Sezione pagamento Conto / Pagabile a
+CH90 3166 6636 4960 7768 5
+Conto / Pagabile a Tecnica Mombelli SA
+CH90 3166 6636 4960 7768 5 Via Bellinzona 46
+Tecnica Mombelli SA CH-6928 Manno
+Via Bellinzona 46
+CH-6928 Manno Riferimento
+Riferimento 49 51340 11579 22504 29936 75381
+49 51340 11579 22504 29936 75381
+Informazioni supplementari
+Pagabile da Fattura 00063
+Elsinore Research AG
+Austrasse 39 Pagabile da
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Valuta Importo Valuta Importo
+CHF 3 783.50 3 783.50
+Punto di accettazione

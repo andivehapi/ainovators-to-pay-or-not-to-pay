@@ -1,38 +1,51 @@
 --- page 1 ---
-Page 1 / 2 i
-otels Leman SA
-i i btels Léman SA - Rue des Moulins 88 - 1290 Versoix
-RÉF. CLIENT 57.655 laden ha h AG
-DATE DE PRESTATION 30.04.2025 |austrasse 39
-BL N° LS-956536 14052 Basel
-a NUMERO DE FACTURE 0032/2025 Suisse
-Ng DATE DE FACTURATION 07.05.2025
-M À PAYER AVANT LE 17.05.2025
+Page 1 / 2
+ôtels Léman SA Tél 079 802 81 96
+Rue des Moulins 88 Courrielcomptabilite@otels-leman.ch
+Sitewww.otels-leman.ch
+1290 Versoix
+Suisse
+ôtels Léman SA · Rue des Moulins 88 . 1290 Versoix
+RÉF. CLIENT 57.655 Elsinore Research AG
+DATE DE PRESTATION 30.04.2025 Austrasse 39
+BL N° LS-956536 4052 Basel
+NUMÉRO DE FACTURE 0032/2025 Suisse
+DATE DE FACTURATION 07.05.2025
+À PAYER AVANT LE 17.05.2025
 Facture
-Taxe de séjour HOT-110 | 1.00 pièce(s) | 5.90|0.00%| 5.90!
-DÉTAIL TVA Fa ee Res
-ER 0.00% 5.90 0.00 Speen?
-GERA DI SOUS-TOTAL 5.90
-: MONTANT DE LA TVA 0.00
-TOTAL A PAYER 5.90 €
+PRIX TOTAL
+LIGNE DESCRIPTION RÉF. QTÉ UNIT. TVA LIGNE
+€ €
+1 Taxe de séjour HOT-110 1.00 pièce(s) 5.90 0.00% 5.90
+25.04.2025·BLn°LS-747358
+DÉTAIL TVA
+TVA BASE IMPOSABLE MONTANT DE LA TVA
+0.00% 5.90 0.00
+SOUS-TOTAL 5.90
+MONTANT DE LA TVA 0.00
+TOTAL À PAYER 5.90 €
 Conditions de paiement : 10 jours net
 Nous vous remercions de votre confiance.
-Re ae
-Re. ôtels Léman SA Tél 079 802 81 9 IDE/TVA: CHE-263.443.982
-= | Rue des Moulins 88 Courriel comptabilite@otels-leman.ch
-i 1290 Versoix Site ww.otels-leman.ch
-801
+ôtels Léman SA Tél 079 802 81 96 IDE/TVA: CHE-263.443.982
+Rue des Moulins 88 Courriel comptabilite@otels-leman.ch
+1290 Versoix Site www.otels-leman.ch
 --- page 2 ---
-Dili: sh
-Récépissé ; Section paiement compte Payable PT pes
-COMPA 3017 4560 3848 5739 1 EI EEE] sn
-ôtels Léman SA X Hé corte bp Ab Rue des Moulins 88
-Fue des Mondine 08 N E At ita CH-1290 Versoix
-CH- Versoix i Ewe Tae a ah Référence
-Rétérence i ? ated Pt ae et 29 75893 35245 83236 81812 37590
-29 75893 35245 83236 81812 37590 i MESE Fre AUS
-Payable par os 4 + 4 dd informations supplémentaires
-Eisinore Research AG | ARE re SR Facture 0032/2025
-i FR podere ooo Austrasse 39
-[O pap RE i= CH-4052Basel
-és EUR 5.90 i EUR 590
+Récépissé Section paiement Compte / Payable à
+CH79 3017 4569 3848 5739 1
+Compte / Payable à ôtels Léman SA
+CH79 3017 4569 3848 5739 1 Rue des Moulins 88
+ôtels Léman SA CH-1290 Versoix
+Rue des Moulins 88
+CH-1290 Versoix Référence
+Référence 29 75893 35245 83236 81812 37590
+29 75893 35245 83236 81812 37590
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 0032/2025
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+EUR 5.90 EUR 5.90
+Point de dépôt

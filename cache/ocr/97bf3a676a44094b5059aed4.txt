@@ -1,74 +1,99 @@
 --- page 1 ---
-Bugnon Sarl Tél #41 (0)11 141 25 59
-B u n O n Chemin des Prés 117 ny oe
-1920 Martigny ME
-Suisse
+Bugnon Sàrl Tél +41 (0)11 141 25 59
+E-mailinfo@bugnon.ch
+Chemin des Prés 117
+Bugnon Suisse 1920 Martigny Site www.bugnon.ch
 Elsinore Research AG Date de commande 2024-04-13
 Austrasse 39
 4052 Basel
 Suisse
 N° TVA client: CHE-030.006.295
 Facture
-Facture n° 2024-0036 - Date de facturation 2024-05-12
-e K E)
-[eus | Service selon prescriptions du constructeur | al 940.00 / forf.
-jeucass | Service selon prescriptions du constructeur | al 940.00 / forf.
-[eus | Service selon prescriptions du constructeur [al 940.00 / forf.
-jeucass | Service selon prescriptions du constructeur | al 940.00 / forf.
-[eus | Service selon prescriptions du constructeur 940.00 / forf.
-BUG-200 Changement et stockage des pneus | al 185.00 / forf. Fr. 185.00
-BUG-200 Changement et stockage des pneus 185.00 / forf. Fr. 185.00
-BUG-200 Changement et stockage des pneus | al 185.00 / forf. Fr. 185.00
-BUG-200 Changement et stockage des pneus | al 185.00 / forf. Fr. 185.00
-ro et ET mmm
-Bugnon Sarl Tél +41 (0)11 1412559 IDE: CHE-626.912.325
+Facture n° 2024-0036 · Date de facturation 2024-05-12
+Référence Prestation Qté Prix unit. Montant
+BUG-354 Service selon prescriptions du constructeur 1 940.00/forf. Fr.940.00
+2024-05-03 · Bon de livraison 8670748
+BUG-354 Service selon prescriptions du constructeur 1 940.00/forf. Fr.940.00
+2024-04-26 · Bon de livraison 9085247
+BUG-354 Service selon prescriptions du constructeur 1 940.00/forf. Fr.940.00
+2024-05-05 · Bon de livraison 9667900
+BUG-354 Service selon prescriptions du constructeur 1 940.00/forf. Fr. 940.00
+2024-05-04 · Bon de livraison 4847392
+BUG-354 Service selon prescriptions du constructeur 1 940.00/forf. Fr.940.00
+2024-04-28 · Bon de livraison 3672342
+BUG-371 Main-d'œuvre mécanicien 16 120.00/hrs Fr. 1'920.00
+2024-04-28 · Bon de livraison 7259775
+BUG-371 Main-d'œuvre mécanicien 8 120.00/hrs Fr.960.00
+2024-04-27 · Bon de livraison 6909678
+BUG-371 Main-d'œuvre mécanicien 80 120.00/hrs Fr. 9'600.00
+2024-04-29 · Bon de livraison 2021653
+BUG-200 Changement et stockage des pneus 1 185.00/ forf. Fr. 185.00
+2024-04-26 · Bon de livraison 4913508
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr.185.00
+2024-04-26 · Bon de livraison 4073055
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr.185.00
+2024-05-04 · Bon de livraison 3676577
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr.185.00
+2024-04-25 · Bon de livraison 6515045
+Bugnon Sàrl Tél +41 (0)11 141 25 59 IDE: CHE-626.912.325
 Chemin des Prés 117 E-mail info@bugnon.ch
 1920 Martigny Site www.bugnon.ch
 --- page 2 ---
-CS CS [ [ __ tzu | Monta
-BUG-200 Changement et stockage des pneus - 185.00 / forf. Fr. 185.00
-BUG-200 Changement et stockage des pneus 185.00 / forf. Fr. 185.00
-BUG-200 Changement et stockage des pneus SS 185.00 / forf. Fr. 185.00
-BUG-200 Changement et stockage des pneus | | 185.00 / forf. Fr. 185.00
-BUG-176 Présentation au contréle technique zz 83.50 / forf. | Frg350)
-BUG-176 Présentation au contrôle technique | | 83.50 / forf. | "ssl
-BUG-176 Présentation au contrôle technique IG 83.50 / forf. | = ssl
-BUG-607 Pneu hiver 215/65 R16 C | 36| 145.00 / pc Fr. 5’220.00
-BUG-607 Pneu hiver 215/65 R16 C | so 145.00 / pc Fr. 7'250.00
-BUG-607 Pneu hiver 215/65 R16 C | | 145.00 / pc | Fr14500|
-BUG-607 Pneu hiver 215/65 R16 C | | 145.00 / pc Fr. 3480.00
-BUG-607 Pneu hiver 215/65 R16 C 145.00 / pc Fr. 14’500.00
-BUG-607 Pneu hiver 215/65 R16 C | 250] 145.00 / pc Fr. 36’250.00
-BUG-607 Pneu hiver 215/65 R16 C | 60 145.00 / pc Fr. 8'700.00
+Référence Prestation Qté Prix unit. Montant
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2024-05-04 · Bon de livraison 7772720
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2024-04-30 - Bon de livraison 5362745
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr. 185.00
+2024-05-02 · Bon de livraison 1583652
+BUG-200 Changement et stockage des pneus 1 185.00/forf. Fr.185.00
+2024-05-04 · Bon de livraison 5749701
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr. 83.50
+2024-05-04 · Bon de livraison 3463202
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr. 83.50
+2024-04-27 · Bon de livraison 4889890
+BUG-176 Présentation au contrôle technique 1 83.50/forf. Fr. 83.50
+2024-05-02 · Bon de livraison 7616451
+BUG-607 Pneu hiver 215/65 R16 C 36 145.00/pc Fr. 5'220.00
+2024-05-03 · Bon de livraison 7004194
+BUG-607 Pneu hiver 215/65 R16 C 50 145.00/pc Fr. 7'250.00
+2024-05-04 · Bon de livraison 6703590
+BUG-607 Pneu hiver 215/65 R16 C 1 145.00/pc Fr. 145.00
+2024-05-01 ·Bon de livraison 3324497
+BUG-607 Pneu hiver 215/65 R16 C 24 145.00/pc Fr. 3'480.00
+2024-04-30 · Bon de livraison 2385065
+BUG-607 Pneu hiver 215/65 R16 C 100 145.00/pc Fr.14'500.00
+2024-04-26 · Bon de livraison 5139116
+BUG-607 Pneu hiver 215/65 R16 C 250 145.00/pc Fr.36'250.00
+2024-05-01· Bon de livraison 1557701
+BUG-607 Pneu hiver 215/65 R16 C 60 145.00/pc Fr. 8'700.00
+2024-04-27 · Bon de livraison 1747630
 Total HT 94'455.50
-TVA 8.1% sur 94’455.50 7650.90
-Montant dû Fr. 102’106.40
+TVA 8.1% sur 94'455.50 7'650.90
+Montant dû Fr. 102'106.40
 Échéance: 2024-05-26
 Meilleures salutations
-RC RE N
-Bugnon Sarl Tél +41 (0)11 141 25 59 IDE: CHE-626.912.325
-Chemin des Prés 117 E-mail info@bugnon.ch
+Bugnon Sàrl Tél +41 (0)11 141 25 59 IDE: CHE-626.912.325
+Chemin des Prés 117 E-mailinfo@bugnon.ch
 1920 Martigny Site www.bugnon.ch
 --- page 3 ---
-.....„.....}(........-....-..-.--.-.-..............‚.:‚.„.v...„.....-....-..-..-................„.....‘..„.........-.-..-.-.....................................-..-.--.--..........
-Récépissé i Section paiement Compte / Payable à
-; CH73 3145 2388 4001 1663 5
+Récépissé Section paiement Compte / Payable à
+CH73 3145 2388 4001 1663 5
 Compte / Payable à Bugnon Sàrl
-CH73 3145 2388 4001 1663 5 i = I DE" re" .
-Bugnon Särl $ [a] ° HJ hd (CE et [=] Chemin des Prés 117
-I W , ro CH-1920 Martigny
-Chemin des Prés 117 : Cd Fo d ka TALE
-CH-1920 Martigny ; | aa ites Référence
-Référence . DR LT ce) 56 00259 59634 74723 78379 46499
-56 00259 59634 74723 78379 46499 : re ‘Lite ti
-Payable ; Dire T tate DI =! informations supplémentaires
-svela ; T pb ES Facture 2024-0036
-Elsinore Research AG ; Dr fa : ps be cf
-Austrasse 39 ; = La Pi. tor
-CH-4052 Basel i E1 ca PAR si Payabie par
-; (L, ar: M. er di 7 Elsinore Research AG
-: carlo Ir oy, Austrasse 39
-; E FT ' CE CH-4052 Basel
-Monnaie Montant _ Monnaie Montant
-CHF 102 106.40 ; CHF 102 106.40
+CH73 3145 2388 4001 1663 5
+Chemin des Prés 117
+Bugnon Sàrl
+Chemin des Prés 117 CH-1920 Martigny
+CH-1920 Martigny Référence
+Référence 56 00259 59634 74723 78379 46499
+56 00259 59634 74723 78379 46499
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 2024-0036
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Monnaie Montant Monnaie Montant
+CHF 102 106.40 CHF 102 106.40
 Point de dépôt

@@ -1,25 +1,39 @@
 --- page 1 ---
-2 2 Tel. +41 (0)53 543 98 15
-Vogel Befestigungstechnik GmbH E rechnungen@ vogel befestigungstechnik ch
-Moosstrasse 71 W www.vogel befestigungstechnik ch
+1/2
+Tel. +41 (0)53 543 98 15
+Vogel Befestigungstechnik GmbH Erechnungen@vogel-befestigungstechnik.ch
+Moosstrasse 71 W www.vogel-befestigungstechnik.ch
 CH-4600 Olten
-Elsinore Research AG ihre Referenz PO-919526
-z. Hd. Kreditorenbuchhaltung Kunden-Nr 21.649
+Elsinore Research AG Ihre Referenz PO-919526
+z. Hd. Kreditorenbuchhaltung Kunden-Nr. 21.649
 Austrasse 39 Sachbearbeitung M. Huber
 CH-4052 Basel
 Faktura 0037/2026
+Fakturadatum 21.05.26
 Fälligkeit 20.06.26
-Rechnungsnumme! 0037/2026
-Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung
-Artikelnummer Bezeichnung Mng. | Einh. Stückpreis Steuersatz| Gesamt
-VOG-519 Sicherheitsschuhe S3 10 | Stk 140.00 8.1 %| 1400.00
-VOG-369 Gehòrschutzstòpsel, 200 Paar 1 | Stk 36.00 8.1 % 36.00
-VOG-369 Gehòrschutzstòpsel, 200 Paar 1'000 | Stk 36.00 8.1 % | 36'000.00
-VOG-369 Gehòrschutzstòpsel, 200 Paar 50 | Stk 36.00 8.1%| 1'800.00
-VOG-977 Schnittschutzhandschuhe, Paar 20 | Stk 5.80 8.1% 116.00
-VOG-977 Schnittschutzhandschuhe, Paar 48 | Stk 5.80 8.1 % 278.40
+Rechnungsnummer 0037/2026
+Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
+Artikelnummer Bezeichnung Mng. Einh. Stückpreis Steuersatz Gesamt
+VOG-519 Sicherheitsschuhe S3 10 Stk 140.00 8.1 % 1'400.00
+VOG-369 Gehörschutzstöpsel, 200 Paar 1 Stk 36.00 8.1 % 36.00
+10.05.26·Lieferschein 42237-9
+VOG-369 Gehörschutzstöpsel, 200 Paar 1'000 Stk 36.00 8.1 % 36'000.00
+07.05.26·Lieferschein 18757-0
+VOG-369 Gehörschutzstöpsel, 200 Paar 50 Stk 36.00 8.1 % 1'800.00
+17.05.26·Lieferschein 27411-5
+VOG-977 Schnittschutzhandschuhe, Paar 20 Stk 5.80 8.1 % 116.00
+16.05.26·Lieferschein 35210-3
+VOG-977 Schnittschutzhandschuhe, Paar 48 Stk 5.80 8.1 % 278.40
+13.05.26·Lieferschein 73960-1
+Vogel Befestigungstechnik GmbH Tel. +41 (0)53 543 98 15 MWST-Nr.: CHE-249.058.711 MWST Gerichtsstand ist Olten.
+Moosstrasse 71 E rechnungen@vogel-befestigungstechnik.ch
+4600 Olten W www.vogel-befestigungstechnik.ch
 --- page 2 ---
+2/2
 Total exkl. MWST Fr. 39'630.40
 zuzüglich MWST 8.1 % auf 39'630.40 3'210.06
 Rechnungsbetrag Fr. 42'840.46
 Mit freundlichen Grüssen
+Vogel Befestigungstechnik GmbH Tel. +41 (0)53 543 98 15 MWST-Nr.: CHE-249.058.711 MWST Gerichtsstand ist Olten.
+Moosstrasse 71 E rechnungen@vogel-befestigungstechnik.ch
+4600 Olten W www.vogel-befestigungstechnik.ch

@@ -1,7 +1,7 @@
 --- page 1 ---
-Energie Bettex SA Tél. +41 53 649 26 97
-Rue de l'industrie 121 irriel nptabilite@energie-bettex.ct
-1820 Montreux te www.energie-bettex.ch
+Énergie Bettex SA Tél. +41 53 649 26 97
+Rue de l'Industrie 121 Courriel comptabilite@energie-bettex.ch
+1820 Montreux Site www.energie-bettex.ch
 Suisse
 Elsinore Research AG
 Comptabilité fournisseurs
@@ -10,21 +10,24 @@ Austrasse 39
 Suisse
 IDE CLIENT: CHE-030.006.295
 Facture
-N° DE FACTURE DATE DE COMMANDE PÉRIODE DE PRESTATION TRAITÉ PAR
-0027/2024 18.06.24 01.05.24 - 31.05.24 R. Rey
+N° DE FACTURE: 0027/2024; DATE DE COMMANDE: 18.06.24; PÉRIODE DE PRESTATION: 01.05.24 -31.05.24; TRAITÉ PAR: R. Rey
 DATE DE FACTURATION PAYABLE JUSQU'AU
 30.06.24 10.07.24
 Madame, Monsieur,
-CODE : UNITÉ DE PRIX TOTAL
-LIGNE PRESTATION TE
-ARTICLE Q MESURE EUR LIGNE EUR
-1 Journée de projet consultant CLE-454 15.00 j 1400.00 21000.00
+LIGNE PRESTATION CODE QTÉ UNITÉ DE PRIX TOTAL
+ARTICLE MESURE EUR LIGNE EUR
+1 Journée de projet consultant CLE-454 15.00 j 1'400.00 21'000.00
+09.06.24 · N° de livraison 7354663
 2 Formation des utilisateurs CLE-726 2.00 h 165.00 330.00
+17.06.24· N° de livraison 9679526
 3 Sauvegarde de données en ligne CLE-148 3.00 mois 235.00 705.00
+17.06.24· N° de livraison 4029543
 SOUS-TOTAL 22'035.00
-TVA 8.10% DE 22'035.00 1784.84
-MONTANT DÙ EUR 23'819.84
+TVA 8.10% DE 22'035.00 1'784.84
+MONTANT DÛ EUR 23'819.84
 RELATION BANCAIRE
 COMPTE: NL78 WWXL 3382 5952 57
 CODE BIC/SWIFT: WWXLNLQL
 Avec nos salutations distinguées
+Énergie Bettex SA · Rue de l'Industrie 121· 1820 Montreux·Tél. +41 53 649 26 97· Courriel comptabilite@energie-bettex.ch· Site
+www.energie-bettex.ch·N°IDE:CHE-696.659.781·Forjuridique:Montreux.

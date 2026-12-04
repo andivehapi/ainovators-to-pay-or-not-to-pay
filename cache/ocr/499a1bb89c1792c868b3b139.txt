@@ -1,7 +1,7 @@
 --- page 1 ---
-Yel 441303720034 Gruyyère Equipment SA
-E invoices@gruyyere-equipment.ch Rue du Village 116 ©
-Web www.gruyyere-equipment.ch 1630 Bulle
+Tel.+4130372 0034 Gruyyère Equipment SA
+Einvoices@gruyyere-equipment.ch Rue du Village 116
+Web www.gruyyere-equipment.ch 1630 Bulle GE
 Switzerland
 UID/VAT: CHE-353.619.903 VAT
 Elsinore Research AG
@@ -11,68 +11,67 @@ Austrasse 39
 Switzerland
 Bulle, 2026-05-04
 Invoice
-Payment due 2026-05-18 Invoice number 2026-0001
-Dear Siror Madam,
-Delivery note 88841-9- Service period 2026-04-01 - 2026-04-30
-Line Description Ling Quantity Unit "rice lea ne
+Payment due 2026-05-18 Invoice number2026-0001
+DearSirorMadam,
+Delivery note 88841-9· Service period 2026-04-01- 2026-04-30
+Product Price Tax Total
+Line Description code Quantity Unit CHF rate CHF
 1 Cut-resistant gloves, pair GRU-114 8 ea 11.00 A 88.-
-2026-04-24 - Delivery note 82872-3
+2026-04-24 · Delivery note 82872-3
 2 Cut-resistant gloves, pair GRU-114 50 ea 11.00 A 550.-
-2026-04-29 Delivery note 11255-9
-3 HSS-Co twist drill 8.5 mm GRU-981 50 ea 12.00 A 600.-
-2026-04-26: Delivery note 49748-8
-4 HSS-Co twist drill @ 8.5 mm GRU-981 12 ea 12.00 A 144.-
-2026-05-03 - Delivery note 61093-7
-5 HSS-Co twist drill 8.5 mm GRU-981 24 ea 12.00 A 288.-
-2026-04-22 - Delivery note 13647-2
-6 Torque wrench 20-100 Nm GRU-383 1 ea 14000 A 140.-
-2026-04-23 - Delivery note 90669-2
+2026-04-29· Delivery note 11255-9
+3 HSS-Co twist drill Ø 8.5 mm GRU-981 50 ea 12.00 A 600.-
+2026-04-26 · Delivery note 49748-8
+4 HSS-Co twist drill Ø 8.5 mm GRU-981 12 ea 12.00 A 144.-
+2026-05-03· Delivery note 61093-7
+5 HSS-Co twist drill Ø 8.5 mm GRU-981 24 ea 12.00 A 288.-
+2026-04-22· Delivery note 13647-2
+6 Torque wrench 20-100 Nm GRU-383 1ea 140.00 A 140.-
+2026-04-23 · Delivery note 90669-2
 7 Torque wrench 20-100 Nm GRU-383 25 ea 140.00 A 3'500.-
-2026-04-23 - Delivery note 76226-4
+2026-04-23 · Delivery note 76226-4
 8 Indexable insert CNMG 120408 GRU-227 20 ea 8.30 A 166.-
-2026-04-23 - Delivery note 98422-2
-9 Indexable insert CNMG 120408 GRU-227 200 ea 8.30 A  1'660.-
-2026-05-03 - Delivery note 92235-9
-10 Ear plugs, 200 pairs GRU-699 100 ea 71.50 A 7150.-
-2026-04-24 - Delivery note 52652-3
+2026-04-23 · Delivery note 98422-2
+9 Indexable insert CNMG 120408 GRU-227 200 ea 8.30 A 1'660.-
+2026-05-03 · Delivery note 92235-9
+10 Ear plugs, 200 pairs GRU-699 100 ea 71.50 A 7'150.-
+2026-04-24 · Delivery note 52652-3
 11 Ear plugs, 200 pairs GRU-699 10 ea 71.50 A 715.-
-2026-04-25 - Delivery note 64916-3
+2026-04-25· Delivery note 64916-3
 12 Hex bolt M10 x 40, 8.8 zinc-plated, pack of 100 GRU-211 2 ea 17.50 A 35.-
-2026-04-23 - Delivery note 29138-6
-13 Digital caliper150mm GRU-922 200 ea 53.50 A 10'700.-
+2026-04-23 · Delivery note 29138-6
+13 Digital caliper 150 mm GRU-922 200 ea 53.50 A 10'700.-
 --- page 2 ---
-si Product Price Tax Total
-Line Description uan it
-p code Gent Unit CE va CHF
-2026-04-25 - Delivery note 70781-4
-14 125 mminox cutting discs, pack of 25 GRU-933 8 ea 48.00 A 384.-
-2026-04-24 - Delivery note 32152-4
+Product Price Tax Total
+Line Description code Quantity Unit CHF rate CHF
+2026-04-25 · Delivery note 70781-4
+14 125 mm inox cutting discs, pack of 25 GRU-933 8 ea 48.00 A 384.-
+2026-04-24 · Delivery note 32152-4
 15 125 mm inox cutting discs, pack of 25 GRU-933 60 ea 48.00 A 2'880.-
-2026-04-27 - Delivery note 80168-5
-A=VAT81
-VAT breakdown Nettotal 29'000.-
-Taxrate Taxable amount VAT VAT 2349.
-81% 29000-  2'349.- ——
+2026-04-27· Delivery note 80168-5
+A=VAT8.1%
+VAT breakdown Net total 29'000.-
+Tax rate Taxable amount VAT VAT 2'349.-
+8.1% 29'000.- 2'349.-
 Total CHF31'349.-
 Net 14 days
-.„.......}(........................................:‚...........................................................„............_........................................................
 Receipt Payment part Account / Payable to
-; CH44 3049 0559 6808 0663 3
-POSTUMI Pavenie to ; Gruyyère Equipment SA
-CH44 3049 0559 6808 0663 3 ; E AA . ry J | Rue du Vilage 116
-Gruyyére Equipment SA FR eb Loi
-S } X «pale Elra CH-1630Bulle
-ue du Village 116 EURE LE Ae +
-CH-1630 Bulle i ai eit i+ = Reference
-Reference > oo it c= EE: fa y= 95 07340 09790 69651 09318 55887
-95 07340 09790 69651 09318 55887 : ae. Si e ae
-Payable by i ge AE C Additional information
-Elsinore Research AG | seo) Pa bs tp! ‘a „ Invoice 2026-0001
-Austrasse 39 : A da . FRE oo, By TE
-CH-4052 Basel CET EL" er Ju Payable by
-: bart i 4 » è ete See © Elsinore Research AG
-: n =e «| i A? Go Austrasse 39
-; E L LE. fede  CH-4052 Basel
-Currency Amount ' Currency Amount
-CHF 31 349.00 i CHF 31 349.00
+CH44 3049 0559 6808 0663 3
+Account / Payable to
+CH44 3049 0559 6808 0663 3 Gruyyère Equipment SA
+Gruyyère Equipment SA Rue du Village 116
+CH-1630 Bulle
+Rue du Village 116
+CH-1630 Bulle Reference
+Reference 95 07340 09790 69651 09318 55887
+95 07340 09790 69651 09318 55887
+Payable by Additional information
+Elsinore Research AG Invoice 2026-0001
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 31 349.00 CHF 31 349.00
 Acceptance point

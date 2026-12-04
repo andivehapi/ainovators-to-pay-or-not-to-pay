@@ -1,10 +1,11 @@
 --- page 1 ---
+MK
 Mittelland Kurse GmbH
 Bachstrasse 37
 3008 Bern
 Schweiz
-MWST: CHE-580.139.854
-T024 7188684 E info@mittelland-kurse.ch W www.mittelland-kurse.ch
+MWST:CHE-580.139.854
+T 024 718 86 84 E info@mittelland-kurse.ch W www.mittelland-kurse.ch
 Elsinore Research AG
 Buchhaltung
 Austrasse 39
@@ -12,37 +13,38 @@ Austrasse 39
 Schweiz
 Faktura 0001/2025
 Rechnungsdatum 24.04.2025
-Falligkeitsdatum 04.05.2025
+Fälligkeitsdatum 04.05.2025
 Lieferung Nr. DN 607351
 Ihre Kundennummer 719288
 Rechnung Nr. 0001/2025
 Sehr geehrte Damen und Herren
 Wir erlauben uns, Ihnen folgende Leistungen in Rechnung zu stellen:
-1 MIT-688 Kursgebühr 8 St 1600.00 0% 12800.00
+Position Art.Nr. Text Mng. Einh. Einzelpreis MWST- Satz Betrag
+1 MIT-688 Kursgebühr 8 St. 1600.00 0% 12800.00
 SPS-Programmierung
-2 MIT-894 Prüfungsgebühr Zertifikat 4 St 650.00 0% 2600.00
-Total netto CHF 15400.00
+2 MIT-894 Prüfungsgebühr Zertifikat 4 St. 650.00 0% 2600.00
+Total netto CHF15400.00
 MWST 0% von 15400.00 0.00
-n ———————————————
 Total inkl. MWST CHF 15400.00
 Zahlungskonditionen: 10 Tage netto
-Mit freundlichen Grussen
+Mit freundlichen Grüssen
 --- page 2 ---
-Empfangsschein i Zahlteil Konto / Zahlbar an
-; : CH14 3004 9932 3535 5910 5
-Konto / Zahlbar an :
-H Mittelland Kurse GmbH
-CH14 3004 9932 3535 5910 5 } E Peg Le A [1] serbian
-Mittelland Kurse GmbH ee Beagle pics
-Bachstrasse 37 : lt a u' Ta
-CH-3008 Bern ; r. oa
-Reterenz | Ar eh = +; X 7184886 49464 64602 79449 50225
-71 84886 49464 64602 79449 50225 ; u:;?‚! + parte:
-; des RP EEE LE aktura 0001/2025
-Elsinore Research AG 1 Z Ch fa
-Austrasse 39 i po TS TAS
-CH-4052 Basel i 2% O pil ren ENER
-: DELA: Fa E Isinor
-: — RE bert "J-]%°  Austrasse 39
-H [a] Hp a 7 CH-4052 Basel
-CHF 15 400.00 i CHF — 15 400.00
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH14 3004 9932 3535 5910 5
+Konto / Zahlbar an Mittelland Kurse GmbH
+CH14 3004 9932 3535 5910 5 Bachstrasse 37
+Mittelland Kurse GmbH CH-3008 Bern
+Bachstrasse 37
+CH-3008 Bern Referenz
+Referenz 71 84886 49464 64602 79449 50225
+71 84886 49464 64602 79449 50225
+Zusätzliche Informationen
+Zahlbar durch Faktura 0001/2025
+Elsinore Research AG
+Austrasse 39 Zahlbar durch
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 15 400.00 CHF 15 400.00
+Annahmestelle

@@ -1,51 +1,53 @@
 --- page 1 ---
-T 065 261 92 56
-ie loll Instanghattuna AG E buchhaltung@klettgau-instandhaltung.ch
-8212 Neuhausen am Pheinfall Internet www.klettgau-instandhaltung.ch
+Klettgau Instandhaltung AG T 065 261 92 56
+E buchhaltung@klettgau-instandhaltung.ch
+Gartenstrasse 81
+KI 8212 Neuhausen am Rheinfall Internet www.klettgau-instandhaltung.ch
 Schweiz
 UID: CHE-154.242.131
-Klettgau Instandhaltung AG - Gartenstrasse 81 : 8212 Neuhausen am
-Rheinfall a
+Klettgau Instandhaltung AG· Gartenstrasse 81·8212 Neuhausen am
+Rheinfall
 Elsinore Research AG
 Buchhaltung
 Austrasse 39
 4052 Basel
 Schweiz
 Rechnung 0010/2025
-Rechnungsdatum: 19.12.25
-Falligkeit: 18.01.26
+Rechnungsdatum:19.12.25
+Fälligkeit: 18.01.26
 Beleg-Nr.: 0010/2025
 Besten Dank für Ihren Auftrag. Wir verrechnen Ihnen:
-Leistungsdatum 15.12.25 - Lieferung Nr. 2464292
-Pos. Leistung Mng. Einh. Stückpreis ga Gesamtpreis
-1 Sicherheitsprüfung Krananlage 1.00 Psch. 760.00 8.1% 760.- CHF
+Leistungsdatum 15.12.25·LieferungNr. 2464292
+Pos. Leistung Mng. Einh. Stückpreis MWST- Gesamtpreis
+Satz
+1 Sicherheitsprüfung Krananlage 1.00 Psch. 760.00 8.1% 760.-CHF
 KLE-226
-15.12.25 - Lieferung Nr. 7875932
-2 Anfahrtspauschale 1.00 Psch. 82.00 8.1% 82.- CHF
+15.12.25· Lieferung Nr.7875932
+2 Anfahrtspauschale 1.00 Psch. 82.00 8.1% 82.-CHF
 KLE-349
-15.12.25 : Lieferung Nr. 4501319
-Zwischensumme 842-
+15.12.25·Lieferung Nr.4501319
+Zwischensumme 842.-
 MWST 8.1% von 842.- 68.20
-e E 96.eV
 Totalbetrag 910.20 CHF
 Mit freundlichen Grüssen
 --- page 2 ---
-aio i NERI RI EINE O
-Empfangsschein i Zahlteil Konto / Zahlbar an
-; CH23 1517 4510 5593 0820 8
-Konto / Zahlbar an 7
-CH23 1517 4510 5593 0820 8 E] rep Ho LL, E] ona nia AG
-Klettgau Instandhaltung AG V bay D Le rr 4 |
-Gartenstrasse 81 x 5 a I Ë ta ite fetch J CH-8212 Neuhausen am Rheinfall
-CH-8212 Neuhausen am Rheinfall ; x Do DE Seek Na x Hard
-Referenz : ae a a Te RF85 8823 8444 9685
-RF85 8823 8444 9685 | n è: A
-Zahlbar durch n a I HD a '-_ il L'E, Zusätzliche Informationen
-Elsinore Research AG : Z de Da TE E ? È i Rechnung 0010/2025
-repre . ER Li kr" + Zahibar durch
-: S = n ort: Eh n Es ag Elsinore Research AG
-; do - L' o à E = m0 Austrasse 39
-i Cr 1; CH-4052 Basel
+Empfangsschein Zahlteil Konto / Zahlbar an
+CH23 1517 4510 5593 0820 8
+Konto / Zahlbar an Klettgau Instandhaltung AG
+CH23 1517 4510 5593 0820 8
+Gartenstrasse 81
+Klettgau Instandhaltung AG CH-8212 Neuhausen am Rheinfall
+Gartenstrasse 81
+CH-8212 Neuhausen am Rheinfall Referenz
+Referenz RF85 8823 8444 9685
+RF85 8823 8444 9685
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 0010/2025
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Währung Betrag Währung Betrag
-CHF 910.20 ! CHF 910.20
+CHF 910.20 CHF 910.20
 Annahmestelle

@@ -1,47 +1,62 @@
 --- page 1 ---
 Page 1 of 2
+BR
 Brunner Repairs AG
 Birkenweg 16
 CH-6060 Sarnen
-Phone +41 49 049 97 41 Email invoices@ brunner repairs.ch Website www.brunner repairs.ch
+Phone +41 49 049 97 41 Email invoices@brunner-repairs.ch Website www.brunner-repairs.ch
 Dispatch note DN 354753 Elsinore Research AG
-Account manager F Kunz Finance Department
-Billing period 01.06.2024 — 30.06.2024 pet
-Customer no. D327062 3 da
+Account manager F. Kunz Finance Department
+Billing period 01.06.2024-30.06.2024 Austrasse 39
+CH-4052 Basel
+Customer no. D327062
 VAT Invoice
 Invoice number 00013
 Invoice date 03.07.2024
 Payment due 02.08.2024
-Thank you for Your order. We invoice you as follows:
+Thank you for your order. We invoice you as follows:
 No. Description Quantity Rate Line total
 1 Call-out charge 1 flat 85.00 85.00
+BRU-573
+24.06.2024· Dispatch note DN 892810
 2 Call-out charge 1 flat 85.00 85.00
+BRU-573
+20.06.2024· Dispatch note DN 860146
 3 Call-out charge 1 flat 85.00 85.00
+BRU-573
+14.06.2024· Dispatch note DN 480643
 4 Ball bearing 6205-2RS 250 units 31.00 7'750.00
+BRU-233
+25.06.2024 · Dispatch note DN 748961
 5 Ball bearing 6205-2RS 100 units 31.00 3'100.00
 BRU-233
+20.06.2024· Dispatch note DN 120574
 6 Ball bearing 6205-2RS 2 units 31.00 62.00
 BRU-233
-7 Hydraulic oil HLP 46, 20 | 40 units 84.00 3'360.00
-ef VAT No.: CH Place of jurisdict à
+24.06.2024 · Dispatch note DN 487588
+7 Hydraulic oil HLP 46, 20 I 40 units 84.00 3'360.00
+BRU-254
+Brunner Repairs AG · Birkenweg 16 · 6060 Sarnen · Phone +41 49 049 97 41·Email invoices@brunner-repairs.ch· Website www.brunner-
+repairs.ch · VAT No.: CHE-795.122.289 VAT· Place of jurisdiction: Sarnen.
 --- page 2 ---
 Page 2 of 2
 No. Description Quantity Rate Line total
-ee ee oem tation eme eme mr +
 8 Emergency call-out surcharge 1 flat 315.00 315.00
 BRU-971
-18.06.2024 - Dispatch note DN 763588
+18.06.2024· Dispatch note DN 763588
 9 Emergency call-out surcharge 1 flat 315.00 315.00
 BRU-971
-25.06.2024 - Dispatch note DN 350158
+25.06.2024 · Dispatch note DN 350158
 10 Emergency call-out surcharge 1 flat 315.00 315.00
 BRU-971
-25.06.2024 - Dispatch note DN 842205
+25.06.2024·Dispatch note DN 842205
 VAT breakdown Net amount Fr. 15'472.00
-VAT rate Taxable amount VAT amount VAT amount 1253.23
-8.1% 15'472.00 1253.23
+VAT rate Taxable amount VAT amount
+VAT amount 1'253.23
+8.1% 15'472.00 1'253.23
 Total Fr. 16'725.23
 Banking
 IBAN: CH73 2087 1503 8563 0761 7
 Kind regards
-epair VAT No.: CHE 5.1 ) VAT - Place of t e
+Brunner Repairs AG·Birkenweg 16·6060 Sarnen· Phone +41 49 049 97 41·Email invoices@brunner-repairs.ch· Website www.brunner-
+repairs.ch· VAT No.: CHE-795.122.289 VAT· Place of jurisdiction: Sarnen.

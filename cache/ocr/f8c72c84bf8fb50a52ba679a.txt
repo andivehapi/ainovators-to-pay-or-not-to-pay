@@ -1,10 +1,9 @@
 --- page 1 ---
 Page 1/3
 Hürlimann Connect GmbH
-Zelgstrasse 75
-8600 Dübendorf
+HC Zelgstrasse 75 8600 Dübendorf
 Switzerland
-Phone 037 4192371 E sales@huerlimann-connect.ch Web www.huerlimann-connect.ch
+Phone 037 419 23 71 E sales@huerlimann-connect.chWeb www.huerlimann-connect.ch
 Elsinore Research AG
 Finance Department
 Austrasse 39
@@ -19,77 +18,104 @@ Client ID K-18968
 Delivery no. LS-633897
 Dear Sir or Madam,
 Thank you for your order. We invoice you as follows:
-Rec cach ne ed ed
-Business unlimited mobile plan 66.00 8.1%
+Line Details Quantity UoM Price Fr. VAT Total Fr.
+1 Business unlimited mobile plan 3.00 mo. 66.00 8.1% 198.-
 HUR-282
-Business unlimited mobile plan 66.00 8.1% 132.-
+10 June 2024 · Delivery no. LS-100951
+2 Business unlimited mobile plan 2.00 mo. 66.00 8.1% 132.-
 HUR-282
-Business unlimited mobile plan 66.00 8.1% 198.-
+4 June 2024 · Delivery no. LS-175793
+3 Business unlimited mobile plan 3.00 mo. 66.00 8.1% 198.-
 HUR-282
-Business unlimited mobile plan 1.00 66.00 8.1%
+4 June 2024 · Delivery no. LS-397955
+4 Business unlimited mobile plan 1.00 mo. 66.00 8.1% 66.-
 HUR-282
-Site-to-site VPN 835.00 8.1%
+7 June 2024 · Delivery no. LS-111956
+5 Site-to-site VPN 12.00 mo. 835.00 8.1% 10'020.-
 HUR-140
-Site-to-site VPN 1.00 835.00 8.1%
+7 June 2024 · Delivery no. LS-292854
+6 Site-to-site VPN 1.00 mo. 835.00 8.1% 835.-
 HUR-140
-$ Site-to-site VPN 835.00 8.1% 5'010.-
+10 June 2024 · Delivery no. LS-101903
+7 Site-to-site VPN 6.00 mo. 835.00 8.1% 5'010.-
 HUR-140
-Hürlimann Connect GmbH - Zelgstrasse 75 - 8600 Dübendorf - Phone 037 41923 71 + E sales@huerlimann-connect.ch : Web www.huerlimann-connect.ch + VAT
-No.: CHE-903.278.447 MWST - Place of jurisdiction: Dübendorf.
+2 June 2024 · Delivery no. LS-991372
+Hürlimann Connect GmbH·Zelgstrasse 75·8600 Dübendorf·Phone 037 419 23 71·E sales@huerlimann-connect.ch·Web www.huerlimann-connect.ch·VAT
+No.: CHE-903.278.447 MWST· Place ofjurisdiction: Dübendorf.
 --- page 2 ---
 Page 2/3
-Site-to-site VPN 12.00 835.00 8.1% 10'020.-
+Line Details Quantity UoM Price Fr. VAT Total Fr.
+8 Site-to-site VPN 12.00 mo. 835.00 8.1% 10'020.-
 HUR-140
-Site-to-site VPN 1.00 835.00 8.1%
+10 June 2024 · Delivery no. LS-741760
+9 Site-to-site VPN 1.00 mo. 835.00 8.1% 835.-
 HUR-140
-10 Site-to-site VPN 835.00 8.1%
+3 June 2024 · Delivery no. LS-778481
+10 Site-to-site VPN 3.00 mo. 835.00 8.1% 2'505.-
 HUR-140
-Site-to-site VPN 835.00 8.1%
+12 June 2024 · Delivery no. LS-297400
+11 Site-to-site VPN 3.00 mo. 835.00 8.1% 2'505.-
 HUR-140
-128 GB smartphone 60.00 675.00 8.1% 40'500.-
+11 June 2024 · Delivery no. LS-779798
+12 128 GB smartphone 60.00 pcs 675.00 8.1% 40'500.-
 HUR-695
-128 GB smartphone 675.00 8.1%
+5 June 2024 · Delivery no. LS-412747
+13 128 GB smartphone 2.00 pcs 675.00 8.1% 1'350.-
 HUR-695
-128 GB smartphone 1'000.00 675.00 8.1% 675'000.-
+2 June 2024 · Delivery no. LS-141305
+14 128 GB smartphone 1'000.00 pcs 675.00 8.1% 675'000.-
 HUR-695
-15 128 GB smartphone 48.00 675.00 8.1%
+3 June 2024 · Delivery no. LS-391649
+15 128 GB smartphone 48.00 pcs 675.00 8.1% 32'400.-
 HUR-695
-”3‘“‘
-16 128 GB smartphone 675.00 8.1%
+14 June 2024 · Delivery no. LS-883440
+16 128 GB smartphone 36.00 pcs 675.00 8.1% 24'300.-
 HUR-695
-17 10 Gbit/s fibre internet 1.00 270.00 8.1% 270.-
+5 June 2024 · Delivery no. LS-349754
+17 10 Gbit/s fibre internet 1.00 mo. 270.00 8.1% 270.-
 HUR-811
-10 Gbit/s fibre internet 270.00 8.1% 810.-
+11 June 2024 · Delivery no. LS-447043
+18 10 Gbit/s fibre internet 3.00 mo. 270.00 8.1% 810.-
 HUR-811
-19 10 Gbit/s fibre internet 270.00 8.1% 270.-
+2 June 2024 · Delivery no. LS-501738
+19 10 Gbit/s fibre internet 1.00 mo. 270.00 8.1% 270.-
 HUR-811
-10 Gbit/s fibre internet 270.00 8.1% 270.-
+3 June 2024 · Delivery no. LS-923962
+20 10 Gbit/s fibre internet 1.00 mo. 270.00 8.1% 270.-
 HUR-811
-21 10 Gbit/s fibre internet 270.00 8.1%
+13 June 2024· Delivery no. LS-351764
+21 10 Gbit/s fibre internet 6.00 mo. 270.00 8.1% 1'620.-
 HUR-811
-10 Gbit/s fibre internet 270.00 8.1%
+4 June 2024 · Delivery no. LS-216266
+22 10 Gbit/s fibre internet 3.00 mo. 270.00 8.1% 810.-
 HUR-811
-Machine loT data SIM 12.00 7.40 8.1% 88.80
+7 June 2024 · Delivery no. LS-709910
+23 Machine IoT data SIM 12.00 mo. 7.40 8.1% 88.80
 HUR-493
-Hürlimann Connect GmbH - Zelgstrasse 75 - 8600 Dübendorf - Phone 037 419 23 71 - E sales@huerlimann-connect.ch - Web www.huerlimann-connect.ch - VAT
-No.: CHE-903.278.447 MWST : Place of jurisdiction: Dübendorf.
+11 June 2024 · Delivery no. LS-205278
+Hürlimann Connect GmbH·Zelgstrasse 75·8600 Dübendorf·Phone 037 419 23 71·E sales@huerlimann-connect.ch·Web www.huerlimann-connect.ch·VAT
+No.: CHE-903.278.447 MWST·Place ofjurisdiction: Dübendorf.
 --- page 3 ---
 Page 3/3
-al K
-Machine loT data SIM 7.40 8.1% 22.20
+Line Details Quantity UoM Price Fr. VAT Total Fr.
+24 Machine IoT data SIM 3.00 mo. 7.40 8.1% 22.20
 HUR-493
-Machine loT data SIM 7.40 8.1% 14.80
+13 June 2024 · Delivery no. LS-857532
+25 Machine IoT data SIM 2.00 mo. 7.40 8.1% 14.80
 HUR-493
-Machine loT data SIM 7.40 8.1% 7.40
+11 June 2024 · Delivery no. LS-779668
+26 Machine IoT data SIM 1.00 mo. 7.40 8.1% 7.40
 HUR-493
-27 Machine loT data SIM 7.40 8.1%
+5 June 2024 · Delivery no. LS-154033
+27 Machine IoT data SIM 3.00 mo. 7.40 8.1% 22.20
 HUR-493
-Machine loT data SIM 12.00 7.40 8.1% 88.80
+14 June 2024 · Delivery no. LS-445002
+28 Machine IoT data SIM 12.00 mo. 7.40 8.1% 88.80
 HUR-493
-VATPresKdowo Net amount 810'168.20
-VAI VAI
-di I VAT 65'623.62
-8.1%  810'168.20 65'623.62
+4 June 2024 · Delivery no. LS-324870
+VAT breakdown Net amount 810'168.20
+VAT Base VAT VAT 65'623.62
+8.1% 810'168.20 65'623.62
 Total incl. VAT 875'791.82 Fr.
 Please pay within 45 days of the invoice date.
 Payment due: 31 July 2024
@@ -97,5 +123,5 @@ Banking
 Account: CH03 2122 9884 9457 0630 0
 Remittance reference: RF38 4168 1535 9581
 We appreciate your business.
-Hürlimann Connect GmbH - Zelgstrasse 75 - 8600 Dübendorf + Phone 037 419 23 71 - E sales@huerlimann-connect.ch - Web www.huerlimann-connect.ch : VAT
-No.: CHE-903.278.447 MWST : Place of jurisdiction: Diibendorf.
+Hürlimann Connect GmbH·Zelgstrasse 75·8600 Dübendorf·Phone 037 419 23 71·E sales@huerlimann-connect.ch·Web www.huerlimann-connect.ch·VAT
+No.: CHE-903.278.447 MWST·Place ofjurisdiction: Dübendorf.

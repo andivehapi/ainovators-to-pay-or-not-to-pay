@@ -1,40 +1,47 @@
 --- page 1 ---
-Hofer IT Solutions GmbH pee a
-INVOICE # 2025-0067
+Hofer IT Solutions GmbH T +41 85 267 76 66
+E-mail accounts@hofer-it-solutions.com
+Gewerbestrasse 117 W www.hofer-it-solutions.com
+8902 Urdorf
+Switzerland
+INVOICE # 2025-0067 Hofer IT Solutions GmbH- Gewerbestrasse 117· 8902 Urdorf
 INVOICE DATE 17.10.2025 Elsinore Research AG
 PAY BY 16.11.2025 Austrasse 39
-CUSTOMER NUMBER 21632 ee
-it
-ORDER DATE 16.09.2025 RIO
+CUSTOMER NUMBER 21632 4052 Basel
+ORDER DATE 16.09.2025 Switzerland
 CUSTOMER VAT NO.: CHE-030.006.295 MWST
 YOUR ORDER B-55257
 Invoice
 Thank you for your order. We invoice you as follows:
-TAX
-LINE CODE SERVICE QTY. RATE RATE LINE TOTAL
-——
+LINE CODE SERVICE QTY. RATE TAX LINE TOTAL
+RATE
 1 HOF-646 ERP base module licence 100 lic. 305.00 8.1% CHF 30'500.00
 TAX SUMMARY TOTAL EXCL. VAT 30'500.00
-8.1% 30°500.00 2'470.50 _——r’rorve---——— —————
+TAX RATE NET AMOUNT VAT AMOUNT
+VAT AMOUNT 2'470.50
+8.1% 30'500.00 2'470.50
 AMOUNT DUE CHF 32'970.50
 Please pay within 30 days of the invoice date.
 Thank you for your business.
-| gigante UID: CHE-9 98.700 MWST
+Hofer IT Solutions GmbH · Gewerbestrasse 117 · 8902 Urdorf · T +41 85 267 76 66 · E-mail accounts@hofer-it-solutions.com · W
+www.hofer-it-solutions.com·UID: CHE-978.598.700 MWST
 --- page 2 ---
-..--.--..--.x.....--.-.-----....—...----.--..........Z‚-.--.-.............-................----..............-..-..............-.................-................-.................-....
-Receipt i Payment part Account / Payable to
-; CH83 1695 2459 2906 4975 7
-Account / Payable to H
-CH83 1695 2459 2906 4975 7 ; ORB ] Pre Apt
-Hofer IT Solutions GmbH 7 < UE (e pete Pe He INA taser
-Gewerbestrasse 117 7 E LE - fan s Ix | n
-CH-8902 Urdort JE ea SE E
-Reterence ; AT x RF78 7559 1386 8295
-RF78 7559 1386 8295 : n >| PL 2
-Payable by ; pone | FORT Additional information
-Elsinore Research AG ne ANE nvoice 2025-0067
-Austrasse 39 ; EMA ag Mt mali
-SE rick ed pui CS > Elsinore Research AG
-Mn: ea "o Austrasse 39
-i [e CH4052 Basel
-CHF 32 970.50 i CHF 3297050
+Receipt Payment part Account / Payable to
+Account / Payable to CH83 1695 2459 2906 4975 7
+CH83 1695 2459 2906 4975 7 Hofer IT Solutions GmbH
+Hofer IT Solutions GmbH Gewerbestrasse 117
+Gewerbestrasse 117 CH-8902 Urdorf
+CH-8902 Urdorf
+Reference
+Reference RF78 7559 1386 8295
+RF78 7559 1386 8295
+Payable by Additional information
+Elsinore Research AG Invoice 2025-0067
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Currency Amount Currency Amount
+CHF 32 970.50 CHF32 970.50
+Acceptance point

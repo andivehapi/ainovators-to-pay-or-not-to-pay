@@ -1,125 +1,122 @@
 --- page 1 ---
-Transports Fortinbras SA E facturation@tran: Loges de ==
-(À) us age 2 i US SR
+Transports Fortinbras SA T +41 90 155 31 23
+E facturation@transports-fortinbras.ch
+TF Avenue de la Poste 52 www.transports-fortinbras.ch
+CH-1196 Gland
 TVA: CHE-160.320.294 TVA
-Transports Fortinbras SA Avenue de la Poste 52 1196 Gland AT ae si
+Transports Fortinbras SA · Avenue de la Poste 52· 1196 Gland
 Elsinore Research AG
 Austrasse 39
 CH-4052 Basel
 Facture
-DATE DE PRESTATION CONTACT BL N° COMMANDE DU | DATE D'ÉMISSION ÉCHÉANCE
-08.05.2024 R. Pittet LS-108015 30.04.2024 | 18.05.2024 | 01.06.2024
+DATE DE PRESTATION: 08.05.2024; CONTACT: R. Pittet; BL N°: LS-108015; COMMANDE DU: 30.04.2024; DATE D'ÉMISSION: 18.05.2024; ÉCHÉANCE: 01.06.2024
 NUMÉRO DE FACTURE
 2024-0001
 Nous vous remercions de votre commande et vous facturons :
-P P z PRIX % MONTANT
-1 Supplément RPLP TRA-197 1 for. 62.50 8.1% 62.50
-29.04.2024 - BL n° LS-730357
+POS. DESCRIPTION RÉF. QTÉ. UNITÉ PRIX 0% MONTANT
+FR. TVA FR.
+1 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
+29.04.2024·BL n° LS-730357
 2 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
-01.05.2024 - BL n° LS-693273
+01.05.2024 · BL n° LS-693273
 3 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
-03.05.2024 - BL n° LS-184990
+03.05.2024·BL n°LS-184990
 4 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
-26.04.2024 - BL n° LS-114193
+26.04.2024·BL n°LS-114193
 5 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
-03.05.2024 - BL n° LS-918065
+03.05.2024·BL n°LS-918065
 6 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
-03.05.2024 - BL n° LS-377435
-F Supplement RPLP TRA-197 1 for. 62.50 8.1% 62.50
-30.04.2024 - BL n° LS-815831
+03.05.2024 · BL n° LS-377435
+7 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
+30.04.2024 · BL n° LS-815831
 8 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
-27.04.2024 - BL n° LS-863028
+27.04.2024 · BL n° LS-863028
 9 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
-01.05.2024 : BL n° LS-828275
+01.05.2024 · BL n° LS-828275
 10 Supplément RPLP TRA-197 1 forf. 62.50 8.1% 62.50
-03.05.2024 - BL n° LS-604971
+03.05.2024· BL n° LS-604971
 11 Envoi de groupage TRA-114 25 kg 1.70 8.1% 42.50
-30.04.2024 - BL n° LS-749519
-12 Envoi de groupage TRA-114 48 kg 1.70 8.1% 8.16
-07.05.2024 - BL n° LS-342819
-13 Envoi de groupage TRA-114 5123 kg 1.70 8.1% 870.91
-29.04.2024 - BL n° LS-903013
-14 Envoi de groupage TRA-114 12 kg 170 8.1% 2.04
-02.05.2024 - BL n° LS-807945
+30.04.2024 · BL n° LS-749519
+12 Envoi de groupage TRA-114 4.8 kg 1.70 8.1% 8.16
+07.05.2024·BL n°LS-342819
+13 Envoi de groupage TRA-114 512.3 kg 1.70 8.1% 870.91
+29.04.2024 · BL n° LS-903013
+14 Envoi de groupage TRA-114 1.2 kg 1.70 8.1% 2.04
+02.05.2024·BL n° LS-807945
 15 Surcharge carburant TRA-499 1 forf. 78.00 8.1% 78.00
 --- page 2 ---
-4 à £ PRIX % MONTANT
-05.05.2024 - BL n° LS-988486
+POS. DESCRIPTION RÉF. QTÉ. UNITÉ PRIX 0% MONTANT
+FR. TVA FR.
+05.05.2024·BL n° LS-988486
 16 Surcharge carburant TRA-499 1 forf. 78.00 8.1% 78.00
-29.04.2024 - BL n° LS-237175
+29.04.2024 · BL n° LS-237175
 17 Surcharge carburant TRA-499 1 forf. 78.00 8.1% 78.00
-28.04.2024 - BL n° LS-742457
+28.04.2024·BL n° LS-742457
 18 Surcharge carburant TRA-499 1 forf. 78.00 8.1% 78.00
-02.05.2024 - BL n° LS-932644
+02.05.2024·BL n° LS-932644
 19 Surcharge carburant TRA-499 1 forf. 78.00 8.1% 78.00
-08.05.2024 : BL n° LS-826622
+08.05.2024·BLn°LS-826622
 20 Surcharge carburant TRA-499 1 forf. 78.00 8.1% 78.00
-29.04.2024 - BL n° LS-741283
+29.04.2024 ·BL n° LS-741283
 21 Transport de palette TRA-977 25 pces 230.00 8.1% 5 750.00
-08.05.2024 - BL n° LS-576355
+08.05.2024·BL n° LS-576355
 22 Transport de palette TRA-977 1 pces 230.00 8.1% 230.00
-30.04.2024 : BL n° LS-122125
+30.04.2024·BLn° LS-122125
 23 Transport de palette TRA-977 6 pces 230.00 8.1% 1 380.00
-08.05.2024 - BL n° LS-620008
+08.05.2024·BLn° LS-620008
 24 Transport de palette TRA-977 50 pces 230.00 8.1% 11 500.00
-05.05.2024 : BL n° LS-522311
-25 Transport de palette TRA-977 40 pces 230.00 8.1% 9 200.00
-28.04.2024 - BL n° LS-185240
+05.05.2024 ·BL n° LS-522311
+25 Transport de palette TRA-977 40 pces 230.00 8.1% 9200.00
+28.04.2024 · BL n° LS-185240
 26 Transport de palette TRA-977 1 pces 230.00 8.1% 230.00
-08.05.2024 - BL n° LS-546758
+08.05.2024 · BL n° LS-546758
 27 Transport de palette TRA-977 500 pces 230.00 8.1% 115 000.00
-04.05.2024 - BL n° LS-791916
+04.05.2024·BL n° LS-791916
 28 Transport de palette TRA-977 2 pces 230.00 8.1% 460.00
-27.04.2024 - BL n° LS-343410
+27.04.2024 ·BL n° LS-343410
 29 Transport de palette TRA-977 60 pces 230.00 8.1% 13 800.00
-28.04.2024 - BL n° LS-768071
+28.04.2024 · BL n° LS-768071
 30 Livraison express TRA-255 30 pces 31.00 8.1% 930.00
-05.05.2024 - BL n° LS-345224
-31 Livraison express TRA-255 48 pces 31.00 8.1% 1488.00
-01.05.2024 - BL n° LS-397589
+05.05.2024·BL n°LS-345224
+31 Livraison express TRA-255 48 pces 31.00 8.1% 1 488.00
+01.05.2024 · BL n° LS-397589
 32 Livraison express TRA-255 12 pces 31.00 8.1% 372.00
-04.05.2024 - BL n° LS-299614
-33 Livraison express TRA-255 150 pces 31.00 8.1% 4650.00
-30.04.2024 - BL n° LS-882154
+04.05.2024·BL n° LS-299614
+33 Livraison express TRA-255 150 pces 31.00 8.1% 4 650.00
+30.04.2024 · BL n° LS-882154
 34 Livraison express TRA-255 60 pces 31.00 8.1% 1 860.00
-27.04.2024 - BL n° LS-748556
+27.04.2024·BL n° LS-748556
 35 Stockage par emplacement de palette et mois TRA-465 60 pces 35.00 8.1% 2 100.00
-30.04.2024 - BL n° LS-439903
+30.04.2024 · BL n° LS-439903
 36 Stockage par emplacement de palette et mois TRA-465 150 pces 35.00 8.1% 5 250.00
-08.05.2024 - BL n° LS-304437
+08.05.2024· BL n° LS-304437
 37 Stockage par emplacement de palette et mois TRA-465 24 pces 35.00 8.1% 840.00
-26.04.2024 - BL n° LS-477660
-RÉCAPITULATIE TVA SOUS-TOTAL 177 056.61
-WT ONE MONTANT IVA 14 341.59
-8.1% 177 056.61 14 341.59 a
-n TOTAL Fr. 191 398.20
+26.04.2024 · BL n° LS-477660
+RÉCAPITULATIF TVA SOUS-TOTAL 177 056.61
+% TVA MONTANT HT MONTANT TVA MONTANT TVA 14 341.59
+8.1% 177 056.61 14 341.59
+TOTAL Fr. 191 398.20
 Meilleures salutations
 --- page 3 ---
-............}.(........................................:..........................„.....4‘.......„.................._......................................„..‚.„.‚.‚_.‚._„..........
-Récépissé i Section paiement Compte / Payable à
-Compte / Payable à CH65 3176 3740 9215 9773 3
-CH65 3176 3740 9215 9773 3 ; E" „ + FI Pise eae È gl
-Transports Fortinbras SA x If vet EU EIA. i Asta ily funi e
-Avenue de la Poste 52 : I i ay rata eka
-5 - Le EE hy
-
-ees w es: Pai pa gS p Référence
-Référence i H “papa de 49 69650 09057 81390 15742 15656
-49 69650 09057 81390 15742 15656 ! HE TL:
-
-: LI ogo Informations supplémentaires
-Payable par ; o L' A
-Elsinore Research AG ; Tata Lui ara x Facture 2024-0001
-Austrasse 39 ; ie F DE = hr
-
-@ a da ll Payable par
-
-ph cp : Lab: te = Elsinore Research AG
-
-; tato Pa D ree: Austrasse39
-
-i [a] Ste AE RES cH-4052 Basel
+Forjuridique:Gland.
+Récépissé Section paiement Compte / Payable à
+CH65 3176 3740 9215 9773 3
+Compte / Payable à
+CH65 3176 3740 9215 9773 3 Transports Fortinbras SA
+Avenue de la Poste 52
+Transports Fortinbras SA
+CH-1196 Gland
+Avenue de la Poste 52
+CH-1196 Gland Référence
+Référence 49 69650 09057 81390 15742 15656
+49 69650 09057 81390 15742 15656
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 2024-0001
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Monnaie Montant Monnaie Montant
-CHF 191 398.20 ! CHF 191 398.20
-
-Point de dépôt !
+CHF191 398.20 CHF 191 398.20
+Point de dépôt

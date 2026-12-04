@@ -4,26 +4,26 @@ Pedrazzini Service Sagl
 Pedrazzini Service Via Cantonale 26
 6834 Morbio Inferiore
 Switzerland
-Telephone +41 63 033 7586 E-mail accounts@pedrazzini-service.ch www.pedrazzini-service.ch
-a SC SSJFP.,.)\"_ ET
-PO NUMBER  PO-479985 Elsinore Research AG
+Telephone +41 63 033 75 86 E-mail accounts@pedrazzini-service.ch www.pedrazzini-service.ch
+PO NUMBER PO-479985 Elsinore Research AG
 ORDERED ON 14 December 2025 Attn: Accounts Payable
 Austrasse 39
 4052 Basel
 Switzerland
 Morbio Inferiore, 21 December 2025
-.
 Invoice
 INVOICE NO PAY BY
 00044 20 January 2026
 Dear Sir or Madam,
-UNIT PRICE
-CHF
-im | vom) 4] |
-| PED-958 | Service technician labour -o7s|hr | 13000) a! 97.50
-A = VAT 810%
+UNIT PRICE VAT NET AMOUNT
+CODE SERVICE QTY. UOM CHF % CHF
+PED-954 Service technician labour 0.25 hr 130.00 A 32.50
+8 December 2025 · Delivery note BL495430
+PED-954 Service technician labour 0.75 hr 130.00 A 97.50
+18 December 2025 · Delivery note BL285355
+A = VAT 8.10%
 SUBTOTAL 130.00
-VAT AT 810% ON 130.00 10.53
+VAT AT 8.10% ON 130.00 10.53
 AMOUNT DUE CHF 140.53
 Payment terms: 30 days net
 We appreciate your business.
@@ -31,22 +31,22 @@ Pedrazzini Service Sagl Telephone +41 63 033 75 86 UID: CHE-005.891.743 VAT Plac
 Via Cantonale 26 E-mail accounts@pedrazzini-service.ch
 6834 Morbio Inferiore www.pedrazzini-service.ch
 --- page 2 ---
-Receipt i Payment part Account / Payable to
-Account / Payable to ; S:dﬂ 3012 SGeZSG i on 1
-CH49 3012 6236 3619 7034 1 ; OR Irina ni [a] razzini vice Sag
-Pedrazzini Service Sagl x ry Aare, D Re pe — A - |
-Via Cantonale 26 : = LC DFE +" x orbio Inferiore
-E ’ hO LO
-CH-6834 Morbio Inferiore : x cat AL Fe CA 4 Reference
-Reference A STI or Me 6277172 48197 48063 57954 06784
-62 77172 48197 48063 57954 06784 5 7 < fe CE
-Payable by a RA x È tte Additional information
-Elsinore Research AG i 14 È + ein He Invoice 00044
-Austrasse 39 : +: 2 i f "i l'E ne
-- : ro 1 F,
-sie i Fal mi E a ur (Hs Elsinore Research AG
-; 5 ~ hes o Austrasse 39
-: oF o Me E o CH-4052 Basel
+Receipt Payment part Account / Payable to
+Account / Payable to CH49 3012 6236 3619 70341
+CH49 3012 6236 3619 7034 1 Pedrazzini Service Sagl
+Pedrazzini Service Sagl Via Cantonale 26
+Via Cantonale 26 CH-6834 Morbio Inferiore
+CH-6834Morbio Inferiore
+Reference
+Reference 62 77172 48197 48063 57954 06784
+62 77172 48197 48063 57954 06784
+Payable by Additional information
+Elsinore Research AG Invoice 00044
+Austrasse 39
+CH-4052 Basel Payable by
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 140.53 i CHF 140.53
+CHF 140.53 CHF 140.53
 Acceptance point

@@ -1,45 +1,58 @@
 --- page 1 ---
-DE 2026-01-01 - Elsinore Ressaroh AG _ —
-DE Leistungszeitraum 2028 0 Elsinore Research AG
-Sh Austrasse 39
-SA | Kundennummer C59688 4052 Basel
-050 Lieferschein-Nr. 9845893 Schweiz
-Be Rechnungsnummer 0010/2026 UID Kunde: CHE-030.006.295 MWST
-S Belegdatum 2026-02-28
-Falligkeitsdatum 2026-03-30
-Eu:
-Di Rechnung
-eS | Pea: Gesamt
-S ee Nr. Artikelbezeichnung Artikel Anzahl ME Einheit Steuersatz Fr
-MATURI Fx, are $e: mae
-ci Visitenkarten 500 Stick  SCH-169 100000 Stick 4750 81% 47500.-
-di.
-oe e 2 Messewand3x25m SCH-720 600 Stick 115000 81% 6'900.-
-Z 3 Inserat Fachzeitschrift, halbe SCH-315 100 PA 270000 81% 2'700.-
-cd Seite
-4 Grafik und Satz SCH-590 0.75 h 135.00 81% 101.25
-Steuerbetrage Total exkl. MWST 57'201.25
-Steuersatz Nettobetrag MWST MWST 4633.30
-81% 5720125 4'633.30 sae N a
-Total inkl. MWST 61834.55 Fr.
-da ai Wir bitten Sie, den Betrag von 6183455 Fr. bis 2026-03-30 auf CH24 2634 3250 5030 1597 8 zu
-SS sii; Uberweisen.
-| Freundliche Grüsse
-; Schnyder Werbetechnik GmbH Tel. +41 87 588 60 g - i i
-£ È 8610 Uster W wwwschnyder-werbetechnik ch
+Seite 1/2
+Tel. +41 87 588 60 09
+Schnyder Werbetechnik GmbH Mail kontakt@schnyder-werbetechnik.ch
+SW Rosenweg 131 W www.schnyder-werbetechnik.ch
+8610 Uster
+Schweiz
+Schnyder Werbetechnik GmbH· Rosenweg 131· 8610 Uster
+2026-01-01- Elsinore Research AG
+Leistungszeitraum 2026-01-31
+Austrasse 39
+Kundennummer C59688 4052 Basel
+Lieferschein-Nr. 9845893 Schweiz
+Rechnungsnummer 0010/2026 UID Kunde: CHE-030.006.295 MWST
+Belegdatum 2026-02-28
+Fälligkeitsdatum 2026-03-30
+Rechnung
+Preis/
+Gesamt
+Nr. Artikelbezeichnung Artikel Anzahl ME Einheit Steuersatz
+Fr.
+Fr.
+1Visitenkarten, 500 Stück SCH-169 1'000.00 Stück 47.50 8.1 % 47'500.-
+2 Messewand 3 x 2.5 m SCH-720 6.00 Stück 1150.00 8.1 % 6'900.-
+3 Inserat Fachzeitschrift, halbe SCH-315 1.00 PA 2'700.00 8.1 % 2'700.-
+Seite
+4 Grafik und Satz SCH-590 0.75 h 135.00 8.1 % 101.25
+Steuerbeträge Total exkl. MWST 57'201.25
+Steuersatz Nettobetrag MWST
+MWST 4'633.30
+8.1% 57'201.25 4'633.30
+Total inkl. MWST 61'834.55 Fr.
+Wir bitten Sie, den Betrag von 61'834.55 Fr. bis 2026-03-30 auf CH24 2634 3250 5030 1597 8 zu
+überweisen.
+Freundliche Grüsse
+Schnyder Werbetechnik GmbH Tel. +41 87 588 60 09
+Rosenweg 131 Mail kontakt@schnyder-werbetechnik.ch UID: CHE-761.635.450 MWST Gerichtsstand ist Uster.
+8610 Uster W www.schnyder-werbetechnik.ch
 --- page 2 ---
-SA
-Re D Fi TE:
-| Empfangsschein i Zahlteil Konto / Zahlbar an
-; . i CH24 2634 3250 5030 1597 8
-|‘. CH24263432505030 1597 8 ito ees [a] nr GmbH
-| Schnyder Werbetechnik GmbH y poe ete S
-sda he es Rosenweg À ; N CH-8610 Uster
-i Aerea fa i ROLE E “re not RE
-Be Re i pe RT ti gal — RF88 3208 2715 8100
-._ | RF88 3298 2715 8100 i Ma ARE
-| Elsinore Research AG ; Fig LETTA: asini NS
-ee i SAT: FIST  Austrasse 39
-To : “ip rs 1,2 CH-4052 Basel
-fa ; ;
-se CHF 6183455 È CHF 61683455 5
+Empfangsschein Zahlteil Konto / Zahlbar an
+Konto / Zahlbar an CH24 2634 3250 5030 1597 8
+CH24 2634 3250 5030 1597 8 Schnyder Werbetechnik GmbH
+Schnyder Werbetechnik GmbH Rosenweg 131
+Rosenweg 131 CH-8610 Uster
+CH-8610 Uster
+Referenz
+Referenz RF88 3298 2715 8100
+RF88 3298 2715 8100
+Zahlbar durch Zusätzliche Informationen
+Elsinore Research AG Rechnung 0010/2026
+Austrasse 39
+CH-4052 Basel Zahlbar durch
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
+Währung Betrag Währung Betrag
+CHF 61 834.55 CHF 61 834.55
+Annahmestelle

@@ -1,7 +1,8 @@
 --- page 1 ---
 1/2
 Phone +41 (0)55 525 45 89 Mercier & Rossier SA
-: 2720 Tramelan
+E invoices@mercier-rossier.ch Rue du Village 134
+www.mercier-rossier.ch 2720 Tramelan
 Switzerland
 Elsinore Research AG
 DATE OF ISSUE 19.03.2025 Attn: Accounts Payable
@@ -11,11 +12,10 @@ Switzerland
 VAT Invoice
 Dear Sir or Madam,
 We are pleased to invoice you for the following:
-ORDER DATE 09.03.2025 - ORDER NO. 642407
+ORDER DATE 09.03.2025 · ORDER NO. 642407
 PRICE TAX TOTAL
 # PARTICULARS QTY FR. RATE FR.
-ee
-1 New EPAL euro pallet 4.00 pe 17.00 8.1 % 68.-
+1 New EPAL euro pallet 4.00 pc 17.00 8.1 % 68.-
 MER-245
 2 Edge protectors, pack of 100 1.00 pc 51.00 8.1 % 51.-
 MER-867
@@ -29,27 +29,24 @@ TAX RATE TAXABLE AMOUNT TAX TAX 43.46
 TOTAL Fr. 580.06
 Please pay within 30 days of the invoice date.
 We appreciate your business.
-Mercier & Rossier SA Phone +41 (0)55 525 45 89 UID: CHE-778.893.888 Place of Juriediction Tramelan
+Mercier & Rossier SA Phone +41 (0)55 525 45 89 UID: CHE-778.893.888 Place of jurisdiction: Tramelan.
 Rue du Village 134 E invoices@mercier-rossier.ch
 2720 Tramelan www.mercier-rossier.ch
 --- page 2 ---
-Receipt i Payment part Account / Payable to
-ioocusi Pani o ; CH20 2590 9685 2869 9959 5
-CH20 2590 9685 2869 9959 5 ; SEEDE A Mercier & Rossier SA
-H Ht be Rue du Village 134
-Mercier & Rossier SA F or a
-x = Q CH-2720 Tramelan
-Rue du Village 134 : ae Fs Pic -
-CH-2720 Tramelan lx al: FE Sir i Additional information
-Payable by H agi zie eee VAT Invoice 00016
-Elsinore Research AG i ET ay C Vi es
-Austrasse 39 ; “LE LH th hee’ — Payable by
-CH-4052 Basel ; TP. rei . Elsinore Research AG
-; paga ab EE bs UT Austrasse 39
-; = =] LÀ
-TL HE et CH-4052 Basel
-ca à A - e pà E:
-i DIRES
+Receipt Payment part Account / Payable to
+CH20 2590 9685 2869 9959 5
+Account / Payable to
+CH20 2590 9685 2869 9959 5 Mercier & Rossier SA
+Mercier & Rossier SA Rue du Village 134
+Rue du Village 134 CH-2720 Tramelan
+CH-2720 Tramelan
+Additional information
+Payable by VAT Invoice 00016
+Elsinore Research AG
+Austrasse 39 Payable by
+CH-4052 Basel Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Currency Amount Currency Amount
-CHF 580.06 ! CHF 580.06
+CHF 580.06 CHF 580.06
 Acceptance point

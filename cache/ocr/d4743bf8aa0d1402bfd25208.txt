@@ -1,61 +1,49 @@
 --- page 1 ---
 Pauwels Printing BV
+Pauwels Printing Rue du Simplon 23
 1920 Martigny
 Suisse
-T +41 16 820 43 42
+T+41 16 820 43 42
 E-mail admin@pauwels-printing.ch
 Web www.pauwels-printing.ch
-FACTURE N° 2025-0004 FALNOIS Printing RS Rie pio IOM Ce
+FACTURE N° 2025-0004 Pauwels Printing BV · Rue du Simplon 23· 1920 Martigny
 PÉRIODE 1 juillet 2025 - 31 juillet Elsinore Research AG
 FACTURÉE 2025 À l'att. de la comptabilité fournisseurs
 COMMANDE DU 25 juillet 2025 Austrasse 39
 4052 Basel
-B E
-o B-39033 Suisse
-COMMANDE
+BON DE COMMANDE B-39033 Suisse
 IDE CLIENT: CHE-030.006.295 TVA
-Martigny, 10 aoùt 2025
+Martigny, 10 août 2025
 Facture
 Nous vous remercions de votre commande et vous facturons :
-| | | T T
-| CODE | | PRIX. |
-D | TÉ. | X| TOTAL
-LIGNE | DÉSIGNATION | ARTICLE | Q UNIT. | TAU TAI
-1 Décompte de salaire par collaborateur COM-917 | 150 pce | 31.00 | 8.10% | 4 650.-
-— Lo —— = ————— —— ++ $$ $f n a _
-2. Honoraires de révision limitée | COM-617 | 1forf. 14 000.00 | 8.10% | 14 000.-
+LIGNE DÉSIGNATION CODE QTÉ. PRIX TAUX TOTAL
+ARTICLE UNIT.
+1 Décompte de salaire par collaborateur COM-917 150 pce 31.00 8.10% 4 650.-
+2 Honoraires de révision limitée COM-617 1 forf. 14 000.00 8.10% 14 000.-
 MONTANT NET CHF 18 650.-
-TVA 8.10% DE 18 650.- 1510.65
-TOTAL A PAYER CHF 20 160.65
+TVA 8.10% DE 18 650.- 1 510.65
+TOTAL À PAYER CHF 20 160.65
 Conditions de paiement : 30 jours net
-ECHEANCE: 9 septembre 2025
-eee DR AN A U
-Pauwels Printing BV - Rue du Simplon 23 - 1920 Martigny + T +41 16 820 43 42 : E-mail admin@pauwels-printing.ch - Web www.pauwels-printing.ch + N°
-TVA: CHE-053.308.867 TVA - For juridique : Martigny.
+ÉCHÉANCE: 9 septembre 2025
+Pauwels Printing BV· Rue du Simplon 23· 1920 Martigny·T +41 16 820 43 42· E-mail admin@pauwels-printing.ch· Web www.pauwels-printing.ch·N°
+TVA: CHE-053.308.867 TVA·For juridique:Martigny.
 --- page 2 ---
-.....-.....}(.„..........................-......„.-:‚.-..........-...........-.--......-.--.--...‚....--.--..„.-..----......-..-.---v.„.-.--.--......-.-„--.....-.-...-v.....-.--.-.
-
-Récépissé i Section paiement Compte / Payable à
-ELA : CH75 3174 3564 4102 7602 1
-CH75 3174 3564 4102 7602 1 FI cir E E Pauwels Printing BV
-Pauwels Printing BV < 7 À u o: hi A a, pose rl
-Rue du Simplon 23 : es C PSE n spp gny
-CH-1920 Martigny ; n ri co : n Li ve Réléronce
-Référence ; Lia ina Fiat 82 62084 14856 23774 32065 90781
-82 62084 14856 23774 32065 90781 ee ee Te stele
-Payable per ; vb È 1," a Informations supplémentaires
-Elsinore Research AG Fa ak a LA pei Facture 2025-0004
-Austrasse 39 ; cm n "i
-CH-4052 Basel re PE. 4 Part raven par
-
-AL HE ta, Elsinore Research AG
-
-echoed Le ee te
-
-; 5 bı 40; tT. - Austrasse 39
-
-Daa Pe HE c-4052 Basel
+Récépissé Section paiement Compte / Payable à
+CH75 3174 3564 4102 7602 1
+Compte / Payable à
+CH75 3174 3564 4102 7602 1 Pauwels Printing BV
+Pauwels Printing BV Rue du Simplon 23
+Rue du Simplon 23 CH-1920 Martigny
+CH-1920 Martigny Référence
+Référence 82 62084 14856 23774 32065 90781
+82 62084 14856 23774 32065 90781
+Payable par Informations supplémentaires
+Elsinore Research AG Facture 2025-0004
+Austrasse 39
+CH-4052 Basel Payable par
+Elsinore Research AG
+Austrasse 39
+CH-4052 Basel
 Monnaie Montant Monnaie Montant
-CHF 20 160.65 ; CHF 20160.65
-
+CHF 20 160.65 CHF 20 160.65
 Point de dépôt

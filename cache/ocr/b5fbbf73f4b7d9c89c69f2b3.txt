@@ -1,11 +1,11 @@
 --- page 1 ---
-4 mb T +41 76 215 37 48
-Sutter Folien G H Mail buchhaltung@sutter-folien.ch
-Oberdorfstrasse 92 w sutter-folien.ch
-2502 Biel/Bienne . È
+Sutter Folien GmbH T +41 76 215 37 48
+Mail buchhaltung@sutter-folien.ch
+Oberdorfstrasse 92
+W www.sutter-folien.ch
+2502 Biel/Bienne
 Schweiz
-Sutter Folien GmbH - Oberdorfstrasse 92 - 2502 Biel/Bienne
-—_—— asm SO BielBienne | °°
+Sutter Folien GmbH · Oberdorfstrasse 92 · 2502 Biel/Bienne
 Elsinore Research AG
 z.H. Finanzabteilung
 Austrasse 39
@@ -13,35 +13,38 @@ Austrasse 39
 Schweiz
 Rechnung
 Faktura-Nr. Ihre Kundennummer Auftrags-Nr. Periode
-0007/2025 C74556 4519172696 01.03.2025 — 31.03.2025
+0007/2025 C74556 4519172696 01.03.2025-31.03.2025
 Rechnungsdatum
 18.04.2025
 Für die erbrachten Leistungen stellen wir Ihnen wie folgt Rechnung:
-rn [Merge [ink | Suekpreis| __ seme
-Holzkiste seefest 2} St. 330.00 660.00
+Beschreibung Menge Einh. Stückpreis Summe
+Holzkiste seefest 2 St. 330.00 660.00
 SUT-245
-Klischeekosten Bedruckung 1| PA 97.50 97.50
+11.04.2025· Lieferschein LS-742767
+Klischeekosten Bedruckung 1 PA 97.50 97.50
 SUT-194
-Stretchfolie 500 mm x 300 m St. 14.50 696.00
+01.04.2025· Lieferschein LS-460201
+Stretchfolie 500 mm x 300 m 48 St. 14.50 696.00
 SUT-297
-Kantenschutzwinkel, 100 Stiick 36 1 188.00
+07.04.2025·Lieferschein LS-808154
+Kantenschutzwinkel, 100 Stück 36 St. 33.00 1 188.00
 SUT-748
-Klebeband PP braun, 36 Rollen 79.50 2 385.00
+07.04.2025·Lieferschein LS-814744
+Klebeband PP braun, 36 Rollen 30 St. 79.50 2 385.00
 SUT-574
+08.04.2025·Lieferschein LS-228819
 Zwischensumme CHF 5 026.50
 zuzüglich MWST 8.1% auf 5 026.50 407.15
 Total CHF 5 433.65
 Zahlungsfrist: 10 Tage netto
 Fälligkeit: 28.04.2025
 Sutter Folien GmbH T +41 76 215 37 48 IBAN: UID-Nr.: Gerichtsstand ist Biel/
-Oberdorfstrasse 92 Mail buchhaltung@sutter- CH64 1724 1806 3538 69791 CHE-873.935.379 Bienne.
+Oberdorfstrasse 92 Mail buchhaltung@sutter- CH64 1724 1806 3538 6979 1 CHE-873.935.379 Bienne.
 2502 Biel/Bienne folien.ch
 W www.sutter-folien.ch
 --- page 2 ---
 Wir danken Ihnen für Ihr Vertrauen.
-L
 Sutter Folien GmbH T +41 76 215 37 48 IBAN: UID-Nr.: Gerichtsstand ist Biel/
-Oberdorfstrasse 92 Mail buchhaltung@sutter- CH64 1724 1806 3538 69791 CHE-873.935.379 Bienne.
-
+Oberdorfstrasse 92 Mail buchhaltung@sutter- CH64 1724 1806 3538 6979 1 CHE-873.935.379 Bienne.
 2502 Biel/Bienne folien.ch
 W www.sutter-folien.ch
