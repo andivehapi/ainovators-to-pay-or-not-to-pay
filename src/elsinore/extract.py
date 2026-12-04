@@ -6,7 +6,7 @@ from pydantic import ValidationError
 
 from utils.models import InvoiceExtraction
 
-from . import llm, normalize, uid
+from . import llm, normalize, reference, uid
 
 # What Apertus fills: every value copied as printed, no conversions.
 RAW_FIELDS = {
@@ -163,4 +163,6 @@ def extract(doc, model=None):
     corrected = apply_printed_uid(
         apply_qr(raw, doc.get("qr")), doc.get("text"), doc.get("footer_uid")
     )
+    # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
+    corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
     return to_extraction(corrected), raw

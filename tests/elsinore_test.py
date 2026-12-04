@@ -65,3 +65,21 @@ def test_bad_field_does_not_break_the_row():
 def test_printed_uid_skips_elsinore_and_keeps_fakes():
     text = "N° TVA client: CHE-030.006.295\nIDE: CHE-626.912.324 MWST\nCHE 030 006 296"
     assert extract.printed_uids(text) == ["CHE-626.912.324"]
+
+
+def test_reference_only_when_check_digits_are_right():
+    from elsinore import reference
+
+    assert reference.repair("RFO5 2418 4957 7831") == "RF05241849577831"
+    assert reference.repair("556389767527109851492531345") == "556389767527109851492531345"
+    assert reference.repair("Fattura 2025-0048") is None
+    assert (
+        reference.choose(
+            {"source": "SPC", "reference_type": "NON", "reference": None}, "Fattura 1", ""
+        )
+        is None
+    )
+    assert (
+        reference.from_text("Referenz: 55 63897 67527 10985 14925 31345")
+        == "556389767527109851492531345"
+    )
