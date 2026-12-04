@@ -187,6 +187,22 @@ def due_from_terms(raw, text):
     return {**raw, "due_on": due.isoformat()}
 
 
+def repair_subtotal(raw):
+    """A subtotal read without its decimal separator ("66215050" for 662'150.50) is 100x too big.
+
+    Seen on 3 paid train invoices; it made the net larger than the gross total. Divided by 100
+    only if no separator was read and the result then fits below the total within 8.1% VAT.
+    """
+    sub, total = normalize.to_amount(raw.get("subtotal")), normalize.to_amount(raw.get("total"))
+    text = str(raw.get("subtotal") or "")
+    if sub is None or total is None or sub <= total or re.search(r"[.,]", text):
+        return raw
+    fixed = round(sub / 100, 2)
+    if total / 1.0815 - 0.01 <= fixed <= total + 0.005:
+        return {**raw, "subtotal": fixed}
+    return raw
+
+
 def restore_accents(raw):
     """Without a QR name: take Elsinore's spelling only if the reading differs from it in accents alone.
 
@@ -258,6 +274,7 @@ def extract(doc, model=None):
         corrected = restore_accents(corrected)
     corrected = clean_number(corrected, doc.get("qr"))
     corrected = due_from_terms(corrected, doc.get("text"))
+    corrected = repair_subtotal(corrected)
     # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
     corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
     return to_extraction(corrected), raw
