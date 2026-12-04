@@ -26,6 +26,7 @@ import pytesseract
 from PIL import Image, ImageFilter, ImageOps
 
 from . import checks, company, config, normalize, uid
+from .normalize import whole_franc_printed
 
 OCR_LANGS = "deu+fra+ita+eng"
 IBAN_LENGTH = {
@@ -58,19 +59,86 @@ def plausible_iban(s):
     )
 
 
+_TO_DIGIT_MAP = {
+    "O": "0",
+    "D": "0",
+    "Q": "0",
+    "I": "1",
+    "L": "1",
+    "Z": "2",
+    "A": "4",
+    "S": "5",
+    "G": "6",
+    "T": "7",
+    "B": "8",
+}
+_TO_LETTER_MAP = {"0": "O", "1": "I", "2": "Z", "4": "A", "5": "S", "6": "G", "8": "B"}
+_ALL_DIGIT_BBAN = {
+    "CH",
+    "LI",
+    "DE",
+    "AT",
+    "BE",
+    "LU",
+    "FI",
+    "PT",
+    "ES",
+    "GR",
+    "NL",
+}  # NL: 4 letters at 4-7
+
+
 def repair_iban(value):
-    """A plausible IBAN from an OCR reading ("PTSO 2178 ..." -> "PT50 2178 ..."), or None."""
-    s = re.sub(r"\s+", "", str(value or "")).upper()
+    """A plausible IBAN from an OCR reading, or None (Gresa's review).
+
+    Letters and digits are swapped only where the IBAN format forces one: letters at 0-1, digits
+    at 2-3, and digits in the account part for countries whose account part is all digits
+    (NL from position 8). Kept only with a known country, its exact length and a valid mod-97.
+    """
+    s = re.sub(r"[\s\-]", "", str(value or "")).upper()
+    s = s.removeprefix("IBAN")
     if len(s) < 15:
         return None
-    for candidate in (
-        s,
-        s[:2] + s[2:4].translate(_TO_DIGIT) + s[4:],
-        s[:2] + s[2:].translate(_TO_DIGIT),
-    ):
-        if plausible_iban(candidate):
-            return candidate
-    return None
+    if plausible_iban(s):
+        return s
+    chars = list(s)
+    for k in (0, 1):
+        if chars[k].isdigit():
+            chars[k] = _TO_LETTER_MAP.get(chars[k], chars[k])
+    for k in (2, 3):
+        if chars[k].isalpha():
+            chars[k] = _TO_DIGIT_MAP.get(chars[k], chars[k])
+    country = "".join(chars[:2])
+    if country in _ALL_DIGIT_BBAN:
+        for k in range(8 if country == "NL" else 4, len(chars)):
+            if chars[k].isalpha():
+                chars[k] = _TO_DIGIT_MAP.get(chars[k], chars[k])
+    out = "".join(chars)
+    return out if plausible_iban(out) else None
+
+
+_IBAN_CANDIDATE = re.compile(r"\b([A-Z]{2}\d{2}(?:\s?[A-Z0-9]){10,30})")
+
+
+def iban_from_text(iban, text):
+    """When our IBAN fails, a valid IBAN printed in the text with the same country code and at most
+    2 characters different (Gresa's review). Without the same-country guard an RF reference won once."""
+    ours = re.sub(r"\s", "", str(iban or "")).upper()
+    if not ours or plausible_iban(ours):
+        return None
+    found = set()
+    for m in _IBAN_CANDIDATE.finditer(text or ""):
+        s = re.sub(r"\s", "", m.group(1))
+        for cut in range(len(s), 14, -1):  # OCR may glue the next word on
+            if plausible_iban(s[:cut]):
+                found.add(s[:cut])
+                break
+    near = [
+        f
+        for f in found
+        if f[:2] == ours[:2] and len(f) == len(ours) and sum(a != b for a, b in zip(f, ours)) <= 2
+    ]
+    return near[0] if len(near) == 1 else None
 
 
 def _variants(page):
@@ -135,7 +203,9 @@ def apply(extraction, texts, results, raw):
         printed = {
             re.sub(r"\D", "", m) for t in texts for m in re.findall(r"\d[\d'’.,\s]{0,16}\d", t)
         }
-        if any(want in digits for digits in printed):
+        if any(want in digits for digits in printed) or any(
+            whole_franc_printed(apertus_total, t) for t in texts
+        ):
             fixed.total = apertus_total
     if fixed.number is None:
         vendor = vendors.get(company.norm_uid(fixed.issuer.uid))

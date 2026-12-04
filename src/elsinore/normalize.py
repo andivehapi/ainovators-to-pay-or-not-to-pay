@@ -270,3 +270,12 @@ def clean_text(raw):
         return None
     s = " ".join(str(raw).split())
     return s or None
+
+
+def whole_franc_printed(total, text):
+    """A whole-franc total printed Swiss style: "347.-", "347.–", "17'376.-" (Gresa's review).
+    The digit check looks for "34700", which these never show."""
+    if total is None or abs(total - round(total)) > 0.001:
+        return False
+    digits = f"{round(total):,}".replace(",", "[’'., ]?")
+    return re.search(rf"(?<![\d'’.,]){digits}\s?[.,]\s?[-–—]", text or "") is not None

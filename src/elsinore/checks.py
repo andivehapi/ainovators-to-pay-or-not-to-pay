@@ -6,7 +6,7 @@ only these results, so every not_pay has a reason a person can verify.
 
 import re
 
-from . import company, vat
+from . import company, vat, vat_amount
 
 
 def iban_valid(iban):
@@ -45,6 +45,8 @@ def run_all(x, text=""):
             or db["black_name"].get(company.norm_text(x.issuer.name))
         ),
         "number_present": x.number is not None,
+        "total_present": x.total is not None,
+        "vat_amount_mismatch": vat_amount.mismatch(text, x.subtotal, x.total),
         "dates_ok": (x.due_on >= x.issued_on) if x.issued_on and x.due_on else None,
         "totals_ok": (x.total >= x.subtotal - 0.005)
         if x.total is not None and x.subtotal is not None

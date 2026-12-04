@@ -280,9 +280,61 @@ def require_printed_total(raw, doc):
     printed = {
         re.sub(r"\D", "", m) for m in re.findall(r"\d[\d'’.,\s]{0,16}\d", doc.get("text") or "")
     }
-    if any(want in digits for digits in printed):
+    if any(want in digits for digits in printed) or normalize.whole_franc_printed(
+        total, doc.get("text")
+    ):
         return raw
     return {**raw, "total": None}
+
+
+_LABELLED_NUMBER = re.compile(
+    r"(?:Beleg|Rechnungs?|Invoice|Facture|Fattura|Factura)\s*[-.]?\s*(?:Nr|No|n°|N°|N\.|number|numéro|numero)\.?\s*:?\s*"
+    r"([A-Za-z]{0,4}[-/]?\d[\w/\-.]*\d|\d+)",
+    re.IGNORECASE,
+)
+
+
+def labelled_number(raw, text):
+    """No number yet: the value after "Beleg-Nr.", "Rechnungs-Nr.", "Facture n°", "Fattura n." in the
+    text (Gresa's review); for a known vendor it must have the shape of its paid invoice numbers."""
+    from . import company
+
+    if raw.get("number"):
+        return raw
+    db = company.tables()
+    vendor = db["vendor_by_uid"].get(company.norm_uid(raw.get("issuer_uid")))
+    shapes = (
+        {_shape(p["invoice_number"]) for p in db["paid_by_vendor"].get(vendor["vendor_key"], [])}
+        if vendor
+        else set()
+    )
+    for match in _LABELLED_NUMBER.finditer(text or ""):
+        token = match.group(1)
+        if not shapes or _shape(token) in shapes:
+            return {**raw, "number": token}
+    return raw
+
+
+def clean_uid(raw, text, footer):
+    """Only a Swiss UID that is printed counts (Gresa's review): no CHE pattern means none (a foreign
+    VAT number, an IBAN, "null"); a known vendor's UID is kept; any other UID is dropped when its
+    digits are not on the page (invented by the model)."""
+    from . import company
+
+    value = raw.get("issuer_uid")
+    if not value:
+        return raw
+    match = uid.UID_PATTERN.search(str(value))
+    if not match:
+        return {**raw, "issuer_uid": None}
+    digits = "".join(match.groups())
+    if company.norm_uid(f"CHE{digits}") in company.tables()["vendor_by_uid"]:
+        return raw
+    page = (text or "") + "\n" + (footer or "")
+    printed = {"".join(g) for g in uid.UID_PATTERN.findall(page)}
+    if digits not in printed and digits not in re.sub(r"\D", "", page):
+        return {**raw, "issuer_uid": None}
+    return raw
 
 
 def restore_accents(raw):
@@ -356,6 +408,8 @@ def extract(doc, model=None):
     if not (doc.get("qr") or {}).get("name"):
         corrected = restore_accents(corrected)
     corrected = clean_number(corrected, doc.get("qr"))
+    corrected = labelled_number(corrected, doc.get("text"))
+    corrected = clean_uid(corrected, doc.get("text"), doc.get("footer_uid"))
     corrected = due_from_terms(corrected, doc.get("text"))
     corrected = require_printed_total(corrected, doc)
     corrected = repair_subtotal(corrected)
@@ -365,7 +419,11 @@ def extract(doc, model=None):
     from . import second_look
 
     if corrected.get("iban") and not _checks.iban_valid(corrected.get("iban")):
-        corrected["iban"] = second_look.repair_iban(corrected["iban"]) or corrected["iban"]
+        corrected["iban"] = (
+            second_look.repair_iban(corrected["iban"])
+            or second_look.iban_from_text(corrected["iban"], doc.get("text"))
+            or corrected["iban"]
+        )
     # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
     corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
     return to_extraction(corrected), raw
