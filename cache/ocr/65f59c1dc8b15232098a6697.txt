@@ -1,0 +1,41 @@
+--- page 1 ---
+— Baselbiet Food Service AG T' +41 (0)45 816 85 71
+BF | Alpenstrasse 4 E invoices@baselbiet-food-service.ch
+4133 Pratteln W www.baselbiet-food-service.ch
+Switzerland
+Elsinore Research AG
+Finance Department
+Austrasse 39
+4052 Basel
+Switzerland
+Pratteln, 2025-01-12
+Tax Invoice
+Invoice # . ; ae
+0001/2025
+Thank you for your order. We invoice you as follows:
+Billing period 2024-12-01 — 2024-12-31-Order date 2024-12-15
+Details Qty. UoM Rate VAT % Amount
+Delivery flat fee 1 lump sum 20.00 2.6% 20.00
+Freshly squeezed orange juice 5L 5.10 2.6% 25.50
+Event service staff 4 hr 49.50 8.1% 198.00
+Event service staff 0.75 hr 49.50 8.1% 37.13
+Event service staff 3cnr 49.50 8.1% 148.50
+BAS-330
+Event service staff 3 hr 49.50 8.1% 148.50
+BAS-330
+Croissants, pack of 50 1 units 38.00 2.6% 38.00
+BAS-207
+--- page 2 ---
+Details Qty. UoM Rate VAT % Amount
+Croissants, pack of 50 1 units 38.00 2.6% 38.00
+Croissants, pack of 50 2 units 38.00 2.6% 76.00
+Sandwich platter, 20 pieces 20 units 62.50 2.6% 1250.00
+Sandwich platter, 20 pieces 3 units 62.50 2.6% 187.50
+Gruyère cheese 750 kg 24.50 2.6%  18'375.00
+Gruyère cheese 4.8 kg 24.50 2.6% 117.60
+Total before VAT CHF 2065973
+Plus VAT 2.6% on 20'127.60 523.32
+Plus VAT 8.1% on 532.13 43.10
+R
+Invoice total CHF 21'226.15
+Due date: 2025-03-13

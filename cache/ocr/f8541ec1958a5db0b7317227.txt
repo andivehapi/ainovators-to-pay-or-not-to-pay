@@ -1,0 +1,53 @@
+--- page 1 ---
+AE Logistique Dufour SARL
+Logistique Dufour 129 Rue Anatole France
+F-69007 Lyon
+Téléphone 03 95 31 83 00
+Courriel factures@logistique-dufour.fr
+Web www.logistique-dufour.fr
+Réf. facture 0021/2026 Elsinore Research AG
+Date de prestation 17/03/2026 Service comptabilité
+BL n° LS-860815 paga 2
+N° de commande 60622/94 bees icine
+V n° IDE: - Ü .
+Date 18/03/2026 aes ORIO
+Payable jusqu'au 07/04/2026
+Facture
+Madame, Monsieur,
+Nous nous permettons de vous facturer :
+N° Article Désignation Qté. PU. TVA Total
+1 LOG-198 Assurance transport 100 forf. 28,50 B 28,50
+2 LOG-198 Assurance transport 100 forf. 28,50 B 28,50
+08/03/2026 - BL n° LS 861597
+3 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+4 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+5 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+6 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+7 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+8 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+9 LOG-635 Livraison express 48,00pc 60,00 A 2880,00
+10 LOG-635 Livraison express 1000,00 pc 60,00 A 60 000,00
+11 LOG-635 Livraison express 100,00 pc 60,00 A 6000,00
+--- page 2 ---
+N° article Désignation Qté. PU. TVA Total
+12 LOG-635 Livraison express 50,00 pc 60,00 A 3000,00
+13 LOG-635 Livraison express 36,00pc 60,00 A 2160,00
+14 LOG-635 Livraison express 250,00 pc 60,00 A 15000,00
+15 LOG-448 Transport camion 40 t 8,00km 3,50 A 28,00
+16 LOG-448 Transport camion 40 t 12,50km 3,50 A 43,75
+17 LOG-448 Transport camion 40 t 148,00km 3,50 A 518,00
+15/03/2026 : BL n° LS 436612
+18 LOG-448 Transport camion 40 t 24,00km 3,50 A 84,00
+5/03/2026 + BL n° LS 821645
+Montant hors TVA 89941,75€
+TVA 0 % de 228,00 0,00
+TVA 8,1 % de 89 713,75 7266,81
+Montant total 97 208,56 €
+Délai de paiement : 20 jours.
+Veuillez régler 97 208,56 € avant le 07/04/2026 sur le compte FR76 4597 9659 2954 4978 3106 697.
+Coordonnées de paiement
+BIC: GZJNFRGH
+Cordialement
+Logistique Dufour SARL - 129 Rue Anatole France 69007 Ly in Téléphone 03 95 31 83 c 0 Courriel factures logistique-dufour fr
+Web www.logistique dufour.fr - IDE suisse CHE-277.813.921 - N TVA FR15474176450 SIRET 19390968606503 Pénalités de
+retard : trois fois le taux d'intérêt légal

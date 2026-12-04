@@ -1,0 +1,38 @@
+--- page 1 ---
+OE : Logistiqu
+Logistique Dufour 129 BIsuque Dufour SARL
+2 ue Anatole France
+F-69007 Lyon
+ef. facture 0001/2025 Elsinore Research AG
+ed estat 14/03/2025 Service comptabilité
+LS-659467 Austrasse 39
+2 s
+N ; 59894/29 CH-4052 Basel
+: 18/03/2025 CHE-030.006.295
+
+ray 07/04/2025
+
+Facture
+
+Madame, Monsieur
+
+Nous nous permettons de vous facturer
+
+N° Article Désignation Qté. PU. TVA Total
+1 LOG-164 Matériel d emballage 10,00pc 3150 A 315,00
+2 LOG-164 Matériel d emballage 10,00pc 3150 A 315,00
+3 LOG-164 Matériel d emballage 3,00pc 3150 A 94,50
+4 LOG-164 Matériel d emballage 4,00pc 3150 A 126,00
+5 LOG-164 Matériel d emballage 200pc 3150 A 63,00
+6 LOG-164 Matériel d'emballage LOOpc 3150 à 3150
+7 LOG-164 Matériel d'emballage 200pc 3150 A 63,00
+
+Montant hors TVA 1008,00 €
+TVA 8,1 % de 1 008,00 8165
+Montant total 1089,65 €
+--- page 2 ---
+Delai de paiement : 20 jours
+Veuillez régler 1 089,65 € avant le 07/04/2025 sur le compte FR76 4597 9659 2954 4978 3106 697
+Coordonnées de paiement
+GZJNFRGH
+Cordialement

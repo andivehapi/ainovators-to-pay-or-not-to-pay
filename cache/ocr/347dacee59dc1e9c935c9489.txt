@@ -1,0 +1,83 @@
+--- page 1 ---
+, Logistique Dufour SARL
+Logistique Dufour 129 Rue Anatole France
+F-69007 Lyon
+Téléphone 03 95 31 83 00
+Courriel factures@logistique-dufour.fr
+Web www.logistique-dufour.fr
+Réf. facture 0018/2025 Elsinore Research AG
+Date de prestation 12/08/2025 Service comptabilité
+BL n° LS-510822 AMEN =>
+CH-4052 Basel
+N° de commande 31459/37
+Votre n° IDE: CHE-030.006.295
+Date 18/08/2025
+Payable jusqu'au 07/09/2025
+Facture
+Madame, Monsieur,
+Nous nous permettons de vous facturer :
+N° Article Désignation Qté. PU. TVA Total
+1 LOG-598 Dédouanement 1,00 forf. 52,50 A 52,50
+01/08/2025 - BL n° LS-757015
+2 LOG-598 Dédouanement 1,00 forf. 52,50 A 52:50
+05/08/2025 - BL n° LS-634688
+3 LOG-598 Dédouanement 1,00 forf. 52,50 A 52,50
+10/08/2025 - BL n° LS-194126
+4 LOG-598 Dédouanement 1,00 forf. 52,50 A 52,50
+05/08/2025 : BL n° LS-409779
+5 LOG-598 Dédouanement 1,00 forf. 52,50 A 52,50
+01/08/2025 - BL n° LS-422122
+6 LOG-598 Dédouanement 1,00 forf. 52,50 A 52,50
+04/08/2025 - BL n° LS-698088
+7 LOG-164 Matériel d'emballage 100pc 31,50 A 31,50
+12/08/2025 - BL n° LS-954918
+8 LOG-164 Matériel d'emballage 24,00 pc 31,50 A 756,00
+31/07/2025 - BL n° LS-847898
+9 LOG-164 Matériel d'emballage 200,00 pc 31,50 A 6300,00
+02/08/2025 - BL n° LS-609238
+10 LOG-164 Matériel d'emballage 100pc 31,50 A 31,50
+02/08/2025 - BL n° LS-711068
+11 LOG-164 Matériel d'emballage 36,00pc 31,50 A 1134,00
+05/08/2025 - BL n° LS-280491
+RE e a
+Logistique Dufour SARL - 129 Rue Anatole France - 69007 Lyon - Téléphone 03 95 31 83 00 - Courriel factures@logistique-dufour.fr -
+Web www.logistique-dufour.fr - IDE suisse: CHE-277.813.921 : N° TVA FR15474176450 - SIRET 19390968606503 : Pénalités de
+retard : trois fois le taux d'intérêt légal.
+--- page 2 ---
+N° Article Désignation Qté. PU. TVA Total
+12 LOG-164 Matériel d'emballage 100pc 3150 A 31,50
+01/08/2025 - BL n° LS-111300
+13 LOG-164 Matériel d'emballage 15,00pc 3150 A 472,50
+06/08/2025 - BL n° LS-385981
+14 LOG-635 Livraison express 30,00 pc 60,00 A 1800,00
+06/08/2025 - BL n° LS-531241
+15 LOG-635 Livraison express 100 pc 60,00 A 60,00
+11/08/2025 : BL n° LS-451306
+16 LOG-635 Livraison express 2,00pc 60,00 A 120,00
+09/08/2025 - BL n° LS-384835
+17 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+01/08/2025 : BL n° LS-926849
+18 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+31/07/2025 - BL n° LS-557071
+19 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+07/08/2025 - BL n° LS-467904
+20 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+04/08/2025 - BL n° LS-217525
+21 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+12/08/2025 - BL n° LS-840093
+22 LOG-198 Assurance transport 1,00 forf. 28,50 B 28,50
+31/07/2025 - BL n° LS-844762
+A=TVA8,1% B=TVA0%
+Montant hors TVA 11 223,00 €
+TVA 8,1 % de 11 052,00 895,21
+TVA 0 % de 171,00 0,00
+Montant total 12118,21€
+Délai de paiement : 20 jours.
+Veuillez régler 12 118,21 € avant le 07/09/2025 sur le compte FR76 4597 9659 2954 4978 3106 697.
+Coordonnées de paiement
+BIC: GZJNFRGH
+Cordialement
+EE
+Logistique Dufour SARL : 129 Rue Anatole France - 69007 Lyon - Téléphone 03 95 31 83 00 - Courriel factures@logistique-dufour.fr -
+Web www.logistique-dufour.fr - IDE suisse: CHE-277.813.921 - N° TVA FR15474176450 : SIRET 19390968606503 - Pénalités de
+retard : trois fois le taux d'intérêt légal.
