@@ -1,4 +1,7 @@
 # Secrets and local config
+.codex/
+.graphifyignore
+AGENTS.md
 .env
 .env.*
 !.env.example
