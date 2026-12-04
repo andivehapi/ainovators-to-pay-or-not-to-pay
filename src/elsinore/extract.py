@@ -203,6 +203,28 @@ def repair_subtotal(raw):
     return raw
 
 
+def require_printed_total(raw, doc):
+    """A gross total not in the QR code must appear as digits in the printed text.
+
+    Some invoices print the total label with an empty amount ("Totale da pagare", "Amount due"),
+    and Apertus then calculated a total although told to copy. On train: 13 of 14 such totals were
+    not printed (the true answer is null, and the invoice is refused). Cost: 3 paid invoices
+    whose printed total OCR damaged beyond one digit.
+    """
+    if (doc.get("qr") or {}).get("total") is not None:
+        return raw
+    total = normalize.to_amount(raw.get("total"))
+    if total is None:
+        return raw
+    want = f"{total:.2f}".replace(".", "")
+    printed = {
+        re.sub(r"\D", "", m) for m in re.findall(r"\d[\d'’.,\s]{0,16}\d", doc.get("text") or "")
+    }
+    if any(want in digits for digits in printed):
+        return raw
+    return {**raw, "total": None}
+
+
 def restore_accents(raw):
     """Without a QR name: take Elsinore's spelling only if the reading differs from it in accents alone.
 
@@ -274,6 +296,7 @@ def extract(doc, model=None):
         corrected = restore_accents(corrected)
     corrected = clean_number(corrected, doc.get("qr"))
     corrected = due_from_terms(corrected, doc.get("text"))
+    corrected = require_printed_total(corrected, doc)
     corrected = repair_subtotal(corrected)
     # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
     corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
