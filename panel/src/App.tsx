@@ -23,6 +23,7 @@ import { Input } from "@/components/ui/input"
 import type { Invoice, InvoiceResponse } from "./types"
 
 type Filter = "all" | "review" | "pay" | "not_pay"
+type IssueDateEvidence = { date: string; label: string; printed_date: string }
 
 const reasonLabels: Record<string, string> = {
   iban_invalid_or_missing: "IBAN is missing or invalid",
@@ -92,11 +93,12 @@ function Status({ invoice, compact = false }: { invoice: Invoice; compact?: bool
   )
 }
 
-function Field({ label, children, mono = false }: { label: string; children?: ReactNode; mono?: boolean }) {
+function Field({ label, children, mono = false, note }: { label: string; children?: ReactNode; mono?: boolean; note?: string }) {
   return (
     <div className="field-row">
       <span className="field-label">{label}</span>
       <span className={`field-value ${mono ? "mono" : ""}`}>{children || "—"}</span>
+      {note && <span className="field-note">{note}</span>}
     </div>
   )
 }
@@ -111,6 +113,8 @@ function App() {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState("")
   const [mobileDetail, setMobileDetail] = useState(false)
+  const [issueDateEvidence, setIssueDateEvidence] = useState<Record<string, IssueDateEvidence>>({})
+  const [issueDateLoading, setIssueDateLoading] = useState("")
 
   useEffect(() => {
     let alive = true
@@ -151,6 +155,29 @@ function App() {
 
   const selected = invoices.find((invoice) => invoice.id === selectedId)
   const selectedIndex = filtered.findIndex((invoice) => invoice.id === selectedId)
+  const issueDateKey = selected ? `${split}:${selected.id}` : ""
+  const issueDateEvidenceForSelected = issueDateEvidence[issueDateKey]
+
+  useEffect(() => {
+    if (!selected || selected.extraction.issued_on || issueDateEvidence[issueDateKey]) return
+    let active = true
+    setIssueDateLoading(issueDateKey)
+    fetch(`/api/issue-date/${split}/${selected.id}`)
+      .then(async (response) => {
+        if (!response.ok) return null
+        return (await response.json()) as IssueDateEvidence | { date: null }
+      })
+      .then((evidence) => {
+        if (active && evidence?.date) {
+          setIssueDateEvidence((current) => ({ ...current, [issueDateKey]: evidence as IssueDateEvidence }))
+        }
+      })
+      .catch(() => undefined)
+      .finally(() => {
+        if (active) setIssueDateLoading((current) => current === issueDateKey ? "" : current)
+      })
+    return () => { active = false }
+  }, [split, selectedId, selected, issueDateKey, issueDateEvidence])
 
   useEffect(() => {
     if (!filtered.some((invoice) => invoice.id === selectedId)) {
@@ -291,7 +318,7 @@ function App() {
                   <div className="section-title"><h3>Invoice details</h3><span>EXTRACTED</span></div>
                   <div className="field-grid">
                     <Field label="Invoice number" mono>{selected.extraction.number}</Field>
-                    <Field label="Issued on">{dateLabel(selected.extraction.issued_on)}</Field>
+                    <Field label="Issued on" note={issueDateEvidenceForSelected ? `OCR label “${issueDateEvidenceForSelected.label}” · printed ${issueDateEvidenceForSelected.printed_date}` : undefined}>{selected.extraction.issued_on ? dateLabel(selected.extraction.issued_on) : issueDateEvidenceForSelected ? dateLabel(issueDateEvidenceForSelected.date) : issueDateLoading === issueDateKey ? "Reading invoice text…" : "Date not found"}</Field>
                     <Field label="Due on">{dateLabel(selected.extraction.due_on)}</Field>
                     <Field label="Currency">{selected.extraction.currency}</Field>
                     <Field label="Subtotal">{money(selected.extraction.subtotal, selected.extraction.currency)}</Field>

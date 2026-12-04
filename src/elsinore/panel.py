@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import hashlib
 import io
 import json
 import re
@@ -9,7 +10,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
-from . import config
+from . import config, documents, extract
 
 ROOT = config.ROOT
 PANEL_DIST = ROOT / "panel" / "dist"
@@ -24,6 +25,20 @@ def _read_jsonl(path: Path) -> list[dict]:
         if line.strip():
             rows.append(json.loads(line))
     return rows
+
+
+def _invoice_pdf(split: str, invoice_id: str) -> Path | None:
+    if split not in {"train", "test"} or not VALID_ID.fullmatch(invoice_id):
+        return None
+    data_root = config.DATA.resolve()
+    return next(
+        (
+            path
+            for path in data_root.glob(f"**/{split}/{invoice_id}.pdf")
+            if path.resolve().is_relative_to(data_root)
+        ),
+        None,
+    )
 
 
 def load_invoices(split: str) -> tuple[list[dict], str]:
@@ -109,6 +124,22 @@ class PanelHandler(SimpleHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(body)
             return
+        if parsed.path.startswith("/api/issue-date/"):
+            parts = [unquote(part) for part in parsed.path.split("/")]
+            if len(parts) != 5 or parts[2] != "issue-date":
+                self.send_error(404)
+                return
+            split, invoice_id = parts[3], parts[4]
+            pdf = _invoice_pdf(split, invoice_id)
+            if pdf is None:
+                self.send_error(404)
+                return
+            key = hashlib.sha256(pdf.read_bytes()).hexdigest()[:24]
+            ocr_path = config.CACHE / "ocr" / f"{key}.txt"
+            text = ocr_path.read_text(encoding="utf-8") if ocr_path.is_file() else documents.read_text(pdf)
+            evidence = extract.issue_date_from_text(text)
+            self._send_json(evidence or {"date": None})
+            return
         if parsed.path.startswith("/api/document/"):
             parts = [unquote(part) for part in parsed.path.split("/")]
             if len(parts) != 5 or parts[2] != "document":
@@ -133,9 +164,7 @@ class PanelHandler(SimpleHTTPRequestHandler):
         super().do_GET()
 
     def _serve_pdf(self, split: str, invoice_id: str) -> None:
-        data_root = config.DATA.resolve()
-        candidates = data_root.glob(f"**/{split}/{invoice_id}.pdf")
-        pdf = next((path for path in candidates if path.resolve().is_relative_to(data_root)), None)
+        pdf = _invoice_pdf(split, invoice_id)
         if pdf is None:
             self.send_error(404, "Source PDF is not available")
             return
