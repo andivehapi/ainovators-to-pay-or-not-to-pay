@@ -1,6 +1,7 @@
 """Apertus reads the fields as printed; code converts and validates them into InvoiceExtraction."""
 
 import json
+import re
 
 from pydantic import ValidationError
 
@@ -126,6 +127,46 @@ def apply_qr(raw, qr):
     return fixed
 
 
+_NUMBER_TOKEN = re.compile(r"[A-Za-z]{0,4}[-/]?\d[\w/\-.]*\d|\d+")
+
+
+def _shape(value):
+    return re.sub(r"\d", "9", value)
+
+
+def clean_number(raw, qr):
+    """The invoice number alone, without the words around it.
+
+    1. The QR message line ("Facture 2025-0025"): its last number is the invoice number on
+       249 of 249 train invoices with a message.
+    2. Otherwise the part of Apertus's reading with the shape of the vendor's earlier invoice
+       numbers in paid_invoices (all 253 train invoices of known vendors follow their shape).
+    3. Otherwise the longest number-like part. Apertus often added "RECHNUNGS-NR." or
+       "Elsinore Research AG" to the number.
+    """
+    from . import company
+
+    message = (qr or {}).get("message") or ""
+    tokens = _NUMBER_TOKEN.findall(message)
+    if tokens:
+        return {**raw, "number": tokens[-1]}
+    value = raw.get("number")
+    if not value:
+        return raw
+    tokens = _NUMBER_TOKEN.findall(str(value))
+    if not tokens:
+        return {**raw, "number": None}
+    db = company.tables()
+    vendor = db["vendor_by_uid"].get(company.norm_uid(raw.get("issuer_uid")))
+    shapes = (
+        {_shape(p["invoice_number"]) for p in db["paid_by_vendor"].get(vendor["vendor_key"], [])}
+        if vendor
+        else set()
+    )
+    fitting = [t for t in tokens if _shape(t) in shapes]
+    return {**raw, "number": (fitting or sorted(tokens, key=len, reverse=True))[0]}
+
+
 def restore_accents(raw):
     """Without a QR name: take Elsinore's spelling only if the reading differs from it in accents alone.
 
@@ -195,6 +236,7 @@ def extract(doc, model=None):
     )
     if not (doc.get("qr") or {}).get("name"):
         corrected = restore_accents(corrected)
+    corrected = clean_number(corrected, doc.get("qr"))
     # Only a reference with valid check digits counts (train: all 260 printed ones are valid).
     corrected["reference"] = reference.choose(doc.get("qr"), raw.get("reference"), doc.get("text"))
     return to_extraction(corrected), raw
