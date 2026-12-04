@@ -5,7 +5,7 @@
 - **Event:** On-site Basel, 4 to 5 December 2026
 - **Team:** AInovators: Andi Vehapi, Edin Grazhda, Gresa Muqaj
 - **Demo:** `link to video`
-- **Final commit:** `00569c6` (code `b3583a7`, plus the `submission.csv` it produced)
+- **Final commit:** `411266e` (code `8fee78e`, plus the `submission.csv` it produced)
 
 ## 1. Summary
 
@@ -19,9 +19,9 @@ payment QR code, IBAN and reference check digits, the UID check digit, Elsinore'
 and payment history, and the invoice's own VAT arithmetic. Twelve explicit rules turn the check
 results into the decision. Any failed rule refuses the invoice, so the system fails closed.
 
-On the 400 training invoices the pipeline scores **0.937**: extraction 0.978, balanced accuracy
-0.958. We got there in 14 measured steps from a 0.691 baseline (section 6). The best public
-leaderboard score so far is 0.853 (v7). The current version (v8) has not been uploaded yet.
+On the 400 training invoices the pipeline scores **0.946**: extraction 0.981, balanced accuracy
+0.964. We got there in 16 measured steps from a 0.691 baseline (section 6). On the public
+leaderboard the same version (v9) scores **0.928**.
 
 ## 2. Architecture
 
@@ -109,14 +109,14 @@ give it the OCR text and keep the images for the QR code and the second look.
 | Rule | Refuses when | On train: fires / wrong |
 |---|---|---|
 | `vendor_unknown` | The UID is not in the vendor registry | 126 / 6 |
-| `uid_invalid_or_missing` | No valid Swiss UID | 44 / 4 |
-| `iban_invalid_or_missing` | No IBAN that passes mod-97 | 37 / 4 |
+| `uid_invalid_or_missing` | No valid Swiss UID | 56 / 6 |
+| `iban_invalid_or_missing` | No IBAN that passes mod-97 | 33 / 2 |
 | `blacklisted` | The vendor is on Elsinore's blacklist | 34 / 0 |
 | `already_paid` | The vendor's invoice number is already in the payment history | 29 / 0 |
 | `amount_missing` | No total | 15 / 1 |
 | `vat_rate_impossible` | Total over net implies more than 8.1% VAT | 14 / 1 |
 | `vat_amount_mismatch` | The printed VAT amounts don't explain total minus net | 14 / 0 |
-| `iban_not_vendors` | The IBAN is not the one the registry holds for this vendor | 11 / 1 |
+| `iban_not_vendors` | The IBAN is not the one the registry holds for this vendor | 10 / 0 |
 | `number_missing` | No invoice number | 9 / 0 |
 | `vat_not_added` | Total equals net although a VAT rate above 0% is printed | 8 / 1 |
 | `vat_total_mismatch` | Net plus the printed VAT doesn't give the total | 4 / 0 |
@@ -143,15 +143,15 @@ every rule on the true training fields first, then kept it only if the full pipe
 
 ## 5. Limitations
 
-- **Photos.** On train, 12 invoices that should be paid are refused. Most have a UID, IBAN or total
+- **Photos.** On train, 10 invoices that should be paid are refused. Most have a UID, IBAN or total
   that OCR misread on a photo, so a check fails. The system then refuses rather than pays, which is
   the safe error, but it is still an error.
 - **Missed refusals.** Three refusals on train are missed: line items that don't add up to the
   printed net, a wrong VAT amount that is not caught, and a missing total where we read the net
   ("Imponibile") as the total.
 - **Rules come from 400 invoices.** A fraud pattern that is not in the training set goes
-  unnoticed. The test set may have rules we never saw. Our public score (0.853) is below our train
-  score (0.910 for the same version), and we can't separate noise from unseen rules.
+  unnoticed. The test set may have rules we never saw. The gap between train and public was 0.06
+  for v7 (0.910 against 0.853) and is 0.02 for v9 (0.946 against 0.928).
 - **Swiss VAT assumed.** `vat_rate_impossible` refuses anything above 8.1%. A foreign vendor that
   correctly charges 19% German VAT would be refused. No such invoice was paid in train.
 - **Not fully deterministic across runs.** With fresh model calls, 3 of 200 test rows differed in
@@ -184,10 +184,13 @@ never our optimisation target. `docs/experiments.md` lists every step and every 
 | 12 | `447a761` | `number_missing` | 0.907 | |
 | 13 | `01ad537` | `vat_not_added` (v7) | 0.910 | 0.853 |
 | 14 | `78d2296` | Second look for totals and numbers, IBAN character repair | 0.921 | |
-| 15 | `b3583a7` | Seven fixes from Gresa's review (v8) | 0.937 | |
+| 15 | `b3583a7` | Seven fixes from Gresa's review (v8) | 0.937 | 0.926 |
+| 16 | `037a3bc` | Second look also catches IBANs with a damaged country code or last digit | 0.944 | |
+| 17 | `8fee78e` | Elsinore's own UID is never the vendor's (v9) | 0.946 | 0.928 |
 
-Train 400 at step 15: extraction 0.978, balanced accuracy 0.958 (156 of 168 invoices to pay are
-paid, 229 of 232 invoices to refuse are refused).
+Train 400 at step 17: extraction 0.981, balanced accuracy 0.964 (158 of 168 invoices to pay are
+paid, 229 of 232 invoices to refuse are refused). The biggest public step came from Gresa's review
+of the reading errors (v8): 0.853 to 0.926.
 
 To read the public score, we uploaded one diagnostic submission that pays every invoice. Its
 balanced accuracy is 0.5 by definition, so its score of 0.476 means our test extraction was about
@@ -196,8 +199,7 @@ decision, not from the reading.
 
 **Trade-offs.**
 
-- We optimised precision of the reading first, because a wrong IBAN or UID cascades into a wrong
-  decision.
+- We made the reading precise first: a wrong IBAN or UID cascades into a wrong decision.
 - We chose rules over a learned classifier: 400 examples are too few to trust a classifier on
   fraud, and every rule can be explained to an accountant.
 - We accepted the cost of `require_printed_total` (it refuses 3 paid training invoices whose total
@@ -205,16 +207,15 @@ decision, not from the reading.
 
 ## 7. Reproducibility
 
-- **Commit:** `00569c6`, whose `submission.csv` was produced by `make run-test` on the code of
-  `b3583a7`.
-- **Steps:** `make install`, set `LLM_API_KEY` in `.env`, `make download-data`, `make run-test`.
-  The README section "AInovators: how to reproduce our submission" has the details.
-- **Runtime:** Python 3.14, uv, Tesseract 5.5.2 with deu, fra, ita, eng. A laptop is enough: the
-  model runs on the endpoint. About 10 minutes for the 200 test invoices with fresh model calls,
-  seconds from the cache.
+- **Commit:** `411266e`, whose `submission.csv` was produced by `make run-test` on the code of
+  `8fee78e`.
+- **Steps:** `make install`, set `LLM_API_KEY` in `.env`, `make download-data`, `make run-test`
+  (details in the README).
+- **Runtime:** Python 3.14, uv, Tesseract 5.5.2 (deu, fra, ita, eng). A laptop is enough: the model
+  runs on the endpoint. About 10 minutes for the 200 test invoices with fresh model calls.
 - **Measured:** a fresh clone of `88abe3c` with fresh Apertus calls gave identical decisions on
   200 of 200 test invoices, 197 of 200 identical rows, and a train score of 0.9098 against 0.9099.
-- **Tests:** `make test` runs 103 tests (the template's, ours and Edin's VAT tests).
+- **Tests:** `make test` runs 115 tests (the template's, ours and Edin's VAT tests).
 
 ## 8. Models used
 

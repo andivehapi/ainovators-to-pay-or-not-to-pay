@@ -19,7 +19,7 @@ How we measured progress, every step we kept, and every idea we measured and dro
 - **A trace per invoice.** `cache/results/train.jsonl` holds, for every invoice, the QR code, what
   Apertus read, the final fields, every check and the reasons. The review panel (`make panel`)
   shows the same next to the invoice.
-- **Kaggle only at milestones.** Five uploads so far, one of them diagnostic. The public
+- **Kaggle only at milestones.** Seven uploads so far, one of them diagnostic. The public
   leaderboard was a sanity check, never the target.
 
 ## Steps we kept
@@ -44,23 +44,27 @@ Train 400 is the leaderboard score (extraction × balanced accuracy) on the 400 
 | 12 | `447a761` | Rule `number_missing` | 0.907 | |
 | 13 | `01ad537` | Rule `vat_not_added`: a second Apertus call reads the VAT rate when total = net (v7) | 0.910 | 0.853 |
 | 14 | `78d2296` | Second look also for missing totals and numbers, IBAN letter/digit repair | 0.921 | |
-| 15 | `b3583a7` | Seven fixes from Gresa's review, see below (v8) | 0.937 | not uploaded yet |
+| 15 | `b3583a7` | Seven fixes from Gresa's review, see below (v8) | 0.937 | 0.926 |
+| 16 | `037a3bc` | Second look also catches IBANs whose country code (`1T37…`) or last digit (`… 6979 ı`) OCR damaged | 0.944 | |
+| 17 | `8fee78e` | Elsinore's own UID (`CHE-030.006.295`) is never the vendor's (v9) | 0.946 | 0.928 |
+| 18 | branch | Second look: one reading of a known vendor's valid UID is enough when the first pass found no UID and no variant read one a digit away | 0.952 | not uploaded |
 
-Step 15 in detail: extraction 0.978, balanced accuracy 0.958. Of 168 invoices to pay, 156 are paid;
-of 232 to refuse, 229 are refused.
+Step 17 (v9) in detail: extraction 0.981, balanced accuracy 0.964. Of 168 invoices to pay, 158 are
+paid; of 232 to refuse, 229 are refused. Step 18 adds 2 more paid invoices (160 of 168) and
+changes 1 UID field on test, no decision.
 
-Per field on train at step 15:
+Per field on train at step 17:
 
 | Field | Weight | Exact |
 |---|---|---|
-| IBAN | 3 | 0.978 |
+| IBAN | 3 | 0.988 |
 | total | 3 | 0.993 |
 | currency | 3 | 0.995 |
 | reference | 3 | 0.988 |
 | issuer name | 3 | 0.983 |
 | number | 3 | 0.995 |
 | due date | 2 | 0.963 |
-| UID | 2 | 0.940 |
+| UID | 2 | 0.960 |
 | address | 2 | 0.977 |
 | issue date | 1 | 0.930 |
 | subtotal | 1 | 0.960 |
@@ -92,7 +96,8 @@ measured alone on train, against `88abe3c` (0.9099):
 | All seven together | 0.9334 | +0.0235 |
 
 Built on top of step 14 (0.921), they gave 0.937. On test they changed exactly the 7 decisions her
-review predicted: 6 invoices to pay, 1 to refuse.
+review predicted: 6 invoices to pay, 1 to refuse. The public score rose from 0.853 to 0.926, the
+largest public step of the project.
 
 Three of her suggestions we measured and did not follow:
 
@@ -114,6 +119,8 @@ Three of her suggestions we measured and did not follow:
 | Apertus checks that line items sum to the net | 49 paid training invoices failed | Too many reading errors on long line lists; replaced by the narrow `vat_not_added` and `vat_amount_mismatch` |
 | Offline branch without Apertus (regex only) | 0.690, against 0.781 on main at the time | Weaker, and the challenge requires Apertus to give the answers |
 | Fill a missing value from the registry | Not built | The truth is what the invoice prints; a missing value must stay missing |
+| Invoice number from a label ("Invoice no.", "Rechnungs-Nr."), replacing what Apertus read | 0.9372 to 0.9363 | It overwrote 3 correct numbers with a reference or a misread; its due-date and total parts changed nothing on train |
+| Step 18 without its guards: one reading of a known valid UID always enough | Same train score | Unsafe: when the page shows a fake UID one digit off, one variant could misread that digit and land on the real vendor's UID. Kept only where the first pass found no UID and no variant read a UID one digit away |
 
 ## Reproducibility check
 
