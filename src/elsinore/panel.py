@@ -15,6 +15,9 @@ from . import checks, config, decide, documents, extract
 ROOT = config.ROOT
 PANEL_DIST = ROOT / "panel" / "dist"
 VALID_ID = re.compile(r"^[a-zA-Z0-9_-]+$")
+_DATASET_CACHE: dict[str, tuple[tuple[int, ...], list[dict], str]] = {}
+_PDF_INDEX_CACHE: dict[str, dict[str, Path]] = {}
+_OCR_TEXT_CACHE: dict[str, str] = {}
 
 
 def _read_jsonl(path: Path) -> list[dict]:
@@ -41,36 +44,106 @@ def _invoice_pdf(split: str, invoice_id: str) -> Path | None:
     )
 
 
+def _pdf_index(split: str) -> dict[str, Path]:
+    if split not in _PDF_INDEX_CACHE:
+        data_root = config.DATA.resolve()
+        _PDF_INDEX_CACHE[split] = {
+            path.stem: path
+            for path in data_root.glob(f"**/{split}/*.pdf")
+            if path.resolve().is_relative_to(data_root)
+        }
+    return _PDF_INDEX_CACHE[split]
+
+
+def _ocr_text(pdf: Path) -> str:
+    key = hashlib.sha256(pdf.read_bytes()).hexdigest()[:24]
+    if key not in _OCR_TEXT_CACHE:
+        ocr_path = config.CACHE / "ocr" / f"{key}.txt"
+        _OCR_TEXT_CACHE[key] = (
+            ocr_path.read_text(encoding="utf-8") if ocr_path.is_file() else documents.read_text(pdf)
+        )
+    return _OCR_TEXT_CACHE[key]
+
+
+def _recover_row(row: dict, text: str) -> bool:
+    """Apply explicit OCR labels to fields the model missed and refresh their checks."""
+    raw = dict(row.get("raw") or {})
+    evidence = {}
+    if not row.get("extraction", {}).get("issued_on"):
+        date_evidence = extract.issue_date_from_text(text)
+        if date_evidence:
+            raw["issued_on"] = date_evidence["printed_date"]
+            evidence["issued_on"] = date_evidence
+    raw, labelled = extract.recover_labeled_fields(raw, text)
+    evidence.update(labelled)
+    if not evidence:
+        return False
+
+    corrected = extract.to_extraction(raw).model_dump(mode="json")
+    extraction = dict(row.get("extraction") or {})
+    for field in evidence:
+        extraction[field] = corrected[field]
+    row["raw"] = raw
+    row["extraction"] = extraction
+    row["field_evidence"] = evidence
+
+    if not row.get("error"):
+        invoice = extract.InvoiceExtraction.model_validate(extraction)
+        results = checks.run_all(invoice, text)
+        disposition, reasons = decide.decide(results)
+        row["checks"] = results
+        row["disposition"] = disposition
+        row["reasons"] = reasons
+    return True
+
+
 def load_invoices(split: str) -> tuple[list[dict], str]:
     """Load the latest test run or the frozen train run plus its VAT comparison."""
+    if split not in {"train", "test"}:
+        raise ValueError("split must be 'train' or 'test'")
     if split == "train":
         baseline = config.CACHE / "vat-evaluation" / "baseline" / "train.jsonl"
         details_path = config.CACHE / "vat-evaluation" / "comparison" / "details.jsonl"
         result_path = baseline if baseline.is_file() else config.CACHE / "results" / "train.jsonl"
-        rows = _read_jsonl(result_path)
-        if baseline.is_file():
-            details = {row["id"]: row for row in _read_jsonl(details_path)}
-            for row in rows:
-                detail = details.get(row.get("id"))
-                if not detail:
-                    continue
-                row["disposition"] = detail.get("candidate", row.get("disposition"))
-                row["reasons"] = list(dict.fromkeys((row.get("reasons") or []) + (detail.get("reasons") or [])))
-                row.setdefault("checks", {}).update(
-                    {
-                        "vat_balance_ok": detail.get("vat_balance_ok"),
-                        "vat_amounts_ok": detail.get("vat_amounts_ok"),
-                        "vat_evidence": detail.get("vat_evidence", []),
-                    }
-                )
         source = str(result_path.relative_to(ROOT))
     else:
         result_path = config.CACHE / "results" / "test.jsonl"
-        rows = _read_jsonl(result_path)
         source = str(result_path.relative_to(ROOT))
+
+    comparison_path = config.CACHE / "vat-evaluation" / "comparison" / "details.jsonl"
+    signature = tuple(
+        path.stat().st_mtime_ns if path.is_file() else 0
+        for path in (result_path, comparison_path if split == "train" else result_path)
+    )
+    cached = _DATASET_CACHE.get(split)
+    if cached and cached[0] == signature:
+        return cached[1], cached[2]
+
+    rows = _read_jsonl(result_path)
+    if split == "train" and result_path == config.CACHE / "vat-evaluation" / "baseline" / "train.jsonl":
+        details = {row["id"]: row for row in _read_jsonl(comparison_path)}
+        for row in rows:
+            detail = details.get(row.get("id"))
+            if not detail:
+                continue
+            row["disposition"] = detail.get("candidate", row.get("disposition"))
+            row["reasons"] = list(dict.fromkeys((row.get("reasons") or []) + (detail.get("reasons") or [])))
+            row.setdefault("checks", {}).update(
+                {
+                    "vat_balance_ok": detail.get("vat_balance_ok"),
+                    "vat_amounts_ok": detail.get("vat_amounts_ok"),
+                    "vat_evidence": detail.get("vat_evidence", []),
+                }
+            )
+
+    pdfs = _pdf_index(split)
+    for row in rows:
+        if pdf := pdfs.get(row.get("id", "")):
+            _recover_row(row, _ocr_text(pdf))
 
     # Refusals and processing failures rise to the top of the work queue.
     rows.sort(key=lambda row: (0 if row.get("error") else 1 if row.get("disposition") == "not_pay" else 2, row.get("id", "")))
+    _DATASET_CACHE[split] = (signature, rows, source)
     return rows, source
 
 
@@ -134,44 +207,18 @@ class PanelHandler(SimpleHTTPRequestHandler):
             if pdf is None:
                 self.send_error(404)
                 return
-            key = hashlib.sha256(pdf.read_bytes()).hexdigest()[:24]
-            ocr_path = config.CACHE / "ocr" / f"{key}.txt"
-            text = ocr_path.read_text(encoding="utf-8") if ocr_path.is_file() else documents.read_text(pdf)
             rows, _ = load_invoices(split)
             row = next((invoice for invoice in rows if invoice.get("id") == invoice_id), None)
             if row is None:
                 self.send_error(404)
                 return
-
-            evidence = {}
-            raw = dict(row.get("raw") or {})
-            if not row.get("extraction", {}).get("issued_on"):
-                date_evidence = extract.issue_date_from_text(text)
-                if date_evidence:
-                    raw["issued_on"] = date_evidence["printed_date"]
-                    evidence["issued_on"] = date_evidence
-            raw, labelled = extract.recover_labeled_fields(raw, text)
-            evidence.update(labelled)
-
-            corrected = extract.to_extraction(raw).model_dump(mode="json")
-            extraction = dict(row.get("extraction") or {})
-            for field in evidence:
-                if field == "total":
-                    extraction[field] = evidence[field]["value"]
-                elif field in {"number", "due_on"}:
-                    extraction[field] = corrected[field]
-                elif field == "issued_on":
-                    extraction[field] = corrected[field]
-            invoice = extract.InvoiceExtraction.model_validate(extraction)
-            results = checks.run_all(invoice, text)
-            disposition, reasons = decide.decide(results)
             self._send_json(
                 {
-                    "extraction": invoice.model_dump(mode="json"),
-                    "checks": results,
-                    "disposition": disposition,
-                    "reasons": reasons,
-                    "evidence": evidence,
+                    "extraction": row.get("extraction", {}),
+                    "checks": row.get("checks", {}),
+                    "disposition": row.get("disposition", "not_pay"),
+                    "reasons": row.get("reasons", []),
+                    "evidence": row.get("field_evidence", {}),
                 }
             )
             return
