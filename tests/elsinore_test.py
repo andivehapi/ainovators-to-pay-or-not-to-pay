@@ -1,22 +1,43 @@
 """Tests of our deterministic code: conversions and checks (no model calls)."""
+
 import pytest
 
 from elsinore import checks, extract, normalize
 
 
-@pytest.mark.parametrize("raw, expected", [
-    ("03.11.2026", "2026-11-03"), ("3/11/2026", "2026-11-03"), ("2026-11-03", "2026-11-03"),
-    ("3. November 2026", "2026-11-03"), ("3 novembre 2026", "2026-11-03"), ("3 nov. 2026", "2026-11-03"),
-    ("1er décembre 2026", "2026-12-01"), ("November 3, 2026", "2026-11-03"), ("31.02.2026", None), (None, None),
-])
+@pytest.mark.parametrize(
+    "raw, expected",
+    [
+        ("03.11.2026", "2026-11-03"),
+        ("3/11/2026", "2026-11-03"),
+        ("2026-11-03", "2026-11-03"),
+        ("3. November 2026", "2026-11-03"),
+        ("3 novembre 2026", "2026-11-03"),
+        ("3 nov. 2026", "2026-11-03"),
+        ("1er décembre 2026", "2026-12-01"),
+        ("November 3, 2026", "2026-11-03"),
+        ("31.02.2026", None),
+        (None, None),
+    ],
+)
 def test_dates(raw, expected):
     assert normalize.to_date(raw) == expected
 
 
-@pytest.mark.parametrize("raw, expected", [
-    ("CHF 1'205.32", 1205.32), ("1.205,32 €", 1205.32), ("1 205,32", 1205.32), ("1,205.32", 1205.32),
-    ("1205.-", 1205.0), ("EUR 88.5", 88.5), (204.31, 204.31), ("", None), ("1’205.30", 1205.3),
-])
+@pytest.mark.parametrize(
+    "raw, expected",
+    [
+        ("CHF 1'205.32", 1205.32),
+        ("1.205,32 €", 1205.32),
+        ("1 205,32", 1205.32),
+        ("1,205.32", 1205.32),
+        ("1205.-", 1205.0),
+        ("EUR 88.5", 88.5),
+        (204.31, 204.31),
+        ("", None),
+        ("1’205.30", 1205.3),
+    ],
+)
 def test_amounts(raw, expected):
     assert normalize.to_amount(raw) == expected
 
@@ -35,7 +56,9 @@ def test_iban_and_uid():
 
 
 def test_bad_field_does_not_break_the_row():
-    extraction = extract.to_extraction({"number": "A-1", "currency": "USD", "issuer_country": "Narnia", "total": "1'000.00"})
+    extraction = extract.to_extraction(
+        {"number": "A-1", "currency": "USD", "issuer_country": "Narnia", "total": "1'000.00"}
+    )
     assert extraction.number == "A-1" and extraction.currency is None and extraction.total == 1000.0
 
 

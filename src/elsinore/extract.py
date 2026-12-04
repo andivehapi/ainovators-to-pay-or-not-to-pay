@@ -1,13 +1,12 @@
 """Apertus reads the fields as printed; code converts and validates them into InvoiceExtraction."""
 
 import json
-import re
 
 from pydantic import ValidationError
 
 from utils.models import InvoiceExtraction
 
-from . import llm, normalize
+from . import llm, normalize, uid
 
 # What Apertus fills: every value copied as printed, no conversions.
 RAW_FIELDS = {
@@ -121,25 +120,10 @@ def apply_qr(raw, qr):
     return fixed
 
 
-# A Swiss UID as printed; the OCR may put spaces, dots or a colon around its groups.
-UID_PATTERN = re.compile(
-    r"CHE[\s\-\u2013\u2014.:]*(\d{3})[\s.\-,]*(\d{3})[\s.\-,]*(\d{3})", re.IGNORECASE
-)
-ELSINORE_UID = "CHE030006295"  # the customer's own number, printed on every invoice
+printed_uids = uid.printed_uids  # kept here for the tests and older callers
 
 
-def printed_uids(text):
-    """Vendor UIDs printed in the text; Elsinore's own number (and one-digit misreads of it) left out."""
-    found = []
-    for groups in UID_PATTERN.findall(text or ""):
-        uid = "CHE-{}.{}.{}".format(*groups)
-        digits = uid.replace("-", "").replace(".", "")
-        if sum(a != b for a, b in zip(digits, ELSINORE_UID)) > 1 and uid not in found:
-            found.append(uid)
-    return found
-
-
-def apply_printed_uid(raw, text):
+def apply_printed_uid(raw, text, footer=None):
     """Code corrects Apertus: a UID found verbatim in the printed text beats Apertus's reading.
 
     Measured on train (400): UID right 66.5% (Apertus) -> 84.5% (printed text). Among several,
@@ -151,7 +135,13 @@ def apply_printed_uid(raw, text):
 
     candidates = printed_uids(text)
     if not candidates:
-        return raw
+        if not footer:
+            return raw
+        fixed = dict(raw)
+        fixed["issuer_uid"] = (
+            footer  # from the footer pass (uid.footer_uid), when the page text had none
+        )
+        return fixed
     vendors = company.tables()["vendor_by_uid"]
     in_db = [u for u in candidates if company.norm_uid(u) in vendors]
     valid = [u for u in candidates if checks.uid_valid(u)]
@@ -170,5 +160,7 @@ def extract(doc, model=None):
             break
         except json.JSONDecodeError:
             raw = {}
-    corrected = apply_printed_uid(apply_qr(raw, doc.get("qr")), doc.get("text"))
+    corrected = apply_printed_uid(
+        apply_qr(raw, doc.get("qr")), doc.get("text"), doc.get("footer_uid")
+    )
     return to_extraction(corrected), raw

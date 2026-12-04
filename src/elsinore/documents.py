@@ -9,7 +9,7 @@ import pypdfium2 as pdfium
 import pytesseract
 from pypdf import PdfReader
 
-from . import qrcode
+from . import qrcode, uid
 
 # pdfium (and pypdf on the same file) is not thread-safe: PDF work runs one at a time,
 # while the model calls still run in parallel.
@@ -71,20 +71,41 @@ def to_data_url(image):
     return "data:image/jpeg;base64," + base64.b64encode(buffer.getvalue()).decode()
 
 
+def footer_uid_cached(path, pages):
+    """The footer UID pass (uid.footer_uid), once per file content; '' means none found."""
+    import hashlib
+
+    from . import company, config
+
+    key = hashlib.sha256(path.read_bytes()).hexdigest()[:24]
+    target = config.CACHE / "ocr" / f"{key}.footer-uid.txt"
+    if target.exists():
+        return target.read_text().strip() or None
+    vendors = company.tables()["vendor_by_uid"]
+    found = uid.footer_uid(pages, known=lambda u: company.norm_uid(u) in vendors)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(found or "")
+    return found
+
+
 def load(path):
-    """{"kind": "text"|"image", "text": str, "images": [data urls]}"""
+    """{"kind": "text"|"ocr"|"image", "text": str, "images": [...], "qr": {...}, "footer_uid": str}"""
     with _PDF_LOCK:
         text = read_text(path)
         pages = render(path)
     qr = qrcode.decode_images(pages)
     if len(text) >= MIN_TEXT_CHARS:
-        return {"kind": "text", "text": text, "images": [], "qr": qr, "pages": len(pages)}
-    # MODE=ocr (default): Apertus reads the Tesseract transcript. MODE=image: the page images too.
-    with_images = os.getenv("MODE", "ocr") == "image"
-    return {
-        "kind": "image" if with_images else "ocr",
-        "text": ocr_cached(path, pages),
-        "images": [to_data_url(p) for p in pages] if with_images else [],
-        "qr": qr,
-        "pages": len(pages),
-    }
+        doc = {"kind": "text", "text": text, "images": [], "qr": qr, "pages": len(pages)}
+    else:
+        # MODE=ocr (default): Apertus reads the Tesseract transcript. MODE=image: the images too.
+        with_images = os.getenv("MODE", "ocr") == "image"
+        doc = {
+            "kind": "image" if with_images else "ocr",
+            "text": ocr_cached(path, pages),
+            "images": [to_data_url(p) for p in pages] if with_images else [],
+            "qr": qr,
+            "pages": len(pages),
+        }
+    # Second look at the footer only when the page text shows no UID (about 1 invoice in 5).
+    doc["footer_uid"] = None if uid.printed_uids(doc["text"]) else footer_uid_cached(path, pages)
+    return doc
