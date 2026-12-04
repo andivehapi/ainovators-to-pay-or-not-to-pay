@@ -155,3 +155,33 @@ def test_second_look_loose_iban(line, expected):
 def test_clean_uid(printed_uid, text, footer, kept):
     cleaned = extract.clean_uid({"issuer_uid": printed_uid}, text, footer)["issuer_uid"]
     assert cleaned == (printed_uid if kept else None)
+
+
+@pytest.mark.parametrize(
+    "first_uid, expected",
+    [
+        # The first pass found no UID: one reading of a known vendor's valid UID is enough.
+        (None, "CHE-003.709.767"),
+        # It found another UID (perhaps a fake one digit off): one reading is not enough.
+        ("CHE-003.709.768", "CHE-003.709.768"),
+    ],
+)
+def test_second_look_single_uid_reading(first_uid, expected):
+    from elsinore import second_look
+
+    extraction = extract.to_extraction({"issuer_uid": first_uid})
+    texts = ["Lieferant UID: CHE-003.709.767 MWST", "Lieferant UID: unreadable"]
+    results = {"iban_valid": True, "vendor_known": False}
+    fixed = second_look.apply(extraction, texts, results, {})
+    assert fixed.issuer.uid.removesuffix(" MWST") == expected
+
+
+def test_second_look_single_uid_reading_next_to_a_near_miss():
+    """The first pass missed the UID; one variant reads a fake one digit off a vendor's, another
+    misreads that digit into the vendor's real UID. One reading of the real UID is then not enough."""
+    from elsinore import second_look
+
+    extraction = extract.to_extraction({"issuer_uid": None})
+    texts = ["Lieferant UID: CHE-003.709.767 MWST", "Lieferant UID: CHE-003.709.787 MWST"]
+    results = {"iban_valid": True, "vendor_known": False}
+    assert second_look.apply(extraction, texts, results, {}).issuer.uid is None

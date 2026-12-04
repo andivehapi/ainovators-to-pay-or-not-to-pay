@@ -178,6 +178,12 @@ def variant_texts(path, pages):
     return texts
 
 
+def _one_digit_apart(a, b):
+    """Two UIDs (CHE-ddd.ddd.ddd) whose 9 digits differ in exactly one place."""
+    da, db = re.sub(r"\D", "", a), re.sub(r"\D", "", b)
+    return len(da) == len(db) and sum(x != y for x, y in zip(da, db)) == 1
+
+
 def needed(extraction, results, raw):
     return (
         results.get("iban_valid") is not True
@@ -205,7 +211,22 @@ def apply(extraction, texts, results, raw):
         votes = collections.Counter()
         for text in texts:
             votes.update(set(uid.printed_uids(text)))
-        known = [u for u, n in votes.most_common() if n >= 2 and company.norm_uid(u) in vendors]
+
+        # Two readings, or one with a valid check digit when the first pass found no UID at all.
+        # Not one when it found another UID, or when a variant read a UID one digit away: then a
+        # fake may be printed, and a variant could misread its odd digit into the real vendor's.
+        def single_ok(u):
+            return (
+                extraction.issuer.uid is None
+                and checks.uid_valid(u)
+                and not any(_one_digit_apart(u, other) for other in votes)
+            )
+
+        known = [
+            u
+            for u, n in votes.most_common()
+            if company.norm_uid(u) in vendors and (n >= 2 or single_ok(u))
+        ]
         if known:
             fixed.issuer.uid = known[0]
     apertus_total = normalize.to_amount(raw.get("total"))
