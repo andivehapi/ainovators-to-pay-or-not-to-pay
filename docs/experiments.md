@@ -234,6 +234,27 @@ scored 0.9915 instead of 1.000. Extraction fell to 0.9975 (15 wrong fields, 4 of
 of the 168 invoices to pay were held. No invoice to refuse was paid: the errors fell on the safe
 side. We keep the medium models: on a GPU they take 0.77 s per scan and lose nothing.
 
+## Structure and speed (5 December, morning)
+
+No change in output: after each step the 173 tests passed, train 400 stayed 1.0000, and the test
+run wrote the uploaded v13 byte for byte.
+
+- **`repairs.py`.** The 25 repairs moved out of `extract.py` (743 lines, now 128), unchanged and in
+  the same order (`apply_all`). `extract.py` keeps the prompt, the model call and the schema.
+- **PDF work once per file.** A rerun from the caches spent 86% of its time rendering pages at 3x
+  and decoding the QR codes again, and an invoice with a second look was rendered twice.
+  `documents.Pdf` hashes a file once and renders its pages only for a result not yet cached. The QR
+  codes are cached like the transcripts, and zxing looks for QR codes only: the same payload on all
+  600 PDFs, decoding about 3 times faster.
+- **Fail closed.** An invoice the pipeline cannot process was written as "pay"; it is now held with
+  the reason `processing_failed`. No train or test invoice fails.
+
+| Run on the laptop, OCR and model answers cached | Before | After |
+|---|---|---|
+| Train, 400 invoices | 40.4 s | 5.7 s |
+| Test, 200 invoices | 21.3 s | 3.0 s |
+| Test, 200 invoices, QR codes decoded again | 21.3 s | 17.0 s |
+
 ## The diagnostic upload
 
 We uploaded the v5 extraction with every decision set to `pay`. Paying everything has a balanced

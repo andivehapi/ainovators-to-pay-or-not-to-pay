@@ -25,8 +25,9 @@ and Tesseract 5 with German, French, Italian and English:
 | Debian, Ubuntu | `sudo apt install tesseract-ocr tesseract-ocr-deu tesseract-ocr-fra tesseract-ocr-ita` |
 | macOS | `brew install tesseract`, then put `deu`, `fra`, `ita` from [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast) into `$(brew --prefix)/share/tessdata` |
 
-The OCR results are committed: `cache/ocr/` holds the transcript of each of the 540 scans and the
-Tesseract readings of the footer pass and the second look, and `cache/paddle/` holds PaddleOCR's raw
+The OCR results are committed: `cache/ocr/` holds the transcript of each of the 540 scans, the
+Tesseract readings of the footer pass and the second look, and the payment QR code of each of the
+600 PDFs, and `cache/paddle/` holds PaddleOCR's raw
 word boxes. A rerun therefore reads exactly our text. For a scan without a transcript the pipeline
 falls back to Tesseract, so run `make ocr-paddle` first for new scans.
 
