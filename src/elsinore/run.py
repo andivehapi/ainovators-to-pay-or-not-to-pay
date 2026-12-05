@@ -30,16 +30,15 @@ def find_pdfs(split):
 
 
 def process(path, model=None):
-    doc = documents.load(path)
+    pdf = documents.Pdf(path)
+    doc = documents.load(pdf)
     extraction, raw = extract.extract(doc, model=model)
     results = checks.run_all(extraction, doc.get("text", ""))
     if path.exists() and second_look.needed(extraction, results, raw):
-        with documents._PDF_LOCK:
-            pages = documents.render(path)
-        texts = second_look.variant_texts(path, pages)
+        texts = second_look.variant_texts(pdf)
         extraction = second_look.apply(extraction, texts, results, raw)
         if results.get("iban_valid") is not True or results.get("vendor_known") is not True:
-            footer = second_look.footer_texts(path, pages)
+            footer = second_look.footer_texts(pdf)
             extraction = second_look.apply_footer(extraction, footer)
         results = checks.run_all(extraction, doc.get("text", ""))
     results["vat_not_added"] = arithmetic.vat_not_added(

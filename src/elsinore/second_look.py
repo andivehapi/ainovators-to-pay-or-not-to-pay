@@ -18,14 +18,12 @@ values are never filled from Elsinore's records, only read from the page.
 """
 
 import collections
-import hashlib
-import json
 import re
 
 import pytesseract
 from PIL import Image, ImageFilter, ImageOps
 
-from . import checks, company, config, normalize, uid
+from . import checks, company, normalize, uid
 from .normalize import whole_franc_printed
 
 OCR_LANGS = "deu+fra+ita+eng"
@@ -168,20 +166,16 @@ def _variants(page):
     yield big.point(lambda v: 255 if v > 200 else 0)
 
 
-def variant_texts(path, pages):
-    """OCR texts of the three variants of every page, cached per file content."""
-    key = hashlib.sha256(path.read_bytes()).hexdigest()[:24]
-    target = config.CACHE / "ocr" / f"{key}.variants.json"
-    if target.exists():
-        return json.loads(target.read_text())
-    texts = [
-        pytesseract.image_to_string(v, lang=OCR_LANGS, config="--psm 6")
-        for page in pages
-        for v in _variants(page)
-    ]
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(json.dumps(texts, ensure_ascii=False))
-    return texts
+def variant_texts(pdf):
+    """OCR texts of the three variants of every page of a documents.Pdf, cached per file."""
+    return pdf.cached(
+        ".variants.json",
+        lambda: [
+            pytesseract.image_to_string(v, lang=OCR_LANGS, config="--psm 6")
+            for page in pdf.pages
+            for v in _variants(page)
+        ],
+    )
 
 
 def _footer_variants(page):
@@ -200,21 +194,17 @@ def _footer_variants(page):
     yield big.point(lambda v: 255 if v > 150 else 0)
 
 
-def footer_texts(path, pages):
+def footer_texts(pdf):
     """OCR texts (page modes 6 and 11) of the footer variants of every page, cached per file."""
-    key = hashlib.sha256(path.read_bytes()).hexdigest()[:24]
-    target = config.CACHE / "ocr" / f"{key}.footer.json"
-    if target.exists():
-        return json.loads(target.read_text())
-    texts = [
-        pytesseract.image_to_string(v, lang=OCR_LANGS, config=f"--psm {psm}")
-        for page in pages
-        for v in _footer_variants(page)
-        for psm in (6, 11)
-    ]
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(json.dumps(texts, ensure_ascii=False))
-    return texts
+    return pdf.cached(
+        ".footer.json",
+        lambda: [
+            pytesseract.image_to_string(v, lang=OCR_LANGS, config=f"--psm {psm}")
+            for page in pdf.pages
+            for v in _footer_variants(page)
+            for psm in (6, 11)
+        ],
+    )
 
 
 def _digits_apart(a, b):
