@@ -2,6 +2,7 @@
 
     make ocr-paddle                    # OCR every scan in data/train and data/test
     uv run python ocr/paddle_ocr.py --no-ocr data/train data/test   # text again from the boxes
+    python ocr/paddle_ocr.py --device gpu:0 data/train data/test     # on an NVIDIA GPU
 
 PaddleOCR 3.8 with the open PP-OCRv6 medium detection and recognition models (Apache-2.0).
 Pages are rendered at 200 DPI with pypdfium2 (at most 4, like the pipeline). For each scan:
@@ -17,6 +18,10 @@ the pipeline reads their text directly. A scan whose JSON exists is not OCR-ed a
 PaddlePaddle has no wheels for Python 3.14 yet, so the OCR runs in its own Python 3.12
 environment (see the Makefile). Each worker is a separate process that is replaced after 20
 invoices, because PaddleOCR's memory grows with every page (from 2.5 to almost 4 GB).
+
+On a GPU (`--device gpu:0`, with paddlepaddle-gpu instead of paddlepaddle) a scan took 0.77 s
+on one NVIDIA L40S, with 6.9 GB of GPU memory per worker, and the same transcripts as on the CPU
+for 158 of the 182 test scans (the rest differ mostly in spacing).
 """
 
 import argparse
@@ -69,6 +74,7 @@ def engine():
             use_doc_unwarping=False,
             use_textline_orientation=False,
             cpu_threads=4,
+            **({"device": os.environ["OCR_DEVICE"]} if os.environ.get("OCR_DEVICE") else {}),
         )
     return _engine
 
@@ -122,7 +128,12 @@ def main():
     parser.add_argument("folders", nargs="+", type=Path, help="folders with invoice PDFs")
     parser.add_argument("--workers", type=int, default=3, help="OCR processes (about 3 GB each)")
     parser.add_argument("--no-ocr", action="store_true", help="only rebuild the transcripts")
+    parser.add_argument(
+        "--device", help='PaddlePaddle device, for example "gpu:0" (default: the CPU)'
+    )
     args = parser.parse_args()
+    if args.device:
+        os.environ["OCR_DEVICE"] = args.device  # the worker processes inherit it
 
     pdfs = sorted(p for folder in args.folders for p in folder.rglob("*.pdf"))
     scans = [p for p in pdfs if is_scan(p)]

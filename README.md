@@ -38,6 +38,12 @@ PaddleOCR 3.8.0, see `ocr/requirements.txt`); the models are downloaded on first
 so 3 workers fit in 18 GB. `make transcripts` rebuilds the transcripts from the stored word boxes in
 seconds.
 
+On an NVIDIA GPU, install `paddlepaddle-gpu==3.3.1` from PaddlePaddle's CUDA 12.6 index
+(`https://www.paddlepaddle.org.cn/packages/stable/cu126/`) instead of `paddlepaddle`, and run
+`python ocr/paddle_ocr.py --device gpu:0 data/train data/test`. On one NVIDIA L40S a scan took
+0.77 s (median of the 182 test scans) with 6.9 GB of GPU memory per worker, and the pipeline wrote
+the same `submission.csv` from that text.
+
 **Steps:**
 
 ```shell
