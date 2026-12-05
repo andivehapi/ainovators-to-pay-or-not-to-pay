@@ -53,6 +53,7 @@ Train 400 is the leaderboard score (extraction × balanced accuracy) on the 400 
 | 22 | `c08f1e7` | Field repairs found on the new text, see below (v12) | 0.9999 | 0.9997 |
 | 23 | `9b36551` | A street never holds its own house number; Dutch postcodes keep their letters (v13) | 0.9999 | 1.000 |
 | 24 | `5447ae1` | The issue date must agree with the printed due date and payment term, see below | 1.000 | not uploaded: test output unchanged |
+| 25 | `17d0f55` | A number printed only after a delivery-note, order or customer label is not the invoice number, see below | 1.000 | not uploaded: test output unchanged |
 
 Step 17 (v9) in detail: extraction 0.981, balanced accuracy 0.964. Of 168 invoices to pay, 158 are
 paid; of 232 to refuse, 229 are refused. Step 18 adds 2 more paid invoices (160 of 168) and
@@ -294,6 +295,25 @@ Three of her suggestions we measured and did not follow:
 - **Refuse misspelled cities or names.** All 24 training invoices whose address differs from the
   registry by a typo were paid, and so were all 31 with a different spelling of the name.
 
+## The field a fresh run changed (step 25)
+
+On 5 December a fresh clone of `36192a2` with no answer cache gave the same 200 test decisions as
+v13, and 199 of 200 identical rows. On test invoice doc-4809853bd01b (a blacklisted vendor, so no
+paid invoice numbers to compare shapes with) Apertus copied "Bolla n. 4933033", the delivery
+note, instead of "N°documento: 00011". This is the fourth time we looked at test output, and like
+the others it looked only for a kind of reading error.
+
+`not_another_documents_number` drops a number that the text prints only after the label of a
+delivery note, an order or a customer number ("Bolla", "Lieferschein", "livraison", "delivery",
+"ordine", "Bestellung", "Kunden", "client"), unless the number comes from the QR message.
+`labelled_number` then reads the number after an invoice label, which now includes
+"N°documento". This is narrower than the dropped idea of letting any labelled number replace
+Apertus's (0.9372 to 0.9363): it only removes a number that has another document's label.
+
+With the cached answers it changes no training or test value (train 1.000, test byte-identical to
+v13). The answers of the fresh run, replayed through this code, now give a `submission.csv`
+byte-identical to v13. Two tests cover it.
+
 ## Ideas we measured and dropped
 
 | Idea | Result | Why it failed |
@@ -310,6 +330,8 @@ Three of her suggestions we measured and did not follow:
 | The issue date after an issue-date label always wins over Apertus's (step 22) | 0 fixed, 5 broken on train | On 5 invoices the label search took a neighbouring date |
 | 4 or 5 PaddleOCR workers instead of 3 | Slower | Each worker grows to almost 4 GB; the laptop swapped |
 | PaddleOCR's tiny models instead of medium, for speed on CPUs | 0.9915 on train, 2 invoices to pay held | About 7 times faster on the laptop, but it misreads UIDs; a GPU gives the speed without the loss |
+| Generic fraud signals as rules: name or address differs from the registry, amount far from the vendor's history | A name differs on 31 and an address on 24 invoices to pay, and on none to refuse; the amount ratio spans the same range for both | They would refuse good invoices; in this data they are OCR and spelling differences, not fraud |
+| For a vendor without a registered IBAN (101 of 140), require the IBAN of its paid training invoices | Not built | It changes no decision on train or test: every changed IBAN on train fails mod-97 (14 of 14) and is already refused. It would also make the training answers an input at runtime |
 
 ## Reproducibility check
 
@@ -325,6 +347,10 @@ the date after an issue-date label. It never fires on train, so train stayed 1.0
 one test invoice ("DATA DOCUMENTO: 04.11.2025"). Without it, `make run-test` wrote that row with an
 empty issue date and no longer matched the uploaded v13. `534f83e` restores the fallback, without
 the panel and with three tests; the rerun writes the uploaded file byte for byte again.
+
+On 5 December we cloned `36192a2` fresh and ran `make run-test` with fresh Apertus calls (3.5
+minutes): decisions identical on 200 of 200 invoices, 199 of 200 rows identical. The one difference
+led to step 25; replayed through `17d0f55`, the same answers give the uploaded v13 byte for byte.
 
 ## Open ideas, not measured
 

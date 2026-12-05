@@ -304,15 +304,16 @@ ul.plain li { font-size: 26px; margin-bottom: 16px; line-height: 1.38; }
       <div class="tile"><div class="v">≈ 8 s</div><div class="l">scanned invoice, PDF to decision (OCR on one GPU, Apertus 70B)</div></div>
       <div class="tile"><div class="v">0.77 s</div><div class="l">PaddleOCR per scan on one NVIDIA L40S, same submission as on the CPU</div></div>
       <div class="tile"><div class="v">2 × 80 GB</div><div class="l">GPUs hold Apertus 70B in bf16. The 8B fits in 18 GB.</div></div>
-      <div class="tile"><div class="v">13 s</div><div class="l">QR code, checks and rules for all 200 test invoices</div></div>
+      <div class="tile"><div class="v">3 s</div><div class="l">QR codes, checks and rules for all 200 test invoices, from the cache</div></div>
     </div>
     <div>
       <table class="t">
         <tr><th>Fresh clone, no cache, fresh Apertus calls</th><th></th></tr>
         <tr><td>Decisions identical to the uploaded v13</td><td class="n">200 / 200</td></tr>
         <tr><td>Rows identical in every field</td><td class="n">199 / 200</td></tr>
+        <tr><td>… after step 25 fixed the one field that varied</td><td class="n">200 / 200</td></tr>
         <tr><td>Time for <code>make run-test</code></td><td class="n">3.5 min</td></tr>
-        <tr><td>Tests (<code>make test</code>)</td><td class="n">172 pass</td></tr>
+        <tr><td>Tests (<code>make test</code>)</td><td class="n">175 pass</td></tr>
       </table>
       <p style="font-size:23px;color:#24324a;margin-top:26px;">With the answer cache, a rerun writes the uploaded <code>submission.csv</code> byte for byte.
         PDF to CSV with no manual step: <code>make install</code>, <code>make run-test</code>.</p>
@@ -326,16 +327,15 @@ ul.plain li { font-size: 26px; margin-bottom: 16px; line-height: 1.38; }
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;">
     <div><h3 style="font-size:32px;margin:0 0 22px;">Known limits</h3>
       <ul class="plain">
-        <li>The rules come from 400 invoices. A fraud pattern that is not in them goes unnoticed.</li>
-        <li>Swiss VAT is assumed: a vendor charging 19 % German VAT would be held.</li>
-        <li>Three reviews of test output found kinds of reading errors. The fixes are general code, and the report discloses them.</li>
-        <li>Apertus on the shared gateway is not fully deterministic, so the cache pins the answers.</li>
+        <li>101 of 140 vendors have no IBAN in the registry: a fraudster's valid IBAN on their invoice would be paid. In the data, every changed IBAN fails its check digit (14 of 14).</li>
+        <li>The rules come from 400 invoices. Generic signals do not help here: a name or address that differs from the registry appears on 31 and 24 invoices we must pay.</li>
+        <li>A foreign VAT rate is held for a person to decide. All 77 training invoices from foreign vendors charge Swiss VAT.</li>
       </ul></div>
     <div><h3 style="font-size:32px;margin:0 0 22px;">Next</h3>
       <ul class="plain">
-        <li>Serve Apertus 8B on own hardware: the same 400 decisions in 18 GB of GPU memory.</li>
+        <li>Hold the first payment to an IBAN Elsinore has never paid, until a person confirms it.</li>
         <li>A review queue for held invoices, ordered by reason, so people confirm each refusal and new patterns become rules.</li>
-        <li>Foreign VAT regimes, and checks of an amount against the vendor's payment history.</li>
+        <li>Serve Apertus 8B on own hardware: the same 400 decisions in 18 GB of GPU memory.</li>
       </ul></div>
   </div>
   <div class="strip" style="bottom:110px;">Code, report and experiment log:

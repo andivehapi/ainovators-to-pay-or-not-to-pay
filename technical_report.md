@@ -6,7 +6,7 @@
 - **Team:** AInovators: Andi Vehapi, Edin Grazhda, Gresa Muqaj
 - **Demo:** `link to video`
 - **Repository:** <https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay>
-- **Final commit:** code `115c901`; its `make run-test` writes the uploaded `submission.csv` (v13)
+- **Final commit:** code `17d0f55`; its `make run-test` writes the uploaded `submission.csv` (v13)
   byte for byte
 
 ## 1. Summary
@@ -237,7 +237,7 @@ sanity check, not our target. `docs/experiments.md` lists every step and every r
 | 22 | `c08f1e7` | Field repairs on the new text (v12) | 0.9999 | 0.9997 |
 | 23 | `9b36551` | A street never holds its own house number; Dutch postcodes keep their letters (v13) | 0.9999 | 1.000 |
 | 24 | `5447ae1` | The issue date must agree with the printed due date and payment term | 1.000 | |
-| 25 | `115c901` | A number printed only after a delivery-note, order or customer label is not the invoice number | 1.000 | |
+| 25 | `17d0f55` | A number printed only after a delivery-note, order or customer label is not the invoice number | 1.000 | |
 
 At step 24: extraction 1.000 and balanced accuracy 1.000 (168 of 168 invoices to pay are paid, 232
 of 232 to refuse are refused). One diagnostic upload paid every invoice; its balanced accuracy is
@@ -264,7 +264,7 @@ the text.
 
 ## 7. Reproducibility
 
-- **Commit:** `115c901`. With the answer cache, its `make run-test` writes the uploaded
+- **Commit:** `17d0f55`. With the answer cache, its `make run-test` writes the uploaded
   `submission.csv` (v13) byte for byte.
 - **Steps:** `make install`; copy `.env.example` to `.env` and set `LLM_API_KEY`; `make
   download-data`; `make run-test` writes `submission.csv`, and `make run-train` scores train
@@ -278,7 +278,7 @@ the text.
   were identical to the uploaded v13, and 199 of 200 rows: Apertus had copied a delivery-note
   number ("Bolla n. 4933033") as the invoice number. `not_another_documents_number` now drops a
   number printed only after a delivery-note, order or customer label; the answers of that fresh
-  run, replayed through `115c901`, give a `submission.csv` byte-identical to v13.
+  run, replayed through `17d0f55`, give a `submission.csv` byte-identical to v13.
 - **Tests:** `make test` runs 175 tests (the template's, ours and Edin's VAT tests).
 
 ## 8. Models used
