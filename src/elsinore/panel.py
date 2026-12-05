@@ -42,6 +42,22 @@ def _invoice_pdf(split: str, invoice_id: str) -> Path | None:
     )
 
 
+def export_csv(invoices: list[dict]) -> str:
+    """The submission CSV of saved rows, byte for byte what `elsinore.run` writes for them."""
+    output = io.StringIO(newline="")
+    writer = csv.writer(output, lineterminator="\n")
+    writer.writerow(["id", "extraction", "disposition"])
+    for invoice in sorted(invoices, key=lambda row: row.get("id", "")):
+        writer.writerow(
+            [
+                invoice.get("id", ""),
+                json.dumps(invoice.get("extraction", {}), ensure_ascii=False),
+                invoice.get("disposition", ""),
+            ]
+        )
+    return output.getvalue()
+
+
 def load_invoices(split: str) -> tuple[list[dict], str]:
     """Load the saved pipeline results of a split, exactly as the pipeline wrote them."""
     if split not in {"train", "test"}:
@@ -249,18 +265,7 @@ class PanelHandler(SimpleHTTPRequestHandler):
                 self._send_json({"error": "split must be 'train' or 'test'"}, 400)
                 return
             invoices, _ = load_invoices(split)
-            output = io.StringIO(newline="")
-            writer = csv.writer(output)
-            writer.writerow(["id", "extraction", "disposition"])
-            for invoice in sorted(invoices, key=lambda row: row.get("id", "")):
-                writer.writerow(
-                    [
-                        invoice.get("id", ""),
-                        json.dumps(invoice.get("extraction", {}), ensure_ascii=False),
-                        invoice.get("disposition", ""),
-                    ]
-                )
-            body = output.getvalue().encode("utf-8")
+            body = export_csv(invoices).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "text/csv; charset=utf-8")
             self.send_header("Content-Disposition", f'attachment; filename="{split}_invoices.csv"')

@@ -2,6 +2,7 @@
 
 import json
 
+import pandas as pd
 import pytest
 
 from elsinore import config, panel
@@ -62,3 +63,23 @@ def test_a_new_run_is_picked_up(results):
 def test_unknown_split_is_refused(results):
     with pytest.raises(ValueError):
         panel.load_invoices("validation")
+
+
+def test_export_is_the_csv_the_pipeline_writes(tmp_path):
+    rows = [
+        {"id": "doc-b", "disposition": "pay", "extraction": {"issuer": {"name": 'Zürich, "AG"'}}},
+        {"id": "doc-a", "disposition": "not_pay", "extraction": {"total": 1.5}},
+    ]
+    # The same table elsinore.run builds and writes with pandas
+    table = pd.DataFrame(
+        [
+            {
+                "id": r["id"],
+                "extraction": json.dumps(r["extraction"], ensure_ascii=False),
+                "disposition": r["disposition"],
+            }
+            for r in sorted(rows, key=lambda r: r["id"])
+        ]
+    )
+    table.to_csv(tmp_path / "submission.csv", index=False)
+    assert panel.export_csv(rows) == (tmp_path / "submission.csv").read_text(encoding="utf-8")

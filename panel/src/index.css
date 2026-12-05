@@ -167,6 +167,11 @@ h1 { color: var(--text); font: 750 var(--text-2xl)/1.15 var(--font-display); let
 .card-heading h2 { font: 700 var(--text-lg)/1.3 var(--font-display); letter-spacing: -.01em; }
 .card-heading p { margin-top: 2px; color: var(--text-muted); font-size: var(--text-sm); }
 .empty-state { padding: var(--space-8) var(--space-6); color: var(--text-muted); text-align: center; }
+.no-results { display: grid; max-width: 560px; justify-items: center; gap: var(--space-3); margin: var(--space-8) auto; padding: var(--space-8) var(--space-6); text-align: center; }
+.no-results-icon { display: grid; width: 48px; height: 48px; place-items: center; border-radius: var(--radius); color: var(--primary); background: var(--primary-soft); }
+.no-results h1 { font: 750 var(--text-xl)/1.25 var(--font-display); letter-spacing: -.02em; }
+.no-results p { max-width: 440px; color: var(--text-2); }
+.no-results pre { padding: var(--space-2) var(--space-4); border-radius: var(--radius-sm); color: var(--text); background: var(--surface-2); font: 600 var(--text-md) var(--font-mono); }
 .pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; color: var(--primary-hover); background: var(--primary-soft); font-size: var(--text-sm); font-weight: 600; white-space: nowrap; }
 
 /* ---------- Status and reasons ---------- */

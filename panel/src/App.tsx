@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react"
-import { AlertCircle, RefreshCw } from "lucide-react"
+import { AlertCircle, FolderOpen, RefreshCw } from "lucide-react"
 import { BrandMark } from "./components/BrandMark"
 import { Sidebar } from "./components/Sidebar"
 import { isPay } from "./lib/invoices"
@@ -79,6 +79,8 @@ function App() {
   if (!user) return <AuthPage initialError={authError} onAuthenticated={(account) => { setAuthError(""); setUser(account) }}/>
 
   const selected = route.page === "invoice" ? invoices.find((invoice) => invoice.id === route.id) : undefined
+  // A fresh clone has no saved results until the pipeline has run: say so instead of showing zeros.
+  const noResults = !loading && !error && invoices.length === 0 && route.page !== "sessions"
   const steppingIds = selected && listIds.includes(selected.id) ? listIds : invoices.map((invoice) => invoice.id)
 
   return <div className="app-shell">
@@ -99,11 +101,20 @@ function App() {
       </header>
       {(error || authError) && <div className="global-error" role="alert"><AlertCircle size={18} aria-hidden="true"/><span>{error || authError}</span>{error && <button className="button button-secondary button-sm" onClick={() => setReloadVersion((value) => value + 1)}><RefreshCw size={14} aria-hidden="true"/> Retry</button>}</div>}
       <main id="main" tabIndex={-1}>
+        {noResults && <div className="page-content"><section className="card no-results">
+          <span className="no-results-icon" aria-hidden="true"><FolderOpen size={22}/></span>
+          <h1>No saved decisions for the {split === "test" ? "test" : "training"} set yet</h1>
+          <p>The panel shows what the pipeline wrote to <code>cache/results/{split}.jsonl</code>. Run the pipeline once, then reload.</p>
+          <pre><code>{split === "test" ? "make run-test" : "make run-train"}</code></pre>
+          <button className="button button-primary" onClick={() => setReloadVersion((value) => value + 1)}><RefreshCw size={16} aria-hidden="true"/> Reload</button>
+        </section></div>}
+        {!noResults && <>
         {route.page === "overview" && <OverviewPage invoices={invoices} loading={loading} split={split} route={route} onNavigate={navigate}/>}
         {route.page === "invoices" && <InvoicesPage invoices={invoices} loading={loading} split={split} route={route} onNavigate={navigate} onListChange={setListIds}/>}
         {route.page === "invoice" && <InvoiceReviewPage invoice={selected} loading={loading} split={split} ids={steppingIds} backTo={lastList} onNavigate={navigate}/>}
         {route.page === "suppliers" && <SuppliersPage invoices={invoices} loading={loading} onNavigate={navigate}/>}
         {route.page === "rules" && <RulesPage invoices={invoices} loading={loading} onNavigate={navigate}/>}
+        </>}
         {route.page === "sessions" && <SessionsPage onExpired={handleSessionExpired}/>}
       </main>
       <footer className="page-footer"><span>Elsinore Research AG, Basel</span></footer>
