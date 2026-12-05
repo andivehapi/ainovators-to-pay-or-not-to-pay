@@ -50,3 +50,8 @@ analyze: # which checks predict not_pay on train
 
 compare-vat: # compare VAT decisions using a complete saved train run, with no model calls
 	uv run python -m elsinore.vat_comparison --baseline "$(VAT_BASELINE)"
+
+report: # build AInovators_Report.pdf from technical_report.md (needs pandoc and typst)
+	pandoc technical_report.md --columns=2000 --template=docs/report/template.typ -o docs/report/report.typ
+	typst compile docs/report/report.typ AInovators_Report.pdf
+	rm docs/report/report.typ
