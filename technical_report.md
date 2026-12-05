@@ -63,8 +63,9 @@ the OpenAI-compatible endpoint named by `LLM_BASE_URL`.
 | Model answer cache, OCR cache, results | Local files under `cache/` | None |
 
 - **a) On-premise:** serve Apertus on the organisation's own GPUs and set `LLM_BASE_URL` to that
-  server. The 70B model in bf16 needs about 140 GB of GPU memory, for example two 80 GB cards.
-  The OCR runs on ordinary CPUs.
+  server. Apertus v1.5 70B has 72 billion parameters, so its weights take about 145 GB (135 GiB)
+  in bf16. Two 80 GB cards hold them with a small KV cache, which is enough for our short requests
+  (about 1,650 tokens each); more cards allow more parallel requests. The OCR runs on ordinary CPUs.
 - **b) Air-gapped:** install the Python packages, the PaddleOCR models, Tesseract and its language
   files, and the Apertus weights at build time. The pipeline then makes no call outside the local
   network.
@@ -85,9 +86,12 @@ Measured at the event, on an Apple M3 Pro laptop (18 GB) and the shared gateway:
 | PaddleOCR, one CPU worker | 82 s per scan on average (median 73 s, 90 % within 127 s), up to 4 GB of memory | About 23 workers on CPUs (estimate), so about 90 GB of memory; GPUs should need far fewer, but we did not measure that |
 | PaddleOCR, 3 workers on the laptop | About 150 to 200 scans per hour; more workers made the laptop swap | |
 | Apertus, 6 parallel calls on the gateway | The 200 test invoices in about 10 minutes, so about 3 s per invoice | About 0.3 calls per second, within what we saw |
+| Apertus, one call at a time (10 test invoices, at night) | 6.4 s per invoice (median; 5.0 to 7.1 s), with about 1,400 prompt and 240 answer tokens | |
 | Everything else (QR code, checks, rules), with OCR and model answers cached | 13 s for all 200 test invoices | Negligible |
 
-The OCR is the expensive step on CPUs. Invoices with a text layer (one in ten) skip it.
+The OCR is the expensive step on CPUs. One scanned invoice therefore takes about 1.5 minutes on
+the laptop from PDF to decision, almost all of it OCR. Invoices with a text layer (one in ten) skip
+the OCR and take about as long as the Apertus call.
 
 ## 3. Use of Apertus
 
