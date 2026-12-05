@@ -6,7 +6,7 @@
 
 Assets next to deck.html: fonts/ (Plus Jakarta Sans, SIL Open Font License, see fonts/OFL.txt),
 LUCIDE-LICENSE.txt (the icons), qr-repo.svg (the repository URL), panel-invoice-00107.png (the review
-panel, `make panel`, on training invoice 00107) and invoice-example.png (its scan, used with --no-panel).
+panel, `make panel`: the Don't pay list with invoice 00107 open on its Rules tab) and invoice-example.png (its scan, used with --no-panel).
 """
 
 import sys
@@ -221,8 +221,8 @@ code, .mono {{ font-family: {MONO}; font-size: .84em; }}
 .chip {{ border-radius: 999px; padding: 12px 28px; font-size: 25px; font-weight: 700; color: {WHITE};
          border: 2px solid {ACCENT}; background: rgba(24,151,255,.10); }}
 /* product */
-.shot {{ position: absolute; left: 830px; top: 338px; width: 1180px; border-radius: 18px;
-         border: 1px solid rgba(255,255,255,.10); box-shadow: 0 40px 120px rgba(0,0,0,.55); }}
+.shot {{ position: absolute; right: 0; top: 338px; width: 1120px; border-radius: 18px 0 0 18px;
+         border: 1px solid rgba(255,255,255,.10); border-right: 0; box-shadow: 0 40px 120px rgba(0,0,0,.55); }}
 .shot-cap {{ position: absolute; right: 140px; top: 296px; font-size: 20px; font-weight: 700; letter-spacing: .2em;
              text-transform: uppercase; color: {KICKER}; }}
 .scan {{ position: absolute; right: 160px; top: 96px; height: 888px; border-radius: 10px; transform: rotate(1.2deg);
@@ -270,8 +270,9 @@ def example_visual():
     """Slide 4's picture: the review panel with the scan, or the scan alone."""
     if PANEL:
         return ('<div class="shot-cap">The review panel · <span style="color:#fff">make panel</span></div>'
-                '<img class="shot" src="panel-invoice-00107.png" alt="Review panel: invoice 00107 of Christen '
-                'Management AG, refused because the IBAN differs from the registered account, next to the scan">')
+                '<img class="shot" src="panel-invoice-00107.png" alt="Review panel: the Don\'t pay list with invoice '
+                '00107 of Christen Management AG open, its 12 rules, one failed: the IBAN differs from the '
+                'supplier\'s registered account">')
     return '<img class="scan" src="invoice-example.png" alt="Scanned invoice 00107 of Christen Management AG">'
 
 
