@@ -298,7 +298,7 @@ the text.
 | PaddleOCR | 3.8.0, PP-OCRv6 small and tiny detection and recognition models (Apache-2.0) | Laptop CPU, measured only | Speed comparison with the medium models (not in the submission) |
 | Tesseract OCR | 5.5.2, `tessdata_fast` deu, fra, ita, eng | Runtime, local | Footer pass and second look at failing IBANs, UIDs, totals and numbers |
 | Claude (Anthropic) | Opus 5.5; Fable 5.2 for the final audit | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23 and 25), running the GPU measurement, building the review panel, and editing this report, the pitch deck and the demo video. Fable 5.2 audited the submission before upload and corrected wording in this report, the README and the pitch deck |
-| Codex (OpenAI) | Version not recorded | Development only, never at runtime | Coding assistant for Edin's contributions |
+| Codex (OpenAI) | The latest Codex model on 4 December 2026 (name not recorded) | Development only, never at runtime | Coding assistant for Edin's contributions |
 | Seedance 2.5 (ByteDance), via Higgsfield | 2.5 | Demo video only | The video's opening scene and drone shot; not part of the solution |
 | Seed Audio (ByteDance), via Higgsfield | 1.0 | Demo video only | The video's voice-over |
 | Whisper (faster-whisper) | base.en | Demo video only, local | Timing the video's captions |
