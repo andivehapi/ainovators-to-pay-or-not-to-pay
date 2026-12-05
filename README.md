@@ -288,6 +288,23 @@ baseline SHA-256 is
 `b73ef677ad0186f7c53dbdadc9eb2173ee195485b26399717c8ab8448357ce9a`.
 The exported candidate was also checked through `python -m utils.score`.
 
+## Invoice review panel
+
+A local, read-only view of the pipeline's saved decisions: an overview of why invoices were
+refused, the invoice list with each refusal reason, and every invoice's 12 decision rules next to
+the original PDF. It reads `cache/results/<split>.jsonl` exactly as `make run-test` and
+`make run-train` wrote them, makes no model calls and changes nothing, so it always shows the
+decisions in `submission.csv` once `make run-test` has run. Its CSV export is that same output.
+
+```shell
+make panel-build   # once, and after every change in panel/ (needs Node 20+)
+make panel         # then open http://127.0.0.1:8000
+```
+
+Create an account on first use. Accounts and sessions live in `cache/panel-auth.sqlite3`
+(passwords as scrypt hashes), and the server binds to localhost. For UI work, run `make panel-dev`
+and `cd panel && npm run dev`, then open <http://127.0.0.1:5173>.
+
 ## License
 
 All Hack Apertus projects are open-sourced. Please check our Terms & Conditions for specific licensing details (6. What you build is open source): https://hackapertus.ch/terms-and-conditions

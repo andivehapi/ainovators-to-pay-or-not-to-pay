@@ -1,4 +1,4 @@
-.PHONY: help uv install download-data lint format test score ocr-paddle transcripts run-train run-test analyze compare-vat
+.PHONY: help uv install download-data lint format test score ocr-paddle transcripts run-train run-test analyze compare-vat panel panel-build panel-dev
 export PATH := $(HOME)/.local/bin:$(PATH)
 COMPETITION ?= hackapertus-artificialy
 GROUND_TRUTHS ?= data/train.csv
@@ -55,3 +55,12 @@ report: # build AInovators_Report.pdf from technical_report.md (needs pandoc and
 	pandoc technical_report.md --columns=2000 --template=docs/report/template.typ -o docs/report/report.typ
 	typst compile docs/report/report.typ AInovators_Report.pdf
 	rm docs/report/report.typ
+
+panel-build: # build the invoice review panel (needs Node 20+)
+	cd panel && npm ci && npm run build
+
+panel: # serve the built panel and its read-only data API at http://127.0.0.1:8000
+	uv run python -m elsinore.panel
+
+panel-dev: # the data API for `cd panel && npm run dev` (Vite at http://127.0.0.1:5173)
+	uv run python -m elsinore.panel
