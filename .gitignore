@@ -38,6 +38,8 @@ build/
 # Model answers and run results stay local; the OCR transcripts are committed, so every
 # teammate and a rerun by the judges read exactly the same text (it takes ~25 min to redo).
 /cache/llm/
+# Panel accounts and sessions: local only
+/cache/panel-auth.sqlite3*
 /cache/results/
 /cache/vat-evaluation/
 /cache/*.csv
