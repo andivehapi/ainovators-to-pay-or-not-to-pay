@@ -83,12 +83,14 @@ def main():
             path = futures[future]
             try:
                 rows[path.stem] = future.result()
-            except Exception as error:  # noqa: BLE001 - keep a valid row, one bad invoice must not stop the run
+            except Exception as error:  # noqa: BLE001 - one bad invoice must not stop the run
+                # Fail closed: an invoice the pipeline could not process is held for a person.
                 log.error("%s failed: %s", path.name, error)
                 rows[path.stem] = {
                     "id": path.stem,
                     "extraction": json.loads(extract.to_extraction({}).model_dump_json()),
-                    "disposition": "pay",
+                    "disposition": "not_pay",
+                    "reasons": ["processing_failed"],
                     "error": str(error),
                 }
             if i % 20 == 0:
