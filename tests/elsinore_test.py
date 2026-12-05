@@ -130,6 +130,30 @@ def test_issue_date_kept_when_it_agrees_or_nothing_labelled_fits():
     assert extract.issue_date_from_terms(raw, unlabelled) == raw
 
 
+INVOICE_WITHOUT_ISSUE_DATE = """Fattura 0001/2025
+PERIODO DI RIFERIMENTO: 01.10.2025-31.10.2025; DATA DOCUMENTO: 04.11.2025
+04.12.2025
+17.10.2025 - Documento di trasporto LS-626308"""
+
+
+def test_missing_issue_date_is_read_after_an_issue_date_label():
+    # Apertus left the issue date empty; the page prints it after "DATA DOCUMENTO".
+    raw = {"issued_on": None, "due_on": "04.12.2025"}
+    fixed = extract.apply_issue_date_from_text(raw, INVOICE_WITHOUT_ISSUE_DATE)
+    assert fixed["issued_on"] == "04.11.2025"
+
+
+def test_issue_date_label_over_a_row_of_dates_takes_its_own_column():
+    text = "Order date Invoice date\n28.10.2025 04.11.2025"
+    fixed = extract.apply_issue_date_from_text({"issued_on": None}, text)
+    assert fixed["issued_on"] == "04.11.2025"
+
+
+def test_issue_date_from_apertus_is_never_replaced_by_the_label():
+    raw = {"issued_on": "05.11.2025"}
+    assert extract.apply_issue_date_from_text(raw, INVOICE_WITHOUT_ISSUE_DATE) == raw
+
+
 @pytest.mark.parametrize(
     "line, expected",
     [

@@ -37,6 +37,12 @@ SYSTEM = (
     "Use null for a value the invoice does not show. Answer with one JSON object only."
 )
 
+ISSUE_DATE_LABEL = re.compile(
+    r"\b(?:data\s+(?:di\s+)?(?:emissione|fattura|documento)"
+    r"|date\s+(?:d['’]émission|d['’]emission|de\s+facture|of\s+issue|issued)"
+    r"|invoice\s+date|ausstellungsdatum|rechnungsdatum)\b",
+    re.IGNORECASE,
+)
 DATE_FIELD_MARKER = re.compile(r"\b(?:data|date|datum|fecha)\b", re.IGNORECASE)
 DATE_TOKEN = re.compile(
     r"\b(?:\d{4}[-/.]\d{1,2}[-/.]\d{1,2}"
@@ -44,6 +50,48 @@ DATE_TOKEN = re.compile(
     r"|\d{1,2}\.?\s+[A-Za-zÀ-ÿ.]+\s+\d{4}"
     r"|[A-Za-zÀ-ÿ]+\s+\d{1,2},?\s+\d{4})\b"
 )
+
+
+def issue_date_from_text(text):
+    """Read an issue date only when it follows an explicit invoice-date label."""
+    lines = text.splitlines()
+    for index, line in enumerate(lines):
+        labels = list(ISSUE_DATE_LABEL.finditer(line))
+        if not labels:
+            continue
+        label = labels[-1]
+        direct = [match for match in DATE_TOKEN.finditer(line[label.end() :])]
+        if direct:
+            date_match = direct[0]
+            printed = date_match.group(0)
+            parsed = normalize.to_date(printed)
+            if parsed:
+                return {"date": parsed, "label": label.group(0), "printed_date": printed}
+
+        next_line = next(
+            (candidate.strip() for candidate in lines[index + 1 :] if candidate.strip()), ""
+        )
+        dates = list(DATE_TOKEN.finditer(next_line))
+        if dates:
+            # OCR often puts table headings on one line and their values below. Match the
+            # corresponding date column instead of taking the first date (often order date).
+            prior_date_columns = len(list(DATE_FIELD_MARKER.finditer(line[: label.start()])))
+            date_match = dates[min(prior_date_columns, len(dates) - 1)]
+            printed = date_match.group(0)
+            parsed = normalize.to_date(printed)
+            if parsed:
+                return {"date": parsed, "label": label.group(0), "printed_date": printed}
+    return None
+
+
+def apply_issue_date_from_text(raw, text):
+    """Fill a missing issue date from labeled OCR evidence, preserving model values."""
+    if raw.get("issued_on"):
+        return raw
+    evidence = issue_date_from_text(text)
+    if not evidence:
+        return raw
+    return {**raw, "issued_on": evidence["printed_date"]}
 
 
 def _prompt(doc):
@@ -652,6 +700,7 @@ def extract(doc, model=None):
             break
         except json.JSONDecodeError:
             raw = {}
+    raw = apply_issue_date_from_text(raw, doc.get("text", ""))
     corrected = apply_printed_uid(
         apply_qr(raw, doc.get("qr")), doc.get("text"), doc.get("footer_uid")
     )
