@@ -5,7 +5,8 @@
 - **Event:** On-site Basel, 4 to 5 December 2026
 - **Team:** AInovators: Andi Vehapi, Edin Grazhda, Gresa Muqaj
 - **Demo:** `link to video`
-- **Final commit:** `7bca77e` (code `9b36551`, plus the `submission.csv` it produced)
+- **Final commit:** code `5447ae1`; its `make run-test` writes the uploaded `submission.csv` (v13,
+  committed in `7bca77e`) byte for byte
 
 ## 1. Summary
 
@@ -20,9 +21,9 @@ QR code, IBAN and reference check digits, the UID check digit, Elsinore's vendor
 payment history, and the invoice's own VAT arithmetic. Twelve explicit rules turn the check
 results into the decision. Any failed rule refuses the invoice, so the system fails closed.
 
-On the 400 training invoices the pipeline scores **0.9999**: extraction 0.9999, balanced accuracy
-1.000. All 400 decisions are right, and one field is wrong. We got there in 23 measured steps from
-a 0.691 baseline (section 6). On the public leaderboard the final version (v13) scores **1.000**.
+On the 400 training invoices the pipeline scores **1.000**: every field and every decision is
+right. We got there in 24 measured steps from a 0.691 baseline (section 6). On the public
+leaderboard our submission (v13, which step 24 leaves unchanged) scores **1.000**.
 
 The largest single gain was the text, not the rules. Replacing Tesseract with PaddleOCR raised the
 train score from 0.958 to 0.985 with the same prompt and the same code (step 21).
@@ -200,11 +201,13 @@ rule on the true training fields first, then kept it only if the full pipeline s
   train, so train cannot confirm them. The public score rose from 0.99969 to 1.000 with step 23;
   the private half of the test set is unseen.
 - **Rules come from 400 invoices.** A fraud pattern that is not in the training set goes
-  unnoticed. Train against public: 0.946 against 0.928 for v9, 0.9999 against 0.9997 for v12, and
+  unnoticed, and a train score of 1.000 says nothing about it. Train against public: 0.946 against 0.928 for v9, 0.9999 against 0.9997 for v12, and
   0.9999 against 1.000 for v13.
-- **One training error is left.** Apertus took a neighbouring date as the issue date (13.09.25
-  where the page prints "DATA 17.09.25"). Letting a labelled issue date overrule Apertus fixed none
-  and broke 5, so we did not.
+- **Step 24 is tested on one invoice.** Apertus took a neighbouring date as the issue date
+  (13.09.25 where the page prints "DATA 17.09.25"). Letting a labelled issue date overrule Apertus
+  fixed none and broke 5. Step 24 instead requires the issue date to agree with the printed due date
+  and payment term. It fixes this invoice and fires on no other training or test invoice, so the
+  data barely tests it.
 - **Swiss VAT assumed.** `vat_rate_impossible` refuses anything above 8.1%. A foreign vendor that
   correctly charges 19% German VAT would be refused. No such invoice was paid in train.
 - **Not fully deterministic across runs.** With fresh model calls, 3 of 200 test rows differed in
@@ -247,8 +250,9 @@ every step and every rejected idea.
 | 21 | `933e850` | PaddleOCR text for the 540 scans, lines rebuilt from the word boxes | 0.985 | |
 | 22 | `c08f1e7` | Field repairs on the new text (v12) | 0.9999 | 0.9997 |
 | 23 | `9b36551` | A street never holds its own house number; Dutch postcodes keep their letters (v13) | 0.9999 | 1.000 |
+| 24 | `5447ae1` | The issue date must agree with the printed due date and payment term (test output unchanged) | 1.000 | |
 
-Train 400 at step 23: extraction 0.9999, balanced accuracy 1.000 (168 of 168 invoices to pay are
+Train 400 at step 24: extraction 1.000, balanced accuracy 1.000 (168 of 168 invoices to pay are
 paid, 232 of 232 invoices to refuse are refused). The two biggest public steps were Gresa's review
 of the reading errors (v8: 0.853 to 0.926) and the switch to PaddleOCR with the repairs on its text
 (v12: 0.930 to 0.9997).
@@ -275,8 +279,8 @@ decision, not from the reading.
 
 ## 7. Reproducibility
 
-- **Commit:** `7bca77e`, whose `submission.csv` was produced by `make run-test` on the code of
-  `9b36551`.
+- **Commit:** `5447ae1`. Its `make run-test` writes the uploaded `submission.csv` (produced by
+  `9b36551` and committed in `7bca77e`) byte for byte.
 - **Steps:** `make install`, set `LLM_API_KEY` in `.env`, `make download-data`, `make run-test`
   (details in the README). The OCR transcripts are committed; `make ocr-paddle` is only needed for
   new scans.
@@ -284,10 +288,10 @@ decision, not from the reading.
   PaddleOCR 3.8.0 in its own Python 3.12 environment (PaddlePaddle has no wheels for 3.14 yet). A
   laptop is enough: the model runs on the endpoint. About 10 minutes for the 200 test invoices with
   fresh model calls.
-- **Measured:** with the answer cache, a rerun of v13 writes the uploaded `submission.csv` byte for
-  byte. Earlier, a fresh clone of `88abe3c` with fresh Apertus calls gave identical decisions on
+- **Measured:** with the answer cache, a rerun of `5447ae1` writes the uploaded `submission.csv`
+  byte for byte. Earlier, a fresh clone of `88abe3c` with fresh Apertus calls gave identical decisions on
   200 of 200 test invoices, 197 of 200 identical rows, and a train score of 0.9098 against 0.9099.
-- **Tests:** `make test` runs 167 tests (the template's, ours and Edin's VAT tests).
+- **Tests:** `make test` runs 169 tests (the template's, ours and Edin's VAT tests).
 
 ## 8. Models used
 

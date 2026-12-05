@@ -53,6 +53,7 @@ Train 400 is the leaderboard score (extraction × balanced accuracy) on the 400 
 | 21 | `933e850` | PaddleOCR (open PP-OCRv6 models) instead of Tesseract for the text of the 540 scans, lines rebuilt from the word boxes | 0.985 | |
 | 22 | `c08f1e7` | Field repairs found on the new text, see below (v12) | 0.9999 | 0.9997 |
 | 23 | `9b36551` | A street never holds its own house number; Dutch postcodes keep their letters (v13) | 0.9999 | 1.000 |
+| 24 | `5447ae1` | The issue date must agree with the printed due date and payment term, see below | 1.000 | not uploaded: test output unchanged |
 
 Step 17 (v9) in detail: extraction 0.981, balanced accuracy 0.964. Of 168 invoices to pay, 158 are
 paid; of 232 to refuse, 229 are refused. Step 18 adds 2 more paid invoices (160 of 168) and
@@ -137,8 +138,8 @@ switching it off alone in the full step 22; no repair costs a right train value:
 | "Fr." beside an amount (`normalize.to_amount`) | "11'654.50 Fr." is 11654.50, not 1165450, and "Fr. 2,556.57" is no longer empty | none on train |
 
 The same repairs on the Tesseract text of step 20 give 0.962 instead of 0.958: most of the gain is
-the text. One error is left on train: an issue date that Apertus read as 13.09.25 where the page
-prints "DATA 17.09.25".
+the text. One error was left on train: an issue date that Apertus read as 13.09.25 where the page
+prints "DATA 17.09.25". Step 24 fixed it.
 
 On test (200 invoices), against v11: 108 fields and 6 decisions change, all six from not_pay to
 pay. Each traces back to a Tesseract misreading: a UID not read (the vendor looked unknown), three
@@ -171,6 +172,23 @@ no true street holds a digit, and the true Dutch postcodes are written "8911 KH"
 stayed identical, and on test exactly these two fields changed. No test value is in the code. A
 format scan of the test output (digits in streets or cities, postcode formats per country, due
 date before issue date) flags nothing, as on the train truth. The public score became 1.000.
+
+## The last training error (step 24)
+
+Apertus read the issue date of an Italian invoice as 13.09.25, the delivery date of its first item
+line, where the page prints "DATA 17.09.25". The same page prints "SCADENZA 27.09.25" and "Termine
+di pagamento: 10 giorni netti", and 27.09.25 minus 10 days is 17.09.25.
+
+`issue_date_from_terms` turns this into a check: the issue date plus the printed payment term must
+give the printed due date. When it does not, and a date after a date label does, that date becomes
+the issue date. This is narrower than the idea we dropped at step 22 (any labelled date wins: 0
+fixed, 5 broken), because the new date must also fit the invoice's own payment terms.
+
+It fires on 1 of the 400 training invoices, which it fixes, and on none of the 200 test invoices.
+Train is now 1.000 (extraction 1.000, balanced accuracy 1.000). `submission.csv` is still the
+uploaded v13, byte for byte, so there was nothing to upload. Because it fires only once, the data
+barely tests it. We kept it because it is the same arithmetic as `due_from_terms`, which fills a
+missing due date from the issue date and the term, and is right on 21 of 22 training invoices.
 
 ## The diagnostic upload
 
