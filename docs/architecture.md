@@ -20,7 +20,7 @@ flowchart TD
         fix --> checks["Checks: registry, history,<br/>blacklist, VAT arithmetic"]
         db[("elsinore.sqlite<br/>vendors, blacklist, paid invoices")] --> checks
         checks --> rules["12 rules (decide.py)"]
-        rules --> out["pay / not_pay + reasons<br/>submission.csv, trace, review panel"]
+        rules --> out["pay / not_pay + reasons<br/>submission.csv, trace"]
     end
 ```
 
@@ -40,4 +40,3 @@ tools. All checks and the decision are code.
 | `checks.py`, `vat.py`, `vat_amount.py`, `arithmetic.py` | Registry checks and VAT arithmetic |
 | `decide.py` | The rules, each with a name that becomes the reason |
 | `run.py` | Runs the pipeline in parallel threads and writes the CSV and a JSONL trace per invoice |
-| `panel.py` and `panel/` | A local review panel: the invoice, the fields, the checks and the reasons side by side |

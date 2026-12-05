@@ -5,7 +5,7 @@
 - **Event:** On-site Basel, 4 to 5 December 2026
 - **Team:** AInovators: Andi Vehapi, Edin Grazhda, Gresa Muqaj
 - **Demo:** `link to video`
-- **Final commit:** code `5447ae1`; its `make run-test` writes the uploaded `submission.csv` (v13,
+- **Final commit:** code `534f83e`; its `make run-test` writes the uploaded `submission.csv` (v13,
   committed in `7bca77e`) byte for byte
 
 ## 1. Summary
@@ -145,7 +145,7 @@ to 0.985 on train.
    corrected to the nearest known vendor: 11 training invoices are frauds that use a UID one digit
    away from a real vendor's.
 7. **Fail closed, and explain.** Twelve named rules (`decide.py`). Any rule that fires refuses the
-   invoice, and its name is the reason shown in the trace and the review panel.
+   invoice, and its name is the reason shown in the trace.
 8. **Reproducible.** Model answers are cached by a hash of the request, and OCR results by a hash
    of the file. PaddleOCR's raw word boxes are committed with the transcripts. A rerun gives the
    same CSV, byte for byte.
@@ -299,7 +299,7 @@ as v13. The checks carry the decisions; the larger model reads the last fields.
 
 ## 7. Reproducibility
 
-- **Commit:** `5447ae1`. Its `make run-test` writes the uploaded `submission.csv` (produced by
+- **Commit:** `534f83e`. Its `make run-test` writes the uploaded `submission.csv` (produced by
   `9b36551` and committed in `7bca77e`) byte for byte.
 - **Steps:** `make install`, set `LLM_API_KEY` in `.env`, `make download-data`, `make run-test`
   (details in the README). The OCR transcripts are committed; `make ocr-paddle` is only needed for
@@ -308,10 +308,10 @@ as v13. The checks carry the decisions; the larger model reads the last fields.
   PaddleOCR 3.8.0 in its own Python 3.12 environment (PaddlePaddle has no wheels for 3.14 yet). A
   laptop is enough: the model runs on the endpoint. About 10 minutes for the 200 test invoices with
   fresh model calls.
-- **Measured:** with the answer cache, a rerun of `5447ae1` writes the uploaded `submission.csv`
+- **Measured:** with the answer cache, a rerun of `534f83e` writes the uploaded `submission.csv`
   byte for byte. Earlier, a fresh clone of `88abe3c` with fresh Apertus calls gave identical decisions on
   200 of 200 test invoices, 197 of 200 identical rows, and a train score of 0.9098 against 0.9099.
-- **Tests:** `make test` runs 169 tests (the template's, ours and Edin's VAT tests).
+- **Tests:** `make test` runs 172 tests (the template's, ours and Edin's VAT tests).
 
 ## 8. Models used
 

@@ -298,6 +298,13 @@ On 4 December we cloned `88abe3c` fresh and ran it with fresh Apertus calls (emp
 - 197 of 200 rows identical in every field (the 3 others differ in one field each);
 - train 0.9098 against 0.9099.
 
+On 5 December the review panel was taken out of `main` again (`4429f81`). That revert also removed
+`apply_issue_date_from_text` (Edin, `1c43c77`), which reads an issue date Apertus left empty from
+the date after an issue-date label. It never fires on train, so train stayed 1.000, but it fires on
+one test invoice ("DATA DOCUMENTO: 04.11.2025"). Without it, `make run-test` wrote that row with an
+empty issue date and no longer matched the uploaded v13. `534f83e` restores the fallback, without
+the panel and with three tests; the rerun writes the uploaded file byte for byte again.
+
 ## Open ideas, not measured
 
 - A currency fallback when it is empty, and Italian month names in dates.
