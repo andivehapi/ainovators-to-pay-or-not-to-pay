@@ -5,7 +5,7 @@
 - **Event:** On-site Basel, 4 to 5 December 2026
 - **Team:** AInovators: Andi Vehapi, Edin Grazhda, Gresa Muqaj
 - **Demo:** [AInovators_demo.mp4](https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay/releases/download/demo/AInovators_demo.mp4)
-  (1 min 56 s), attached to the repository's release `demo`
+  (1 min 55 s), attached to the repository's release `demo`
 - **Repository:** <https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay>
 - **Final commit:** code `17d0f55`; its `make run-test` writes the uploaded `submission.csv` (v13)
   byte for byte
@@ -296,7 +296,7 @@ the text.
 | PaddleOCR | 3.8.0, PP-OCRv6 medium detection and recognition models (Apache-2.0), PaddlePaddle 3.3.1 | Runtime, local CPU (also measured on an NVIDIA L40S) | Text of scanned and photographed pages |
 | Tesseract OCR | 5.5.2, `tessdata_fast` deu, fra, ita, eng | Runtime, local | Footer pass and second look at failing IBANs, UIDs, totals and numbers |
 | Claude (Anthropic) | Opus 5.5 | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23 and 25), running the GPU measurement, building the review panel, and editing this report, the pitch deck and the demo video |
-| Seedance 2.5 (ByteDance), via Higgsfield | 2.5 | Demo video only | The drone shot that opens the video; not part of the solution |
+| Seedance 2.5 (ByteDance), via Higgsfield | 2.5 | Demo video only | The video's opening scene and drone shot; not part of the solution |
 | Seed Audio (ByteDance), via Higgsfield | 1.0 | Demo video only | The video's voice-over |
 | Whisper (faster-whisper) | base.en | Demo video only, local | Timing the video's captions |
 
