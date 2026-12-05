@@ -2,7 +2,7 @@
 
 import pytest
 
-from elsinore import checks, extract, normalize, reference
+from elsinore import checks, extract, normalize, reference, repairs
 
 
 @pytest.mark.parametrize(
@@ -64,7 +64,7 @@ def test_bad_field_does_not_break_the_row():
 
 def test_printed_uid_skips_elsinore_and_keeps_fakes():
     text = "N° TVA client: CHE-030.006.295\nIDE: CHE-626.912.324 MWST\nCHE 030 006 296"
-    assert extract.printed_uids(text) == ["CHE-626.912.324"]
+    assert repairs.printed_uids(text) == ["CHE-626.912.324"]
 
 
 def test_reference_only_when_check_digits_are_right():
@@ -103,7 +103,7 @@ def test_damaged_dates(raw, expected):
 
 def test_due_date_from_payment_terms():
     raw = {"issued_on": "15.12.2025", "due_on": None}
-    assert extract.due_from_terms(raw, "Zahlbar innert 30 Tagen netto")["due_on"] == "2026-01-14"
+    assert repairs.due_from_terms(raw, "Zahlbar innert 30 Tagen netto")["due_on"] == "2026-01-14"
 
 
 INVOICE_WITH_TERMS = """CODICE CLIENTE 80.613 DATA 17.09.25
@@ -116,18 +116,18 @@ Termine di pagamento: 10 giorni netti"""
 def test_issue_date_must_agree_with_due_date_and_term():
     # Apertus took the delivery date of an item line; 27.09.25 minus 10 days is the DATA line.
     raw = {"issued_on": "13.09.25", "due_on": "27.09.25"}
-    assert extract.issue_date_from_terms(raw, INVOICE_WITH_TERMS)["issued_on"] == "17.09.25"
+    assert repairs.issue_date_from_terms(raw, INVOICE_WITH_TERMS)["issued_on"] == "17.09.25"
 
 
 def test_issue_date_kept_when_it_agrees_or_nothing_labelled_fits():
     agrees = {"issued_on": "17.09.25", "due_on": "27.09.25"}
-    assert extract.issue_date_from_terms(agrees, INVOICE_WITH_TERMS) == agrees
+    assert repairs.issue_date_from_terms(agrees, INVOICE_WITH_TERMS) == agrees
     # 27.09.25 minus 10 days is printed only on an item line without a date label.
     unlabelled = INVOICE_WITH_TERMS.replace("DATA 17.09.25", "DATA 16.09.25").replace(
         "13.09.25·", "17.09.25·"
     )
     raw = {"issued_on": "16.09.25", "due_on": "27.09.25"}
-    assert extract.issue_date_from_terms(raw, unlabelled) == raw
+    assert repairs.issue_date_from_terms(raw, unlabelled) == raw
 
 
 INVOICE_WITHOUT_ISSUE_DATE = """Fattura 0001/2025
@@ -139,19 +139,19 @@ PERIODO DI RIFERIMENTO: 01.10.2025-31.10.2025; DATA DOCUMENTO: 04.11.2025
 def test_missing_issue_date_is_read_after_an_issue_date_label():
     # Apertus left the issue date empty; the page prints it after "DATA DOCUMENTO".
     raw = {"issued_on": None, "due_on": "04.12.2025"}
-    fixed = extract.apply_issue_date_from_text(raw, INVOICE_WITHOUT_ISSUE_DATE)
+    fixed = repairs.apply_issue_date_from_text(raw, INVOICE_WITHOUT_ISSUE_DATE)
     assert fixed["issued_on"] == "04.11.2025"
 
 
 def test_issue_date_label_over_a_row_of_dates_takes_its_own_column():
     text = "Order date Invoice date\n28.10.2025 04.11.2025"
-    fixed = extract.apply_issue_date_from_text({"issued_on": None}, text)
+    fixed = repairs.apply_issue_date_from_text({"issued_on": None}, text)
     assert fixed["issued_on"] == "04.11.2025"
 
 
 def test_issue_date_from_apertus_is_never_replaced_by_the_label():
     raw = {"issued_on": "05.11.2025"}
-    assert extract.apply_issue_date_from_text(raw, INVOICE_WITHOUT_ISSUE_DATE) == raw
+    assert repairs.apply_issue_date_from_text(raw, INVOICE_WITHOUT_ISSUE_DATE) == raw
 
 
 @pytest.mark.parametrize(
@@ -201,7 +201,7 @@ def test_second_look_loose_iban(line, expected):
     ],
 )
 def test_clean_uid(printed_uid, text, footer, kept):
-    cleaned = extract.clean_uid({"issuer_uid": printed_uid}, text, footer)["issuer_uid"]
+    cleaned = repairs.clean_uid({"issuer_uid": printed_uid}, text, footer)["issuer_uid"]
     assert cleaned == (printed_uid if kept else None)
 
 
@@ -253,13 +253,13 @@ def test_on_total_line(text, amount, expected):
 def test_require_total_label():
     raw = {"total": "12735.00", "subtotal": "12735.00"}
     net_only = {"text": "Dettaglio IVA Imponibile 12 735.00", "qr": None}
-    assert extract.require_total_label(raw, net_only)["total"] is None
+    assert repairs.require_total_label(raw, net_only)["total"] is None
     with_total = {"text": "Imponibile 12 735.00\nTotale da pagare 12 735.00", "qr": None}
-    assert extract.require_total_label(raw, with_total)["total"] == "12735.00"
+    assert repairs.require_total_label(raw, with_total)["total"] == "12735.00"
     from_qr = {"text": "Dettaglio IVA Imponibile 12 735.00", "qr": {"total": 12735.0}}
-    assert extract.require_total_label(raw, from_qr)["total"] == "12735.00"
+    assert repairs.require_total_label(raw, from_qr)["total"] == "12735.00"
     vat_added = {"total": "13766.54", "subtotal": "12735.00"}
-    assert extract.require_total_label(vat_added, net_only)["total"] == "13766.54"
+    assert repairs.require_total_label(vat_added, net_only)["total"] == "13766.54"
 
 
 @pytest.mark.parametrize(
@@ -279,8 +279,8 @@ def test_letter_repaired_uids(text, expected):
 
 def test_repair_uid_letters_keeps_a_valid_uid():
     raw = {"issuer_uid": "CHE-261.535.751"}
-    assert extract.repair_uid_letters(raw, "UID:CHE-97L555.415")["issuer_uid"] == "CHE-261.535.751"
-    assert extract.repair_uid_letters({"issuer_uid": None}, "UID:CHE-26L535.751")["issuer_uid"] == (
+    assert repairs.repair_uid_letters(raw, "UID:CHE-97L555.415")["issuer_uid"] == "CHE-261.535.751"
+    assert repairs.repair_uid_letters({"issuer_uid": None}, "UID:CHE-26L535.751")["issuer_uid"] == (
         "CHE-261.535.751"
     )
 
@@ -342,7 +342,7 @@ Steuersatz Nettobetrag MWST MWST 295.98
 )
 def test_net_from_label(text, net, total, expected):
     raw = {"subtotal": net, "total": total}
-    assert extract.net_from_label(raw, {"text": text})["subtotal"] == expected
+    assert repairs.net_from_label(raw, {"text": text})["subtotal"] == expected
 
 
 @pytest.mark.parametrize(
@@ -366,20 +366,20 @@ def test_dates_without_spaces(raw, expected):
     ],
 )
 def test_require_printed_number(number, text, qr, kept):
-    out = extract.require_printed_number({"number": number}, {"text": text, "qr": qr})
+    out = repairs.require_printed_number({"number": number}, {"text": text, "qr": qr})
     assert (out["number"] == number) is kept
 
 
 def test_city_keeps_its_canton():
     raw = {"issuer_city": "Ecublens", "issuer_zip": "1024"}
     doc = {"text": "Chemin des Rosiers 129\n1024 Ecublens VD\nSwitzerland", "qr": None}
-    assert extract.city_with_canton(raw, doc)["issuer_city"] == "Ecublens VD"
+    assert repairs.city_with_canton(raw, doc)["issuer_city"] == "Ecublens VD"
     assert (
-        extract.city_with_canton(raw, {"text": "1024 Ecublens", "qr": None})["issuer_city"]
+        repairs.city_with_canton(raw, {"text": "1024 Ecublens", "qr": None})["issuer_city"]
         == "Ecublens"
     )
     assert (
-        extract.city_with_canton(raw, {**doc, "qr": {"city": "Ecublens"}})["issuer_city"]
+        repairs.city_with_canton(raw, {**doc, "qr": {"city": "Ecublens"}})["issuer_city"]
         == "Ecublens"
     )
 
@@ -394,26 +394,26 @@ def test_city_keeps_its_canton():
     ],
 )
 def test_drop_impossible_iban(iban, expected):
-    assert extract.drop_impossible_iban({"iban": iban})["iban"] == expected
+    assert repairs.drop_impossible_iban({"iban": iban})["iban"] == expected
 
 
 def test_repair_legal_form():
     assert (
-        extract.repair_legal_form({"issuer_name": "Moretti S.r.I.s."})["issuer_name"]
+        repairs.repair_legal_form({"issuer_name": "Moretti S.r.I.s."})["issuer_name"]
         == "Moretti S.r.l.s."
     )
     assert (
-        extract.repair_legal_form({"issuer_name": "Schiltz S.à r.I."})["issuer_name"]
+        repairs.repair_legal_form({"issuer_name": "Schiltz S.à r.I."})["issuer_name"]
         == "Schiltz S.à r.l."
     )
-    assert extract.repair_legal_form({"issuer_name": "Ivo Ruf AG"})["issuer_name"] == "Ivo Ruf AG"
+    assert repairs.repair_legal_form({"issuer_name": "Ivo Ruf AG"})["issuer_name"] == "Ivo Ruf AG"
 
 
 def test_labelled_net_stays_on_its_line():
     # This layout prints every amount above its caption: "SUBTOTALE" is not followed by the net.
     text = "28'584.80\nSUBTOTALE\n2'315.37\nIMPORTO IVA\n30'900.17 EUR\nIMPORTO TOTALE"
     assert (
-        extract.labelled_net({"subtotal": "28'584.80"}, {"text": text})["subtotal"] == "28'584.80"
+        repairs.labelled_net({"subtotal": "28'584.80"}, {"text": text})["subtotal"] == "28'584.80"
     )
 
 
@@ -426,37 +426,37 @@ def test_wrapped_rf_reference_needs_its_check_digits():
 def test_zip_from_text_only_when_the_zip_has_no_digit():
     doc = {"text": "EM 2163 Luxemburg 16, Rue de la Montagne"}
     raw = {"issuer_zip": "Luxemburg", "issuer_city": "Luxemburg"}
-    assert extract.zip_from_text(raw, doc)["issuer_zip"] == "2163"
+    assert repairs.zip_from_text(raw, doc)["issuer_zip"] == "2163"
     raw = {"issuer_zip": "2160", "issuer_city": "Luxemburg"}
-    assert extract.zip_from_text(raw, doc)["issuer_zip"] == "2160"
+    assert repairs.zip_from_text(raw, doc)["issuer_zip"] == "2160"
 
 
 def test_complete_abbreviation():
     doc = {"text": "Krüger Gebäudereinigung e.K.\nTelephone", "qr": None}
     raw = {"issuer_name": "Krüger Gebäudereinigung e.K"}
-    assert extract.complete_abbreviation(raw, doc)["issuer_name"] == "Krüger Gebäudereinigung e.K."
+    assert repairs.complete_abbreviation(raw, doc)["issuer_name"] == "Krüger Gebäudereinigung e.K."
     plain = {"issuer_name": "Ivo Ruf AG"}  # no inner dots: a dot after it ends a sentence
-    assert extract.complete_abbreviation(plain, {"text": "Ivo Ruf AG.", "qr": None}) == plain
+    assert repairs.complete_abbreviation(plain, {"text": "Ivo Ruf AG.", "qr": None}) == plain
     from_qr = {**doc, "qr": {"name": "Krüger Gebäudereinigung e.K"}}
-    assert extract.complete_abbreviation(raw, from_qr)["issuer_name"] == raw["issuer_name"]
+    assert repairs.complete_abbreviation(raw, from_qr)["issuer_name"] == raw["issuer_name"]
 
 
 def test_repair_l_apostrophe():
     raw = {"issuer_name": "Jacoby S.à r.l.", "issuer_street": "Rue de I'Industrie"}
-    assert extract.repair_l_apostrophe(raw)["issuer_street"] == "Rue de l'Industrie"
+    assert repairs.repair_l_apostrophe(raw)["issuer_street"] == "Rue de l'Industrie"
     kept = {"issuer_street": "Via dell'Industria", "issuer_name": "L'Atelier SA"}
-    assert extract.repair_l_apostrophe(kept) == kept
+    assert repairs.repair_l_apostrophe(kept) == kept
 
 
 def test_currency_from_text():
     doc = {"text": "Total Fr. 1'250.00\nZahlbar innert 30 Tagen", "qr": None}
-    assert extract.currency_from_text({"currency": "EUR"}, doc)["currency"] == "CHF"
+    assert repairs.currency_from_text({"currency": "EUR"}, doc)["currency"] == "CHF"
     both = {"text": "Total CHF 1'250.00 (EUR 1'310.00)", "qr": None}
-    assert extract.currency_from_text({"currency": "EUR"}, both)["currency"] == "EUR"
+    assert repairs.currency_from_text({"currency": "EUR"}, both)["currency"] == "EUR"
     euro = {"text": "Gesamtbetrag 980,00 €", "qr": None}
-    assert extract.currency_from_text({"currency": "CHF"}, euro)["currency"] == "EUR"
+    assert repairs.currency_from_text({"currency": "CHF"}, euro)["currency"] == "EUR"
     from_qr = {"text": "Total Fr. 1'250.00", "qr": {"currency": "EUR"}}
-    assert extract.currency_from_text({"currency": "EUR"}, from_qr)["currency"] == "EUR"
+    assert repairs.currency_from_text({"currency": "EUR"}, from_qr)["currency"] == "EUR"
 
 
 def test_amount_with_currency_word_fr():
@@ -474,11 +474,11 @@ def test_date_with_letter_o_for_zero():
 def test_iban_from_page():
     text = "Via Milano, 150 IT37H9320287526839284227463 IT17400050914"
     doc = {"text": text}
-    assert extract.iban_from_page({"iban": None}, doc)["iban"] == "IT37H9320287526839284227463"
+    assert repairs.iban_from_page({"iban": None}, doc)["iban"] == "IT37H9320287526839284227463"
     two = {"text": text + "\nCH37 2256 3962 4072 4637 2"}
-    assert extract.iban_from_page({"iban": None}, two)["iban"] is None
+    assert repairs.iban_from_page({"iban": None}, two)["iban"] is None
     ours = {"iban": "CH3722563962407246372"}
-    assert extract.iban_from_page(ours, doc) == ours
+    assert repairs.iban_from_page(ours, doc) == ours
 
 
 def test_street_without_its_own_house_number():
@@ -490,6 +490,6 @@ def test_street_without_its_own_house_number():
 def test_dutch_postcode_keeps_its_letters():
     doc = {"text": "Europalaan 78\n8911 KH Leeuwarden"}
     raw = {"issuer_zip": "8911", "issuer_city": "Leeuwarden", "issuer_country": "NL"}
-    assert extract.dutch_postcode(raw, doc)["issuer_zip"] == "8911 KH"
+    assert repairs.dutch_postcode(raw, doc)["issuer_zip"] == "8911 KH"
     swiss = {"issuer_zip": "8004", "issuer_city": "Zürich", "issuer_country": "CH"}
-    assert extract.dutch_postcode(swiss, {"text": "8004 ZH Zürich"}) == swiss
+    assert repairs.dutch_postcode(swiss, {"text": "8004 ZH Zürich"}) == swiss
