@@ -149,6 +149,28 @@ def test_issue_date_label_over_a_row_of_dates_takes_its_own_column():
     assert fixed["issued_on"] == "04.11.2025"
 
 
+def test_two_dates_in_the_due_date_are_the_issue_date_and_the_due_date():
+    # "DATE DE FACTURATION  PAYABLE JUSQU'AU" above "30.06.24 10.07.24": Apertus put both dates
+    # into the due date and left the issue date empty.
+    fixed = repairs.split_date_pair({"issued_on": None, "due_on": "30.06.24 10.07.24"})
+    assert (fixed["issued_on"], fixed["due_on"]) == ("30.06.24", "10.07.24")
+    # The label fallback has filled the issue date already: only the due date is corrected.
+    fixed = repairs.split_date_pair({"issued_on": "30.06.24", "due_on": "30.06.24 10.07.24"})
+    assert (fixed["issued_on"], fixed["due_on"]) == ("30.06.24", "10.07.24")
+    # One date, or an issue date that is not the earlier one of the pair: nothing changes.
+    for raw in (
+        {"issued_on": None, "due_on": "10.07.24"},
+        {"issued_on": "01.06.24", "due_on": "30.06.24 10.07.24"},
+    ):
+        assert repairs.split_date_pair(raw) == raw
+
+
+def test_date_de_facturation_is_an_issue_date_label():
+    text = "DATE DE FACTURATION PAYABLE JUSQU'AU\n30.06.24 10.07.24"
+    fixed = repairs.apply_issue_date_from_text({"issued_on": None}, text)
+    assert fixed["issued_on"] == "30.06.24"
+
+
 def test_issue_date_from_apertus_is_never_replaced_by_the_label():
     raw = {"issued_on": "05.11.2025"}
     assert repairs.apply_issue_date_from_text(raw, INVOICE_WITHOUT_ISSUE_DATE) == raw

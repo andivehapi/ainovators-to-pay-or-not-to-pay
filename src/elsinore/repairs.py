@@ -12,7 +12,7 @@ from .company import norm_iban as company_norm_iban
 
 ISSUE_DATE_LABEL = re.compile(
     r"\b(?:data\s+(?:di\s+)?(?:emissione|fattura|documento)"
-    r"|date\s+(?:d['’]émission|d['’]emission|de\s+facture|of\s+issue|issued)"
+    r"|date\s+(?:d['’]émission|d['’]emission|de\s+factur(?:e|ation)|of\s+issue|issued)"
     r"|invoice\s+date|ausstellungsdatum|rechnungsdatum)\b",
     re.IGNORECASE,
 )
@@ -135,6 +135,24 @@ def clean_number(raw, qr):
 
 
 _TERMS = re.compile(r"(\d{1,3})\s*(?:Tage|Tagen|jours|giorni|days|gg\.?)\b", re.IGNORECASE)
+
+
+def split_date_pair(raw):
+    """Two dates in the due date: Apertus copied a row of values printed under a row of labels
+    ("DATE DE FACTURATION  PAYABLE JUSQU'AU" above "30.06.24 10.07.24") into one field. The
+    earlier date is the issue date and the later one the due date. An issue date Apertus read
+    is kept, and if it is not the earlier date of the pair nothing is changed. No training
+    invoice has two dates in one field; one test invoice has.
+    """
+    printed = [match.group(0) for match in DATE_TOKEN.finditer(str(raw.get("due_on") or ""))]
+    dates = [normalize.to_date(value) for value in printed]
+    if len(printed) != 2 or not all(dates) or dates[0] == dates[1]:
+        return raw
+    (first, first_printed), (_, last_printed) = sorted(zip(dates, printed, strict=True))
+    issued = normalize.to_date(raw.get("issued_on"))
+    if issued and issued != first:
+        return raw
+    return {**raw, "issued_on": raw.get("issued_on") or first_printed, "due_on": last_printed}
 
 
 def issue_date_from_terms(raw, text):
@@ -645,6 +663,7 @@ def apply_all(raw, doc):
     corrected = require_printed_number(corrected, doc)
     corrected = clean_uid(corrected, doc.get("text"), doc.get("footer_uid"))
     corrected = repair_uid_letters(corrected, doc.get("text"))
+    corrected = split_date_pair(corrected)
     corrected = issue_date_from_terms(corrected, doc.get("text"))
     corrected = due_from_terms(corrected, doc.get("text"))
     corrected = require_printed_total(corrected, doc)
