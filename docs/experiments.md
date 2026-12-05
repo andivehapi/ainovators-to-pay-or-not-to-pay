@@ -17,8 +17,7 @@ How we measured progress, every step we kept, and every idea we measured and dro
   - `elsinore.report` lists per-field accuracy and every decision error of the last train run.
   - `elsinore.vat_comparison` (`make compare-vat`) replays VAT rules on a saved run.
 - **A trace per invoice.** `cache/results/train.jsonl` holds, for every invoice, the QR code, what
-  Apertus read, the final fields, every check and the reasons. The review panel (`make panel`)
-  shows the same next to the invoice.
+  Apertus read, the final fields, every check and the reasons.
 - **Kaggle only at milestones.** Ten uploads so far, one of them diagnostic. The public
   leaderboard was a sanity check, never the target.
 

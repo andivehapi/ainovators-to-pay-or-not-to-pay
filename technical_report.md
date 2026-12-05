@@ -47,8 +47,7 @@ pairs a row of headings with the row of values under it ("Date of issue: 2026-01
 2026-01-28"). The transcript then has the same format as before, so nothing after the OCR changed.
 
 `docs/architecture.md` has the same flow as a diagram and lists the modules of `src/elsinore/`.
-A JSONL trace per invoice and a local review panel (`make panel`) show the fields, the checks and
-the reasons next to the invoice.
+A JSONL trace per invoice records the fields, the checks and the reasons.
 
 ### Target architecture
 
