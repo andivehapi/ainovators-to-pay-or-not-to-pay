@@ -1,12 +1,12 @@
 """Writes the 10-slide pitch deck as one HTML page, charts as inline SVG.
 
-    python3 docs/pitch/build_deck.py docs/pitch/deck.html            # add --panel to show the review panel
+    python3 docs/pitch/build_deck.py docs/pitch/deck.html            # --no-panel leaves out the review panel
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer \
         --virtual-time-budget=5000 --print-to-pdf=AInovators_Pitch.pdf "file://$PWD/docs/pitch/deck.html"
 
 Assets next to deck.html: fonts/ (Plus Jakarta Sans, SIL Open Font License, see fonts/OFL.txt),
-invoice-example.png (training invoice 00107), LUCIDE-LICENSE.txt (the icons), qr-repo.svg (the repository URL) and, with PANEL,
-panel-invoice-00107.png (the review panel showing invoice 00107).
+LUCIDE-LICENSE.txt (the icons), qr-repo.svg (the repository URL), panel-invoice-00107.png (the review
+panel, `make panel`, on training invoice 00107) and invoice-example.png (its scan, used with --no-panel).
 """
 
 import sys
@@ -14,8 +14,8 @@ from pathlib import Path
 
 OUT = Path(sys.argv[1])
 
-# --panel shows the invoice review panel on slides 4 and 10: only while the panel is in the submitted repo.
-PANEL = "--panel" in sys.argv[2:]
+# Slides 4 and 10 show the invoice review panel; --no-panel shows the scan alone and leaves the panel unnamed.
+PANEL = "--no-panel" not in sys.argv[2:]
 
 BG = "#05102a"
 INK = "#071a40"
@@ -447,7 +447,7 @@ slides.append(f"""
         <tr><td>Rows identical in every field</td><td class="n">199 / 200</td></tr>
         <tr><td>… after step 25 fixed the one field that varied</td><td class="n">200 / 200</td></tr>
         <tr><td>Time for <code style="color:{WHITE}">make run-test</code></td><td class="n">3.5 min</td></tr>
-        <tr><td>Tests (<code style="color:{WHITE}">make test</code>)</td><td class="n">175 pass</td></tr>
+        <tr><td>Tests (<code style="color:{WHITE}">make test</code>)</td><td class="n">180 pass</td></tr>
       </table>
       <p style="font-size:23px;color:{MUTED};margin-top:28px;">With the answer cache, a rerun writes the uploaded <code style="color:{WHITE}">submission.csv</code> byte for byte.
         PDF to CSV with no manual step: <code style="color:{WHITE}">make install</code>, <code style="color:{WHITE}">make run-test</code>.</p>

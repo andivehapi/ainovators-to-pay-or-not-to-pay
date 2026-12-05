@@ -170,7 +170,7 @@ h3.sec { font-size: 22px; font-weight: 700; letter-spacing: .2em; text-transform
   </ul>
   <div class="verdict"><div class="d">not_pay · <span class="mono" style="font-size:27px;">iban_not_vendors</span></div>
     <p>A genuine-looking invoice that diverts the payment to another account. The rule fires on 10 training invoices, and all 10 must be refused.</p></div>
-  <img class="scan" src="invoice-example.png" alt="Scanned invoice 00107 of Christen Management AG">
+  <div class="shot-cap">The review panel · <span style="color:#fff">make panel</span></div><img class="shot" src="panel-invoice-00107.png" alt="Review panel: invoice 00107 of Christen Management AG, refused because the IBAN differs from the registered account, next to the scan">
   <div class="footer"><span>AInovators · To pay, or not to pay · Hack Apertus Basel 2026</span><span>4 / 10</span></div>
 </section>
 <section class="slide">
@@ -331,7 +331,7 @@ h3.sec { font-size: 22px; font-weight: 700; letter-spacing: .2em; text-transform
         <tr><td>Rows identical in every field</td><td class="n">199 / 200</td></tr>
         <tr><td>… after step 25 fixed the one field that varied</td><td class="n">200 / 200</td></tr>
         <tr><td>Time for <code style="color:#ffffff">make run-test</code></td><td class="n">3.5 min</td></tr>
-        <tr><td>Tests (<code style="color:#ffffff">make test</code>)</td><td class="n">175 pass</td></tr>
+        <tr><td>Tests (<code style="color:#ffffff">make test</code>)</td><td class="n">180 pass</td></tr>
       </table>
       <p style="font-size:23px;color:#9aabc8;margin-top:28px;">With the answer cache, a rerun writes the uploaded <code style="color:#ffffff">submission.csv</code> byte for byte.
         PDF to CSV with no manual step: <code style="color:#ffffff">make install</code>, <code style="color:#ffffff">make run-test</code>.</p>
@@ -352,7 +352,7 @@ h3.sec { font-size: 22px; font-weight: 700; letter-spacing: .2em; text-transform
     <div><h3 class="sec">Next</h3>
       <ul class="plain">
         <li>Hold the first payment to an IBAN Elsinore has never paid, until a person confirms it.</li>
-        <li>A review queue for held invoices, ordered by reason, so people confirm each refusal and new patterns become rules.</li>
+        <li>The review panel already lists every refusal with its reason. Next, people confirm or overturn each one there, and new patterns become rules.</li>
         <li>Serve Apertus 8B on own hardware: the same 400 decisions in 18 GB of GPU memory.</li>
       </ul></div>
   </div>
