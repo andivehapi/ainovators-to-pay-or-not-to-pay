@@ -6,7 +6,7 @@
 - **Team:** AInovators: Andi Vehapi, Edin Grazhda, Gresa Muqaj
 - **Demo:** `link to video`
 - **Repository:** <https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay>
-- **Final commit:** code `534f83e`; its `make run-test` writes the uploaded `submission.csv` (v13)
+- **Final commit:** code `115c901`; its `make run-test` writes the uploaded `submission.csv` (v13)
   byte for byte
 
 ## 1. Summary
@@ -84,7 +84,7 @@ Jobs) for the OCR:
 | PaddleOCR, one CPU worker on the laptop | 82 s per scan (mean), up to 4 GB of memory |
 | Apertus 70B on the gateway | 6 parallel calls: 200 test invoices in about 10 minutes; one call: 6.4 s (median) |
 | Apertus 8B on the gateway | one call: 1.5 s (median) |
-| QR code, checks and rules (OCR and answers cached) | 13 s for all 200 test invoices |
+| QR code, checks and rules (OCR and answers cached) | 17 s for all 200 test invoices; 3 s with the QR codes cached too |
 
 On the GPU text the pipeline wrote a `submission.csv` byte-identical to v13. A scanned invoice
 then takes about 8 s from PDF to decision with the 70B (the sum of the measured stages). Invoices
@@ -159,31 +159,42 @@ pipeline score rose.
   paid invoices. All of it is synthetic, from a fictitious company: no personal data and no human
   subjects.
 - **Repository:** `data/` is ignored by Git. `cache/ocr/` holds the transcripts of the 540 scans
-  and the Tesseract readings, and `cache/paddle/` PaddleOCR's raw word boxes, so a rerun reads
-  exactly our text. They are derived from the synthetic invoices; if the partner prefers, they can
+  and the Tesseract readings plus the QR codes of all 600 PDFs, and `cache/paddle/` PaddleOCR's
+  raw word boxes, so a rerun reads exactly our text. They are derived from the synthetic invoices; if the partner prefers, they can
   be removed, and `make ocr-paddle` rebuilds them.
 - **Use of the test set.** We never labelled or answered test invoices by hand; `submission.csv` is
-  written only by the pipeline. We reviewed test output three times, only to find *kinds* of
+  written only by the pipeline. We reviewed test output four times, only to find *kinds* of
   reading errors, and every fix is general code with no test value in it: Gresa's review of 30 test
   invoices (step 15; five of its seven fixes raised the training score), three slips found by
-  comparing the v12 output with v11 (step 22), and the two address parts that v12's public score of
+  comparing the v12 output with v11 (step 22), the two address parts that v12's public score of
   0.99969 implied were wrong (step 23: a house number repeated in the street, a Dutch postcode
-  without its letters). The five fixes of steps 22 and 23 leave the training output unchanged; we
-  kept them because the printed text and the training truth support them.
+  without its letters), and the one field a fresh-clone run changed (step 25: a delivery-note
+  number taken as the invoice number). The six fixes of steps 22, 23 and 25 leave the training
+  output unchanged; we kept them because the printed text and the training truth support them.
 
 ## 5. Limitations
 
-- **Rules come from 400 invoices.** A fraud pattern that is not in the training set goes
-  unnoticed, and a train score of 1.000 says nothing about it. Train against public: 0.946 against
-  0.928 for v9, 0.9999 against 0.9997 for v12, 0.9999 against 1.000 for v13.
-- **Some repairs come from test review.** Train cannot confirm the fixes of steps 22 and 23, and
-  the private half of the test set is unseen.
+- **Bank accounts are only partly verifiable.** The registry holds an IBAN for 39 of the 140
+  vendors, and `iban_not_vendors` refuses any other IBAN for them. For the other 101, an invoice
+  carrying a fraudster's valid IBAN would be paid. In the data every changed IBAN fails its check
+  digit (14 of 14 on train) and is refused for that; a real fraudster would not make that mistake.
+  In production we would hold the first payment to an IBAN Elsinore has never paid.
+- **Rules come from 400 invoices.** A fraud pattern that is not in the training set goes unnoticed.
+  We measured the generic signals we compute but do not use: a name or address that differs from
+  the registry occurs on 31 and 24 invoices to pay and on none to refuse, and the amount against
+  the vendor's history spans the same range for both, so none of them can become a rule. Train
+  against public: 0.946 against 0.928 for v9, 0.9999 against 0.9997 for v12, 0.9999 against 1.000
+  for v13.
+- **Some repairs come from test review.** Train cannot confirm the fixes of steps 22, 23 and 25 (each
+  has a unit test), and the private half of the test set is unseen.
 - **Step 24 rests on one invoice.** It requires the issue date to agree with the printed due date
   and payment term. It fixes one training invoice and fires on no other training or test invoice.
-- **Swiss VAT assumed.** `vat_rate_impossible` refuses anything above 8.1%, so a foreign vendor
-  that correctly charges 19% German VAT would be refused. No such invoice was paid in train.
-- **Not fully deterministic across fresh runs.** Apertus on a shared gateway is not fully
-  deterministic even at temperature 0 (section 7). The answer cache removes this on reruns.
+- **Swiss VAT is enforced.** `vat_rate_impossible` refuses an implied rate above 8.1%, so an
+  invoice with a foreign rate (19% German VAT) is held for a person to decide. All 77 training
+  invoices from foreign vendors (11 countries) charge Swiss rates.
+- **Apertus is not fully deterministic on a shared gateway**, even at temperature 0. A fresh run
+  changed one field of 3,000 and no decision; a guard now handles that case (section 7). The
+  answer cache pins the answers on reruns.
 - **OCR cost on CPUs.** 1,000 scans per hour need about 23 laptop-CPU workers, or one GPU worker
   (measured on a rented GPU, not on hardware of our own).
 - **Not tested:** Apertus on GPUs of our own, a quantised Apertus, invoices longer than 4 pages
@@ -226,6 +237,7 @@ sanity check, not our target. `docs/experiments.md` lists every step and every r
 | 22 | `c08f1e7` | Field repairs on the new text (v12) | 0.9999 | 0.9997 |
 | 23 | `9b36551` | A street never holds its own house number; Dutch postcodes keep their letters (v13) | 0.9999 | 1.000 |
 | 24 | `5447ae1` | The issue date must agree with the printed due date and payment term | 1.000 | |
+| 25 | `115c901` | A number printed only after a delivery-note, order or customer label is not the invoice number | 1.000 | |
 
 At step 24: extraction 1.000 and balanced accuracy 1.000 (168 of 168 invoices to pay are paid, 232
 of 232 to refuse are refused). One diagnostic upload paid every invoice; its balanced accuracy is
@@ -252,20 +264,22 @@ the text.
 
 ## 7. Reproducibility
 
-- **Commit:** `534f83e`. With the answer cache, its `make run-test` writes the uploaded
+- **Commit:** `115c901`. With the answer cache, its `make run-test` writes the uploaded
   `submission.csv` (v13) byte for byte.
 - **Steps:** `make install`; copy `.env.example` to `.env` and set `LLM_API_KEY`; `make
   download-data`; `make run-test` writes `submission.csv`, and `make run-train` scores train
-  (details in the README). The OCR transcripts are committed; `make ocr-paddle` is only needed for
-  new scans.
+  (details in the README). The OCR transcripts and QR codes are committed; `make ocr-paddle` is
+  only needed for new scans.
 - **Runtime:** Python 3.14 and uv, Tesseract 5.5.2 (deu, fra, ita, eng), and for new scans
   PaddleOCR 3.8.0 in its own Python 3.12 environment. A laptop is enough: the model runs on the
   endpoint. About 10 minutes for the 200 test invoices with fresh model calls.
-- **Measured from a fresh clone** (5 December, the final repository at `36192a2`, no answer cache):
-  `make install` and the tests passed, and `make run-test` with fresh Apertus calls took 3.5
-  minutes. All 200 decisions were identical to the uploaded v13, and 199 of 200 rows were
-  identical in every field (one invoice number differed).
-- **Tests:** `make test` runs 172 tests (the template's, ours and Edin's VAT tests).
+- **Measured from a fresh clone** (5 December, `36192a2`, no answer cache): `make install` and the
+  tests passed, and `make run-test` with fresh Apertus calls took 3.5 minutes. All 200 decisions
+  were identical to the uploaded v13, and 199 of 200 rows: Apertus had copied a delivery-note
+  number ("Bolla n. 4933033") as the invoice number. `not_another_documents_number` now drops a
+  number printed only after a delivery-note, order or customer label; the answers of that fresh
+  run, replayed through `115c901`, give a `submission.csv` byte-identical to v13.
+- **Tests:** `make test` runs 175 tests (the template's, ours and Edin's VAT tests).
 
 ## 8. Models used
 
@@ -275,7 +289,7 @@ the text.
 | Apertus | v1.5 8B (`apertus-v1-5-8b`) | Keera / CSCS gateway, measured only | The same readings for comparison (not in the submission) |
 | PaddleOCR | 3.8.0, PP-OCRv6 medium detection and recognition models (Apache-2.0), PaddlePaddle 3.3.1 | Runtime, local CPU (also measured on an NVIDIA L40S) | Text of scanned and photographed pages |
 | Tesseract OCR | 5.5.2, `tessdata_fast` deu, fra, ita, eng | Runtime, local | Footer pass and second look at failing IBANs, UIDs, totals and numbers |
-| Claude (Anthropic) | Opus 5.5 | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22 and 23), running the GPU measurement, and editing this report and the pitch deck |
+| Claude (Anthropic) | Opus 5.5 | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23 and 25), running the GPU measurement, and editing this report and the pitch deck |
 
 zxing-cpp 3.2.1 (QR codes), pypdf 7.2.0 and pypdfium2 5.15.2 are libraries, not models. No model
 was trained or fine-tuned, so there is nothing on the Hugging Face hub.
