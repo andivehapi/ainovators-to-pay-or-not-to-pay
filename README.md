@@ -3,7 +3,7 @@
 **Team AInovators**: Andi Vehapi, Edin Grazhda, Gresa Muqaj
 
 **Result:** 1.000 on the 400 training invoices (every field, every decision) and 1.000 on the
-public leaderboard (submission v13).
+public leaderboard (submission v14).
 [Technical report](AInovators_Report.pdf) ·
 [pitch deck](AInovators_Pitch.pdf) ·
 [demo video, 1 min 55 s](https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay/releases/download/demo/AInovators_demo.mp4) ·
@@ -59,7 +59,7 @@ the same `submission.csv` from that text.
 make install
 cp .env.example .env     # then set LLM_API_KEY (the Keera gateway key)
 make download-data       # needs a Kaggle token in ~/.kaggle/access_token, see below
-make test                # 180 tests; after download-data, because 11 of them read data/elsinore.sqlite
+make test                # 182 tests; after download-data, because 11 of them read data/elsinore.sqlite
 make run-test            # writes submission.csv (the file we submit to Kaggle)
 make run-train           # writes train_submission.csv and scores it against data/train.csv
 ```
@@ -74,10 +74,12 @@ after its retries and the run still finishes: it fails closed, so each invoice i
 in the log) and `submission.csv` is overwritten. `git checkout submission.csv` restores our file.
 
 **Reproducibility, measured** (5 Dec 2026, commit `36192a2`, a fresh clone with fresh Apertus
-calls, 3.5 minutes): the test decisions were identical to the uploaded v13 on 200 of 200 invoices,
+calls, 3.5 minutes): the test decisions were identical to v13, the upload at that time, on 200 of 200 invoices,
 and 199 of 200 rows were identical in every field (Apertus on the shared gateway is not fully
 deterministic even at temperature 0). The one field that differed led to a guard in `17d0f55`;
-replayed through it, the same answers give the uploaded file byte for byte. With the answer cache,
+replayed through it, the same answers give v13 byte for byte. The uploaded file is now v14
+(`74b9335`): v13 with the issue date and due date of one invoice corrected (step 26 of the
+[experiment log](docs/experiments.md)). With the answer cache,
 `make run-test` writes the uploaded `submission.csv` byte for byte and `make run-train` scores
 1.000. An earlier fresh-clone run (4 Dec, `88abe3c`) matched on 200 of 200 decisions and 197 of
 200 rows.

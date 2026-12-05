@@ -18,7 +18,7 @@ How we measured progress, every step we kept, and every idea we measured and dro
   - `elsinore.vat_comparison` (`make compare-vat`) replays VAT rules on a saved run.
 - **A trace per invoice.** `cache/results/train.jsonl` holds, for every invoice, the QR code, what
   Apertus read, the final fields, every check and the reasons.
-- **Kaggle only at milestones.** Ten uploads so far, one of them diagnostic. The public
+- **Kaggle only at milestones.** Eleven uploads so far, one of them diagnostic. The public
   leaderboard was a sanity check, never the target.
 
 ## Steps we kept
@@ -54,6 +54,7 @@ Train 400 is the leaderboard score (extraction × balanced accuracy) on the 400 
 | 23 | `9b36551` | A street never holds its own house number; Dutch postcodes keep their letters (v13) | 0.9999 | 1.000 |
 | 24 | `5447ae1` | The issue date must agree with the printed due date and payment term, see below | 1.000 | not uploaded: test output unchanged |
 | 25 | `17d0f55` | A number printed only after a delivery-note, order or customer label is not the invoice number, see below | 1.000 | not uploaded: test output unchanged |
+| 26 | `74b9335` | Two dates read into the due date are the issue date and the due date, see below (v14) | 1.000 | 1.000 |
 
 Step 17 (v9) in detail: extraction 0.981, balanced accuracy 0.964. Of 168 invoices to pay, 158 are
 paid; of 232 to refuse, 229 are refused. Step 18 adds 2 more paid invoices (160 of 168) and
@@ -313,6 +314,42 @@ Apertus's (0.9372 to 0.9363): it only removes a number that has another document
 With the cached answers it changes no training or test value (train 1.000, test byte-identical to
 v13). The answers of the fresh run, replayed through this code, now give a `submission.csv`
 byte-identical to v13. Two tests cover it.
+
+## The empty issue date (step 26)
+
+On 5 December, before the deadline, we audited the 200 test rows of v13 for values that training
+never shows. The checks, all without labels:
+
+- Refusal reasons and empty fields, test against train. `number_missing` is 2.5 times as frequent
+  on test (10 of 200 against 8 of 400), so we read all 10 invoices: each prints its heading with
+  no number. The 6 `vat_not_added` refusals, the 14 refusals for a missing, invalid or foreign
+  IBAN, the 4 missing totals and the 2 refusals that rest on VAT arithmetic alone were read the
+  same way. All hold.
+- Every extracted name, street, house number, postcode, city, number, UID, IBAN, reference,
+  subtotal and total of the 200 rows is printed in the invoice's text or its QR code.
+- Names and streets one typo away from a known vendor's, on scans without a QR code (8 rows): the
+  page prints the same spelling in every place, for a name also in the e-mail address. UIDs one
+  digit away from a known vendor's (5 rows): one is a text PDF, on two scans all OCR readings
+  agree, and the other two were read on the page image.
+- Due date minus issue date is 10, 14, 20, 30, 45 or 60 days on every training invoice, and on
+  199 of the 200 test rows.
+
+The exception is the one finding. Test invoice doc-89fc8a733bb7 had an empty issue date, which the
+training truth never has (0 of 400). The page prints the labels in one row and the values below:
+"DATE DE FACTURATION  PAYABLE JUSQU'AU" above "30.06.24 10.07.24". Apertus copied both dates into
+the due date and left the issue date empty, `to_date` took the first one as the due date, and the
+label fallback did not know "date de facturation". No other raw date field of the 600 invoices
+holds two dates.
+
+`split_date_pair` gives the earlier date of such a pair to the issue date and the later one to the
+due date; an issue date Apertus read is kept, and if it is not the earlier date nothing changes.
+"Date de facturation" is now an issue-date label. Train is unchanged byte for byte (1.000). On
+test one row changes: issue date 2024-06-30 and due date 2024-07-10 (10 days, one of the six
+terms), still `not_pay`. Two tests cover it. Uploaded as v14: public 1.000.
+
+v13 scored 1.000 on the public half with this row wrong, so the public score could not show the
+error: the two fields weigh 3 of 26 on one invoice, about 0.0012 on a half of 100. This is the
+fifth time we looked at test output, and again only for a kind of reading error.
 
 ## Ideas we measured and dropped
 

@@ -291,7 +291,7 @@ slides.append("""
   <p class="sub">Apertus reads. Code verifies. Rules decide.</p>
   <div class="stats">
     <div class="stat"><div class="v">1.000</div><div class="l">on the 400 training invoices: every field, every decision</div></div>
-    <div class="stat"><div class="v">1.000</div><div class="l">public leaderboard (v13)</div></div>
+    <div class="stat"><div class="v">1.000</div><div class="l">public leaderboard (v14)</div></div>
     <div class="stat"><div class="v">24</div><div class="l">measured steps from a 0.691 baseline</div></div>
   </div>
   <div class="team"><span class="t">Team AInovators</span><span class="p">Andi Vehapi</span><span class="p">Edin Grazhda</span><span class="p">Gresa Muqaj</span></div>
@@ -408,7 +408,7 @@ slides.append(f"""
   {evaluation_chart()}
   <div class="cols" style="grid-template-columns: 1fr 1fr 1fr; gap: 56px; margin-top: 18px;">
     <p style="font-size:23px;margin:0;color:{MUTED};">Every change scored on all 400 training invoices before commit. The score is in the commit message.</p>
-    <p style="font-size:23px;margin:0;color:{MUTED};">Kaggle only at milestones: 10 uploads. The leaderboard was a sanity check, not the target.</p>
+    <p style="font-size:23px;margin:0;color:{MUTED};">Kaggle only at milestones: 11 uploads. The leaderboard was a sanity check, not the target.</p>
     <p style="font-size:23px;margin:0;color:{MUTED};">The largest gain was the text, not the rules. Every step and every rejected idea is in <code style="color:{WHITE}">docs/experiments.md</code>.</p>
   </div>
   {footer(7)}
@@ -444,11 +444,11 @@ slides.append(f"""
     <div>
       <table class="t">
         <tr><th>Fresh clone, no cache, fresh Apertus calls</th><th></th></tr>
-        <tr><td>Decisions identical to the uploaded v13</td><td class="n">200 / 200</td></tr>
+        <tr><td>Decisions identical to v13, the upload at that time</td><td class="n">200 / 200</td></tr>
         <tr><td>Rows identical in every field</td><td class="n">199 / 200</td></tr>
         <tr><td>… the same answers replayed after step 25's fix</td><td class="n">200 / 200</td></tr>
         <tr><td>Time for <code style="color:{WHITE}">make run-test</code></td><td class="n">3.5 min</td></tr>
-        <tr><td>Tests (<code style="color:{WHITE}">make test</code>)</td><td class="n">180 pass</td></tr>
+        <tr><td>Tests (<code style="color:{WHITE}">make test</code>)</td><td class="n">182 pass</td></tr>
       </table>
       <p style="font-size:23px;color:{MUTED};margin-top:28px;">With the answer cache, a rerun writes the uploaded <code style="color:{WHITE}">submission.csv</code> byte for byte.
         PDF to CSV with no manual step: <code style="color:{WHITE}">make install</code>, <code style="color:{WHITE}">make run-test</code>. New scans need <code style="color:{WHITE}">make ocr-paddle</code> first.</p>

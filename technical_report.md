@@ -7,8 +7,8 @@
 - **Demo:** [AInovators_demo.mp4](https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay/releases/download/demo/AInovators_demo.mp4)
   (1 min 55 s), attached to the repository's release `demo`
 - **Repository:** <https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay>
-- **Final commit:** code `17d0f55`. The uploaded `submission.csv` (v13) was written by `9b36551`
-  (file in `7bca77e`); `make run-test` at `17d0f55` writes the same file byte for byte
+- **Final commit:** code `74b9335`. The uploaded `submission.csv` (v14) was written by `74b9335`
+  (file in `5cbc4ed`): v13 with the two dates of one invoice corrected (section 6, step 26)
 
 ## 1. Summary
 
@@ -24,7 +24,7 @@ invoice's own VAT arithmetic. Twelve named rules turn the checks into the decisi
 fires refuses the invoice, so the system fails closed.
 
 On the 400 training invoices the pipeline scores **1.000**: every field and every decision is
-right. We got there in 24 measured steps from a 0.691 baseline (section 6). The submitted v13
+right. We got there in 24 measured steps from a 0.691 baseline (section 6). The submitted v14
 scores **1.000** on the public leaderboard. The largest single gain was the text, not the rules:
 replacing Tesseract with PaddleOCR raised train from 0.958 to 0.985 with the same prompt and code.
 With Apertus 8B instead of 70B all 400 training decisions stay right and the extraction falls from
@@ -164,13 +164,14 @@ pipeline score rose.
   raw word boxes, so a rerun reads exactly our text. They are derived from the synthetic invoices; if the partner prefers, they can
   be removed, and `make ocr-paddle` rebuilds them.
 - **Use of the test set.** We never labelled or answered test invoices by hand; `submission.csv` is
-  written only by the pipeline. We reviewed test output four times, only to find *kinds* of
+  written only by the pipeline. We reviewed test output five times, only to find *kinds* of
   reading errors, and every fix is general code with no test value in it: Gresa's review of 30 test
   invoices (step 15; five of its seven fixes raised the training score), three slips found by
   comparing the v12 output with v11 (step 22), the two address parts that v12's public score of
   0.99969 implied were wrong (step 23: a house number repeated in the street, a Dutch postcode
-  without its letters), and the one field a fresh-clone run changed (step 25: a delivery-note
-  number taken as the invoice number). The six fixes of steps 22, 23 and 25 leave the training
+  without its letters), the one field a fresh-clone run changed (step 25: a delivery-note
+  number taken as the invoice number), and the only empty issue date among the 600 invoices (step
+  26: two dates read into the due date). The seven fixes of steps 22, 23, 25 and 26 leave the training
   output unchanged; we kept them because the printed text and the training truth support them.
 
 ## 5. Limitations
@@ -185,9 +186,10 @@ pipeline score rose.
   the registry occurs on 31 and 24 invoices to pay and on none to refuse, and the amount against
   the vendor's history spans the same range for both, so none of them can become a rule. Train
   against public: 0.946 against 0.928 for v9, 0.9999 against 0.9997 for v12, 0.9999 against 1.000
-  for v13.
-- **Some repairs come from test review.** Train cannot confirm the fixes of steps 22, 23 and 25 (each
-  has a unit test), and the private half of the test set is unseen.
+  for v13, 1.000 against 1.000 for v14.
+- **Some repairs come from test review.** Train cannot confirm the fixes of steps 22, 23, 25 and 26
+  (each has a unit test), and the private half of the test set is unseen. v13 scored 1.000 on the
+  public half with the row of step 26 wrong, so the public score could not show that error.
 - **Step 24 rests on one invoice.** It requires the issue date to agree with the printed due date
   and payment term. It fixes one training invoice and fires on no other training or test invoice.
 - **Swiss VAT is enforced.** `vat_rate_impossible` refuses an implied rate above 8.1%, so an
@@ -209,7 +211,7 @@ before it was committed, with the score in the commit message, and kept only if 
 fall. Rules were researched on the true training fields first (`elsinore.rules_lab`), then on our
 own extractions (`elsinore.analyze`, `elsinore.report`). A JSONL trace per invoice records the QR
 code, what Apertus read, the final fields, every check and the reasons. Test submissions went to
-Kaggle only at milestones (ten uploads, one of them diagnostic), so the public leaderboard was a
+Kaggle only at milestones (eleven uploads, one of them diagnostic), so the public leaderboard was a
 sanity check, not our target. `docs/experiments.md` lists every step and every rejected idea.
 
 | Step | Commit | Change | Train 400 | Public |
@@ -240,6 +242,7 @@ sanity check, not our target. `docs/experiments.md` lists every step and every r
 | 23 | `9b36551` | A street never holds its own house number; Dutch postcodes keep their letters (v13) | 0.9999 | 1.000 |
 | 24 | `5447ae1` | The issue date must agree with the printed due date and payment term | 1.000 | |
 | 25 | `17d0f55` | A number printed only after a delivery-note, order or customer label is not the invoice number | 1.000 | |
+| 26 | `74b9335` | Two dates read into the due date are the issue date and the due date (v14) | 1.000 | 1.000 |
 
 At step 24: extraction 1.000 and balanced accuracy 1.000 (168 of 168 invoices to pay are paid, 232
 of 232 to refuse are refused). One diagnostic upload paid every invoice; its balanced accuracy is
@@ -266,8 +269,8 @@ the text.
 
 ## 7. Reproducibility
 
-- **Commit:** `17d0f55`. With the answer cache, its `make run-test` writes the uploaded
-  `submission.csv` (v13) byte for byte.
+- **Commit:** `74b9335`. With the answer cache, its `make run-test` writes the uploaded
+  `submission.csv` (v14) byte for byte.
 - **Steps:** `make install`; copy `.env.example` to `.env` and set `LLM_API_KEY`; `make
   download-data`; `make run-test` writes `submission.csv`, and `make run-train` scores train
   (details in the README). The OCR transcripts and QR codes are committed; `make ocr-paddle` is
@@ -277,11 +280,11 @@ the text.
   endpoint. 3.5 to about 10 minutes for the 200 test invoices with fresh model calls.
 - **Measured from a fresh clone** (5 December, `36192a2`, no answer cache): `make install` and the
   tests passed, and `make run-test` with fresh Apertus calls took 3.5 minutes. All 200 decisions
-  were identical to the uploaded v13, and 199 of 200 rows: Apertus had copied a delivery-note
+  were identical to v13, the upload at that time, and 199 of 200 rows: Apertus had copied a delivery-note
   number ("Bolla n. 4933033") as the invoice number. `not_another_documents_number` now drops a
   number printed only after a delivery-note, order or customer label; the answers of that fresh
   run, replayed through `17d0f55`, give a `submission.csv` byte-identical to v13.
-- **Tests:** `make test` runs 180 tests (the template's, ours, Edin's VAT tests and the review
+- **Tests:** `make test` runs 182 tests (the template's, ours, Edin's VAT tests and the review
   panel's). Run it after `make download-data`: 11 of them read `data/elsinore.sqlite`.
 - **Review panel:** `make panel-build` once, then `make panel` serves a local, read-only view of the
   saved decisions at http://127.0.0.1:8000: why invoices were refused, and each invoice's 12 rules
@@ -297,7 +300,7 @@ the text.
 | PaddleOCR | 3.8.0, PP-OCRv6 medium detection and recognition models (Apache-2.0), PaddlePaddle 3.3.1 | Runtime, local CPU (also measured on an NVIDIA L40S) | Text of scanned and photographed pages |
 | PaddleOCR | 3.8.0, PP-OCRv6 small and tiny detection and recognition models (Apache-2.0) | Laptop CPU, measured only | Speed comparison with the medium models (not in the submission) |
 | Tesseract OCR | 5.5.2, `tessdata_fast` deu, fra, ita, eng | Runtime, local | Footer pass and second look at failing IBANs, UIDs, totals and numbers |
-| Claude (Anthropic) | Opus 5.5; Fable 5.2 for the final audit | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23 and 25), running the GPU measurement, building the review panel, and editing this report, the pitch deck and the demo video. Fable 5.2 audited the submission before upload and corrected wording in this report, the README and the pitch deck |
+| Claude (Anthropic) | Opus 5.5; Fable 5.2 for the final audit | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23, 25 and 26), running the GPU measurement, building the review panel, and editing this report, the pitch deck and the demo video. Fable 5.2 audited the submission, found the row step 26 corrects, and corrected wording in this report, the README and the pitch deck |
 | Codex (OpenAI) | The latest Codex model on 4 December 2026 (name not recorded) | Development only, never at runtime | Coding assistant for Edin's contributions |
 | Seedance 2.5 (ByteDance), via Higgsfield | 2.5 | Demo video only | The video's opening scene and drone shot; not part of the solution |
 | Seed Audio (ByteDance), via Higgsfield | 1.0 | Demo video only | The video's voice-over |
