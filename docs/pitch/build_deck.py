@@ -38,8 +38,8 @@ def y(v):
 
 
 def evaluation_chart():
-    parts = [f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" '
-             f'font-family="Avenir Next, Helvetica Neue, sans-serif">']
+    parts = [(f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" '
+              f'font-family="Avenir Next, Helvetica Neue, sans-serif">')]
     for v in (0.7, 0.8, 0.9, 1.0):
         parts.append(f'<line x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke="{GRID}" stroke-width="1"/>')
         parts.append(f'<text x="{L - 16}" y="{y(v) + 8:.1f}" text-anchor="end" font-size="22" fill="{MUTED}">{v:.1f}</text>')
@@ -93,8 +93,8 @@ def rules_chart():
     rw, row, bar = 1080, 50, 22
     label_w, max_bar = 610, 380
     h = row * len(rules)
-    parts = [f'<svg width="{rw}" height="{h}" viewBox="0 0 {rw} {h}" xmlns="http://www.w3.org/2000/svg" '
-             f'font-family="Avenir Next, Helvetica Neue, sans-serif">']
+    parts = [(f'<svg width="{rw}" height="{h}" viewBox="0 0 {rw} {h}" xmlns="http://www.w3.org/2000/svg" '
+              f'font-family="Avenir Next, Helvetica Neue, sans-serif">')]
     for i, (name, desc, n) in enumerate(rules):
         cy = i * row + row / 2
         parts.append(f'<text x="0" y="{cy - 3:.1f}" font-family="Menlo, monospace" font-size="20" fill="{INK}">{name}</text>')
@@ -196,7 +196,7 @@ def footer(n):
 
 slides = []
 
-slides.append(f"""
+slides.append("""
 <section class="slide title">
   <div class="bar"></div>
   <p class="kicker">Hack Apertus Basel · Artificialy challenge</p>
