@@ -4,7 +4,8 @@
 - **Challenge:** To Pay, or Not to Pay, that is the question
 - **Event:** On-site Basel, 4 to 5 December 2026
 - **Team:** AInovators: Andi Vehapi, Edin Grazhda, Gresa Muqaj
-- **Demo:** `link to video`
+- **Demo:** [AInovators_demo.mp4](https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay/releases/download/demo/AInovators_demo.mp4)
+  (1 min 56 s), attached to the repository's release `demo`
 - **Repository:** <https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay>
 - **Final commit:** code `17d0f55`; its `make run-test` writes the uploaded `submission.csv` (v13)
   byte for byte
