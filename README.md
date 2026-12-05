@@ -2,6 +2,14 @@
 
 **Team AInovators**: Andi Vehapi, Edin Grazhda, Gresa Muqaj
 
+**Result:** 1.000 on the 400 training invoices (every field, every decision) and 1.000 on the
+public leaderboard (submission v13).
+[Technical report](AInovators_Report.pdf) ·
+[pitch deck](AInovators_Pitch.pdf) ·
+[demo video, 1 min 55 s](https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay/releases/download/demo/AInovators_demo.mp4) ·
+[experiment log](docs/experiments.md) ·
+[architecture](docs/architecture.md)
+
 Template repository for [Hack Apertus](https://hackapertus.ch/) submissions.
 Every project keeps the same layout, so organizers and judges find the same
 things in the same place.
@@ -51,18 +59,28 @@ the same `submission.csv` from that text.
 make install
 cp .env.example .env     # then set LLM_API_KEY (the Keera gateway key)
 make download-data       # needs a Kaggle token in ~/.kaggle/access_token, see below
+make test                # 180 tests; after download-data, because 11 of them read data/elsinore.sqlite
 make run-test            # writes submission.csv (the file we submit to Kaggle)
 make run-train           # writes train_submission.csv and scores it against data/train.csv
 ```
 
-`make run-test` takes about 10 minutes with fresh model calls. Apertus's answers are cached in
-`cache/llm/` (local, not committed), so a second run on the same machine takes seconds and gives
+`make run-test` takes 3.5 to about 10 minutes with fresh model calls. Apertus's answers are cached
+in `cache/llm/` (local, not committed), so a second run on the same machine takes seconds and gives
 the identical file.
 
-**Reproducibility, measured** (4 Dec 2026, commit `88abe3c`, a fresh clone with fresh Apertus calls):
-the test decisions were identical on 200 of 200 invoices, 197 of 200 rows identical in every field
-(3 fields differed: Apertus on the shared gateway is not fully deterministic even at temperature 0),
-and the train score was 0.9098 against 0.9099.
+If `LLM_API_KEY` is missing or wrong, or the endpoint cannot be reached, every model call fails
+after its retries and the run still finishes: it fails closed, so each invoice is written as
+`not_pay` with empty fields (reason `processing_failed` in `cache/results/test.jsonl`, the errors
+in the log) and `submission.csv` is overwritten. `git checkout submission.csv` restores our file.
+
+**Reproducibility, measured** (5 Dec 2026, commit `36192a2`, a fresh clone with fresh Apertus
+calls, 3.5 minutes): the test decisions were identical to the uploaded v13 on 200 of 200 invoices,
+and 199 of 200 rows were identical in every field (Apertus on the shared gateway is not fully
+deterministic even at temperature 0). The one field that differed led to a guard in `17d0f55`;
+replayed through it, the same answers give the uploaded file byte for byte. With the answer cache,
+`make run-test` writes the uploaded `submission.csv` byte for byte and `make run-train` scores
+1.000. An earlier fresh-clone run (4 Dec, `88abe3c`) matched on 200 of 200 decisions and 197 of
+200 rows.
 
 ## 🎯 The Challenge
 
@@ -287,6 +305,11 @@ These are paired training results, not a held-out or Kaggle result. The frozen
 baseline SHA-256 is
 `b73ef677ad0186f7c53dbdadc9eb2173ee195485b26399717c8ab8448357ce9a`.
 The exported candidate was also checked through `python -m utils.score`.
+
+These figures are relative to that frozen baseline, which is local and not committed. They are
+not the result of the submission: on `main` the same check is step 8 of the
+[experiment log](docs/experiments.md) (train 0.834 to 0.842), and the submitted pipeline scores
+1.000 on train.
 
 ## Invoice review panel
 

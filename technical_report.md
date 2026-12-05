@@ -7,8 +7,8 @@
 - **Demo:** [AInovators_demo.mp4](https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay/releases/download/demo/AInovators_demo.mp4)
   (1 min 55 s), attached to the repository's release `demo`
 - **Repository:** <https://github.com/andivehapi/ainovators-to-pay-or-not-to-pay>
-- **Final commit:** code `17d0f55`; its `make run-test` writes the uploaded `submission.csv` (v13)
-  byte for byte
+- **Final commit:** code `17d0f55`. The uploaded `submission.csv` (v13) was written by `9b36551`
+  (file in `7bca77e`); `make run-test` at `17d0f55` writes the same file byte for byte
 
 ## 1. Summary
 
@@ -83,7 +83,7 @@ Jobs) for the OCR:
 |---|---|
 | PaddleOCR on the L40S, 182 test scans | 0.77 s per scan (median), 6.9 GB of GPU memory: about 4,500 scans per hour per worker |
 | PaddleOCR, one CPU worker on the laptop | 82 s per scan (mean), up to 4 GB of memory |
-| Apertus 70B on the gateway | 6 parallel calls: 200 test invoices in about 10 minutes; one call: 6.4 s (median) |
+| Apertus 70B on the gateway | 6 parallel calls: 200 test invoices in 3.5 minutes on 5 December (about 10 minutes on 4 December); one call: 6.4 s (median) |
 | Apertus 8B on the gateway | one call: 1.5 s (median) |
 | QR code, checks and rules (OCR and answers cached) | 17 s for all 200 test invoices; 3 s with the QR codes cached too |
 
@@ -103,8 +103,8 @@ with a text layer skip the OCR.
   repeated once if its answer is not valid JSON. A second, smaller call (`arithmetic.py`) reads the
   printed VAT rates and amounts, only when the total equals the net (13 of 400 training invoices).
 
-**Text, not images.** On page images Apertus invented values: 0.228 on 40 training invoices,
-against 0.744 with the OCR text. We give it the text and keep the images for the OCR, the QR code
+**Text, not images.** On page images Apertus invented values: 0.228 on 40 training invoices and
+0.317 with the payment QR code, against 0.744 with the OCR text and the QR code. We give it the text and keep the images for the OCR, the QR code
 and the second look.
 
 ### Guardrails and context restriction
@@ -191,8 +191,9 @@ pipeline score rose.
 - **Step 24 rests on one invoice.** It requires the issue date to agree with the printed due date
   and payment term. It fixes one training invoice and fires on no other training or test invoice.
 - **Swiss VAT is enforced.** `vat_rate_impossible` refuses an implied rate above 8.1%, so an
-  invoice with a foreign rate (19% German VAT) is held for a person to decide. All 77 training
-  invoices from foreign vendors (11 countries) charge Swiss rates.
+  invoice with a foreign rate (19% German VAT) is held for a person to decide. Of the 84 training
+  invoices from foreign vendors (11 countries), the 77 that print a net and a total all charge
+  Swiss rates.
 - **Apertus is not fully deterministic on a shared gateway**, even at temperature 0. A fresh run
   changed one field of 3,000 and no decision; a guard now handles that case (section 7). The
   answer cache pins the answers on reruns.
@@ -273,7 +274,7 @@ the text.
   only needed for new scans.
 - **Runtime:** Python 3.14 and uv, Tesseract 5.5.2 (deu, fra, ita, eng), and for new scans
   PaddleOCR 3.8.0 in its own Python 3.12 environment. A laptop is enough: the model runs on the
-  endpoint. About 10 minutes for the 200 test invoices with fresh model calls.
+  endpoint. 3.5 to about 10 minutes for the 200 test invoices with fresh model calls.
 - **Measured from a fresh clone** (5 December, `36192a2`, no answer cache): `make install` and the
   tests passed, and `make run-test` with fresh Apertus calls took 3.5 minutes. All 200 decisions
   were identical to the uploaded v13, and 199 of 200 rows: Apertus had copied a delivery-note
@@ -281,7 +282,7 @@ the text.
   number printed only after a delivery-note, order or customer label; the answers of that fresh
   run, replayed through `17d0f55`, give a `submission.csv` byte-identical to v13.
 - **Tests:** `make test` runs 180 tests (the template's, ours, Edin's VAT tests and the review
-  panel's).
+  panel's). Run it after `make download-data`: 11 of them read `data/elsinore.sqlite`.
 - **Review panel:** `make panel-build` once, then `make panel` serves a local, read-only view of the
   saved decisions at http://127.0.0.1:8000: why invoices were refused, and each invoice's 12 rules
   next to its original PDF. It makes no model calls, and its CSV export is `submission.csv`. The demo
@@ -294,8 +295,10 @@ the text.
 | Apertus | v1.5 70B (`apertus-v1-5-70b`) | Runtime, Keera / CSCS gateway | All field readings and the VAT reading |
 | Apertus | v1.5 8B (`apertus-v1-5-8b`) | Keera / CSCS gateway, measured only | The same readings for comparison (not in the submission) |
 | PaddleOCR | 3.8.0, PP-OCRv6 medium detection and recognition models (Apache-2.0), PaddlePaddle 3.3.1 | Runtime, local CPU (also measured on an NVIDIA L40S) | Text of scanned and photographed pages |
+| PaddleOCR | 3.8.0, PP-OCRv6 small and tiny detection and recognition models (Apache-2.0) | Laptop CPU, measured only | Speed comparison with the medium models (not in the submission) |
 | Tesseract OCR | 5.5.2, `tessdata_fast` deu, fra, ita, eng | Runtime, local | Footer pass and second look at failing IBANs, UIDs, totals and numbers |
-| Claude (Anthropic) | Opus 5.5 | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23 and 25), running the GPU measurement, building the review panel, and editing this report, the pitch deck and the demo video |
+| Claude (Anthropic) | Opus 5.5; Fable 5.2 for the final audit | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23 and 25), running the GPU measurement, building the review panel, and editing this report, the pitch deck and the demo video. Fable 5.2 audited the submission before upload and corrected wording in this report, the README and the pitch deck |
+| Codex (OpenAI) | Version not recorded | Development only, never at runtime | Coding assistant for Edin's contributions |
 | Seedance 2.5 (ByteDance), via Higgsfield | 2.5 | Demo video only | The video's opening scene and drone shot; not part of the solution |
 | Seed Audio (ByteDance), via Higgsfield | 1.0 | Demo video only | The video's voice-over |
 | Whisper (faster-whisper) | base.en | Demo video only, local | Timing the video's captions |

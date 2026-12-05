@@ -309,8 +309,8 @@ slides.append(f"""
     <div class="col"><div class="n">03</div><h3>Rules decide</h3>
       <p>12 named rules. Any rule that fires refuses the invoice, and its name is the reason. The system fails closed, and every decision can be explained to an accountant.</p></div>
   </div>
-  <div class="why">Why: given the page images, Apertus invented values and scored <b>0.228</b> on 40 invoices.
-    Given OCR text it scored <b>0.744</b>, before any check.</div>
+  <div class="why">Why: given the page images, Apertus invented values and scored <b>0.228</b> on 40 invoices,
+    <b>0.317</b> with the payment QR code. Given OCR text and the QR code it scored <b>0.744</b>.</div>
   {footer(2)}
 </section>""")
 
@@ -366,7 +366,7 @@ guards = [
     ("Structured output", "Fixed JSON keys, validated with pydantic. A wrong type is dropped, never guessed."),
     ("Deterministic sources win", "Where the QR code holds a value, it replaces the model's reading."),
     ("Verifiable or empty", "IBAN mod-97, QR reference mod-10, RF mod-97, UID mod-11. Totals must be printed."),
-    ("No silent filling", "Nothing is copied from the registry. 11 frauds use a UID one digit away from a real one."),
+    ("No silent filling", "A missing value is never filled from the registry. 11 frauds use a UID one digit away from a real one."),
     ("Fail closed, and explain", "Any rule refuses the invoice. Its name is the reason in the trace."),
     ("Reproducible", "Answers cached by request hash, OCR by file hash, transcripts committed."),
 ]
@@ -420,7 +420,7 @@ slides.append(f"""
   <h1 class="md">What we measured, <em>and what we left out.</em></h1>
   <table class="t">
     <tr><th style="width:24%">Choice</th><th style="width:33%">Measured</th><th>Decision</th></tr>
-    <tr><td class="k">Images or text for Apertus</td><td class="n">0.228 → 0.744 (40 invoices)</td><td>OCR text. The images serve the OCR, the QR code and the second look.</td></tr>
+    <tr><td class="k">Images or text for Apertus</td><td class="n">0.317 → 0.744 (40 invoices, with QR)</td><td>OCR text. The images serve the OCR, the QR code and the second look.</td></tr>
     <tr><td class="k">Tesseract or PaddleOCR</td><td class="n">0.958 → 0.985, same code</td><td>PaddleOCR: open weights, Apache-2.0, runs locally.</td></tr>
     <tr><td class="k">Apertus 70B or 8B</td><td class="n">extraction 1.000 vs 0.997<br>same 400 decisions</td><td>70B submitted. The 8B needs an eighth of the memory, answers 4× faster: a cheaper deployment.</td></tr>
     <tr><td class="k">OCR medium or tiny models</td><td class="n">1.000 vs 0.9915</td><td>Medium. Tiny is 7× faster on a CPU, but held 2 invoices to pay.</td></tr>
@@ -433,7 +433,7 @@ slides.append(f"""
 slides.append(f"""
 <section class="slide">
   <p class="kicker">Deployment and reproducibility</p>
-  <h1 class="md">Runs on-prem today.<br><em>Reproducible from a fresh clone.</em></h1>
+  <h1 class="md">Deployable on-prem.<br><em>Reproducible from a fresh clone.</em></h1>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:90px;">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:44px 48px;">
       <div class="big"><div class="v">≈ 8 s</div><div class="l">scanned invoice, PDF to decision (OCR on one GPU, Apertus 70B)</div></div>
@@ -446,12 +446,12 @@ slides.append(f"""
         <tr><th>Fresh clone, no cache, fresh Apertus calls</th><th></th></tr>
         <tr><td>Decisions identical to the uploaded v13</td><td class="n">200 / 200</td></tr>
         <tr><td>Rows identical in every field</td><td class="n">199 / 200</td></tr>
-        <tr><td>… after step 25 fixed the one field that varied</td><td class="n">200 / 200</td></tr>
+        <tr><td>… the same answers replayed after step 25's fix</td><td class="n">200 / 200</td></tr>
         <tr><td>Time for <code style="color:{WHITE}">make run-test</code></td><td class="n">3.5 min</td></tr>
         <tr><td>Tests (<code style="color:{WHITE}">make test</code>)</td><td class="n">180 pass</td></tr>
       </table>
       <p style="font-size:23px;color:{MUTED};margin-top:28px;">With the answer cache, a rerun writes the uploaded <code style="color:{WHITE}">submission.csv</code> byte for byte.
-        PDF to CSV with no manual step: <code style="color:{WHITE}">make install</code>, <code style="color:{WHITE}">make run-test</code>.</p>
+        PDF to CSV with no manual step: <code style="color:{WHITE}">make install</code>, <code style="color:{WHITE}">make run-test</code>. New scans need <code style="color:{WHITE}">make ocr-paddle</code> first.</p>
     </div>
   </div>
   {footer(9)}
@@ -464,9 +464,9 @@ slides.append(f"""
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:96px;">
     <div><h3 class="sec">Known limits</h3>
       <ul class="plain">
-        <li>101 of 140 vendors have no IBAN in the registry: a fraudster's valid IBAN on their invoice would be paid. In the data, every changed IBAN fails its check digit (14 of 14).</li>
+        <li>101 of 140 vendors have no IBAN in the registry: a fraudster's valid IBAN on their invoice would be paid. In the data, every changed IBAN of these vendors fails its check digit (14 of 14).</li>
         <li>The rules come from 400 invoices. Generic signals do not help here: a name or address that differs from the registry appears on 31 and 24 invoices we must pay.</li>
-        <li>A foreign VAT rate is held for a person to decide. All 77 training invoices from foreign vendors charge Swiss VAT.</li>
+        <li>A foreign VAT rate is held for a person to decide. All 77 training invoices from foreign vendors that print a net and a total charge Swiss VAT.</li>
       </ul></div>
     <div><h3 class="sec">Next</h3>
       <ul class="plain">
