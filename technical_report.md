@@ -279,7 +279,12 @@ the text.
   number ("Bolla n. 4933033") as the invoice number. `not_another_documents_number` now drops a
   number printed only after a delivery-note, order or customer label; the answers of that fresh
   run, replayed through `17d0f55`, give a `submission.csv` byte-identical to v13.
-- **Tests:** `make test` runs 175 tests (the template's, ours and Edin's VAT tests).
+- **Tests:** `make test` runs 180 tests (the template's, ours, Edin's VAT tests and the review
+  panel's).
+- **Review panel:** `make panel-build` once, then `make panel` serves a local, read-only view of the
+  saved decisions at http://127.0.0.1:8000: why invoices were refused, and each invoice's 12 rules
+  next to its original PDF. It makes no model calls, and its CSV export is `submission.csv`. The demo
+  video shows it.
 
 ## 8. Models used
 
@@ -289,7 +294,10 @@ the text.
 | Apertus | v1.5 8B (`apertus-v1-5-8b`) | Keera / CSCS gateway, measured only | The same readings for comparison (not in the submission) |
 | PaddleOCR | 3.8.0, PP-OCRv6 medium detection and recognition models (Apache-2.0), PaddlePaddle 3.3.1 | Runtime, local CPU (also measured on an NVIDIA L40S) | Text of scanned and photographed pages |
 | Tesseract OCR | 5.5.2, `tessdata_fast` deu, fra, ita, eng | Runtime, local | Footer pass and second look at failing IBANs, UIDs, totals and numbers |
-| Claude (Anthropic) | Opus 5.5 | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23 and 25), running the GPU measurement, and editing this report and the pitch deck |
+| Claude (Anthropic) | Opus 5.5 | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23 and 25), running the GPU measurement, building the review panel, and editing this report, the pitch deck and the demo video |
+| Seedance 2.5 (ByteDance), via Higgsfield | 2.5 | Demo video only | The drone shot that opens the video; not part of the solution |
+| Seed Audio (ByteDance), via Higgsfield | 1.0 | Demo video only | The video's voice-over |
+| Whisper (faster-whisper) | base.en | Demo video only, local | Timing the video's captions |
 
 zxing-cpp 3.2.1 (QR codes), pypdf 7.2.0 and pypdfium2 5.15.2 are libraries, not models. No model
 was trained or fine-tuned, so there is nothing on the Hugging Face hub.
