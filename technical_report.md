@@ -294,6 +294,8 @@ as v13. The checks carry the decisions; the larger model reads the last fields.
   removes invented totals.
 - We submit the 70B's answers because it reads 29 more training fields right. The 8B would need
   about an eighth of the GPU memory and answers about four times faster, with the same decisions.
+- We keep PaddleOCR's medium models. Its tiny models are about 7 times faster on a CPU, but train
+  fell to 0.9915 with them (2 invoices to pay were held); on a GPU the medium models take 0.77 s.
 
 ## 7. Reproducibility
 

@@ -225,9 +225,14 @@ test run on the GPU text (25 new Apertus calls) wrote a `submission.csv` byte-id
 job cost about USD 0.26.
 
 **Smaller PaddleOCR models on the laptop CPU.** PP-OCRv6 also comes in small and tiny versions.
-With 3 processes in parallel on the laptop: medium 72 to 75 s per scan, small 21 s, tiny 7.8 s. On
-24 training scans the tiny transcripts contain the true IBAN, UID, total and invoice number as
-often as the medium ones (23 of 23, 23 of 23, 24 of 24, 24 of 24).
+Side by side, with 3 processes in parallel on the laptop: medium 72 to 75 s per scan, small 21 s,
+tiny 7.8 s. Over 344 scans tiny's median was 10 s; some scans stalled for about 5 minutes when the
+18 GB laptop ran short of memory. On 24 training scans the tiny transcripts contain the true IBAN,
+UID, total and invoice number as often as the medium ones, but the full run shows the cost: with
+the tiny text for 351 of the 358 training scans (the other 7 kept the medium text), train 400
+scored 0.9915 instead of 1.000. Extraction fell to 0.9975 (15 wrong fields, 4 of them UIDs), and 2
+of the 168 invoices to pay were held. No invoice to refuse was paid: the errors fell on the safe
+side. We keep the medium models: on a GPU they take 0.77 s per scan and lose nothing.
 
 ## The diagnostic upload
 
@@ -283,6 +288,7 @@ Three of her suggestions we measured and did not follow:
 | Step 18 without its guards: one reading of a known valid UID always enough | Same train score | Unsafe: when the page shows a fake UID one digit off, one variant could misread that digit and land on the real vendor's UID. Kept only where the first pass found no UID and no variant read a UID one digit away |
 | The issue date after an issue-date label always wins over Apertus's (step 22) | 0 fixed, 5 broken on train | On 5 invoices the label search took a neighbouring date |
 | 4 or 5 PaddleOCR workers instead of 3 | Slower | Each worker grows to almost 4 GB; the laptop swapped |
+| PaddleOCR's tiny models instead of medium, for speed on CPUs | 0.9915 on train, 2 invoices to pay held | About 7 times faster on the laptop, but it misreads UIDs; a GPU gives the speed without the loss |
 
 ## Reproducibility check
 
