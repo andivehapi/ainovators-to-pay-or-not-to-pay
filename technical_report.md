@@ -74,22 +74,51 @@ the OpenAI-compatible endpoint named by `LLM_BASE_URL`. No invoice data goes any
 **Build time** needs network access for the `uv` packages, the PaddleOCR models, the Tesseract
 language data and the Kaggle download. **Runtime** needs none of these.
 
-### Throughput
+### Latency and throughput
 
 Measured on an Apple M3 Pro laptop, the shared gateway, and one rented NVIDIA L40S (Hugging Face
 Jobs) for the OCR:
 
 | Stage | Measured |
 |---|---|
-| PaddleOCR on the L40S, 182 test scans | 0.77 s per scan (median), 6.9 GB of GPU memory: about 4,500 scans per hour per worker |
+| PaddleOCR on the L40S, 182 test scans | 0.77 s per scan (median; at most 1.79 s), 6.9 GB of GPU memory: about 4,500 scans per hour per worker |
 | PaddleOCR, one CPU worker on the laptop | 82 s per scan (mean), up to 4 GB of memory |
-| Apertus 70B on the gateway | 6 parallel calls: 200 test invoices in 3.5 minutes on 5 December (about 10 minutes on 4 December); one call: 6.4 s (median) |
-| Apertus 8B on the gateway | one call: 1.5 s (median) |
-| QR code, checks and rules (OCR and answers cached) | 17 s for all 200 test invoices; 3 s with the QR codes cached too |
+| Apertus 70B on the gateway | One call at a time: 6.4 s (median of 10 test invoices). 6 parallel calls: 200 test invoices in 3.5 minutes on 5 December (about 10 minutes on 4 December) |
+| Apertus 8B on the gateway | One call at a time: 1.5 s (median of 10 test invoices) |
+| QR code, checks and rules (OCR and answers cached) | 17 s for all 200 test invoices, under 0.1 s each; 3 s with the QR codes cached too |
 
-On the GPU text the pipeline wrote a `submission.csv` byte-identical to v13. A scanned invoice
-then takes about 8 s from PDF to decision with the 70B (the sum of the measured stages). Invoices
-with a text layer skip the OCR.
+**One invoice, from PDF to decision.** The sum of the stages above, not timed as one run:
+
+| Invoice | With Apertus 70B (submitted) | With Apertus 8B |
+|---|---|---|
+| Scan: OCR on the GPU, one Apertus call, QR code, checks and rules | 0.77 + 6.4 + 0.1 = **7.3 s** | 0.77 + 1.5 + 0.1 = **2.4 s** |
+| Text layer (about one invoice in ten): no OCR | **6.5 s** | **1.6 s** |
+
+With the 70B on the shared gateway a scanned invoice takes 7 to 8 s, which is above 4 s. The
+Apertus call is 6.4 s of the 7.3 s; the OCR on a GPU, the QR code, the checks and the rules
+together stay under 1 s. The answer is short (a JSON object of about 460 characters), so a shorter
+answer would gain little: the time is the 70B on a shared endpoint. A second OCR look, on invoices
+where a check fails, comes on top; we did not time it alone. How to get under 4 s:
+
+- **Serve the 8B: 2.4 s per scan, from measured stages.** It is one setting
+  (`LLM_NAME=apertus-v1-5-8b`), with the same prompts and code. The 8B made the same 400 training
+  decisions as the 70B. It read 29 of the 6,000 training fields wrong (22 of them dates and address
+  parts), and none changed a decision. Its weights (about 18 GB) and one OCR worker (6.9 GB) would
+  fit on a single 48 GB card (not tested).
+- **Serve the 70B on dedicated GPUs: not measured.** Our 6.4 s comes from a shared gateway,
+  where the same 200 invoices took about 10 minutes one day and 3.5 minutes the next. We
+  had no GPUs of our own for the 70B, so we give no number for it.
+- **Keep the OCR on a GPU.** 0.77 s per scan against 82 s on a laptop CPU, and the GPU text gave a
+  `submission.csv` byte-identical to v13.
+
+We would serve the 8B where a person waits for the answer, and keep the 70B for batch runs, where
+its 29 fields matter more than the seconds.
+
+**1,000 invoices per hour.** Throughput does not depend on the latency of one invoice, because
+the calls run in parallel. With 6 parallel calls the 70B answered the 200 test invoices in 3.5
+minutes, about 3,400 per hour (about 1,200 per hour on the slower day), and one GPU worker reads
+about 4,500 scans per hour. On CPUs alone the OCR needs about 23 laptop workers for 1,000 scans
+per hour.
 
 ## 3. Use of Apertus
 
@@ -199,8 +228,6 @@ pipeline score rose.
 - **Apertus is not fully deterministic on a shared gateway**, even at temperature 0. A fresh run
   changed one field of 3,000 and no decision; a guard now handles that case (section 7). The
   answer cache pins the answers on reruns.
-- **OCR cost on CPUs.** 1,000 scans per hour need about 23 laptop-CPU workers, or one GPU worker
-  (measured on a rented GPU, not on hardware of our own).
 - **Not tested:** Apertus on GPUs of our own, a quantised Apertus, invoices longer than 4 pages
   (only the first 4 pages of a scan are read), and handwriting.
 
@@ -262,8 +289,7 @@ the text.
 - We accepted `require_printed_total`, which on the Tesseract text refused 3 payable invoices whose
   total OCR lost (none on the PaddleOCR text), because it removes invented totals.
 - We submit the 70B's answers because it reads 29 more of the 6,000 training fields right. The 8B
-  needs about an eighth of the GPU memory and answers about four times faster, with the same
-  decisions.
+  needs about an eighth of the GPU memory and brings a scan from 7.3 s to 2.4 s (section 2).
 - We keep PaddleOCR's medium models. Its tiny models are about 7 times faster on a CPU, but train
   fell to 0.9915 with them (2 invoices to pay were held); on a GPU the medium models take 0.77 s.
 
@@ -277,7 +303,7 @@ the text.
   only needed for new scans.
 - **Runtime:** Python 3.14 and uv, Tesseract 5.5.2 (deu, fra, ita, eng), and for new scans
   PaddleOCR 3.8.0 in its own Python 3.12 environment. A laptop is enough: the model runs on the
-  endpoint. 3.5 to about 10 minutes for the 200 test invoices with fresh model calls.
+  endpoint.
 - **Measured from a fresh clone** (5 December, `36192a2`, no answer cache): `make install` and the
   tests passed, and `make run-test` with fresh Apertus calls took 3.5 minutes. All 200 decisions
   were identical to v13, the upload at that time, and 199 of 200 rows: Apertus had copied a delivery-note
@@ -287,9 +313,8 @@ the text.
 - **Tests:** `make test` runs 182 tests (the template's, ours, Edin's VAT tests and the review
   panel's). Run it after `make download-data`: 11 of them read `data/elsinore.sqlite`.
 - **Review panel:** `make panel-build` once, then `make panel` serves a local, read-only view of the
-  saved decisions at http://127.0.0.1:8000: why invoices were refused, and each invoice's 12 rules
-  next to its original PDF. It makes no model calls, and its CSV export is `submission.csv`. The demo
-  video shows it.
+  saved decisions: why invoices were refused, and each invoice's 12 rules next to its PDF. It makes
+  no model calls. The demo video shows it.
 
 ## 8. Models used
 
@@ -300,10 +325,9 @@ the text.
 | PaddleOCR | 3.8.0, PP-OCRv6 medium detection and recognition models (Apache-2.0), PaddlePaddle 3.3.1 | Runtime, local CPU (also measured on an NVIDIA L40S) | Text of scanned and photographed pages |
 | PaddleOCR | 3.8.0, PP-OCRv6 small and tiny detection and recognition models (Apache-2.0) | Laptop CPU, measured only | Speed comparison with the medium models (not in the submission) |
 | Tesseract OCR | 5.5.2, `tessdata_fast` deu, fra, ita, eng | Runtime, local | Footer pass and second look at failing IBANs, UIDs, totals and numbers |
-| Claude (Anthropic) | Opus 5.5; Fable 5.2 for the final audit | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, reviewing test output for kinds of reading errors (steps 22, 23, 25 and 26), running the GPU measurement, building the review panel, and editing this report, the pitch deck and the demo video. Fable 5.2 audited the submission, found the row step 26 corrects, and corrected wording in this report, the README and the pitch deck |
+| Claude (Anthropic) | Opus 5.5; Fable 5.2 for the final audit | Development only, never at runtime | Coding assistant: writing code, analysing training errors, reviewing test output for kinds of reading errors (steps 22, 23, 25, 26), the GPU measurement, the review panel, and editing this report, the README, the pitch deck and the demo video. Fable 5.2 audited the submission and found the row step 26 corrects |
 | Codex (OpenAI) | The latest Codex model on 4 December 2026 (name not recorded) | Development only, never at runtime | Coding assistant for Edin's contributions |
-| Seedance 2.5 (ByteDance), via Higgsfield | 2.5 | Demo video only | The video's opening scene and drone shot; not part of the solution |
-| Seed Audio (ByteDance), via Higgsfield | 1.0 | Demo video only | The video's voice-over |
+| Seedance and Seed Audio (ByteDance), via Higgsfield | 2.5 and 1.0 | Demo video only | Opening scene and drone shot; voice-over. Not part of the solution |
 | Whisper (faster-whisper) | base.en | Demo video only, local | Timing the video's captions |
 
 zxing-cpp 3.2.1 (QR codes), pypdf 7.2.0 and pypdfium2 5.15.2 are libraries, not models. No model
@@ -311,15 +335,12 @@ was trained or fine-tuned, so there is nothing on the Hugging Face hub.
 
 ## License
 
-Creative Commons Attribution 4.0 (CC-BY-4.0). All HackApertus projects are open-sourced. The code is
-licensed under Apache-2.0 (`LICENSE`).
+Report: CC-BY-4.0. Code: Apache-2.0 (`LICENSE`). All HackApertus projects are open-sourced.
 
 ## References
 
-- Swiss Payment Standards, QR-bill implementation guidelines (SIX).
-- EPC069-12, Quick Response Code guidelines for SEPA credit transfers (European Payments Council).
-- ISO 13616 (IBAN) and ISO 11649 (RF creditor reference): mod-97 check digits.
-- Swiss UID: Federal Statistical Office, UID check digit (mod 11).
-- PaddleOCR, https://github.com/PaddlePaddle/PaddleOCR
-- Tesseract OCR, https://github.com/tesseract-ocr/tesseract
-- Apertus, https://huggingface.co/swiss-ai
+Swiss Payment Standards, QR-bill implementation guidelines (SIX). EPC069-12, QR code guidelines for
+SEPA credit transfers (European Payments Council). ISO 13616 (IBAN) and ISO 11649 (RF creditor
+reference): mod-97 check digits. Swiss UID check digit, mod 11 (Federal Statistical Office).
+PaddleOCR, https://github.com/PaddlePaddle/PaddleOCR. Tesseract OCR,
+https://github.com/tesseract-ocr/tesseract. Apertus, https://huggingface.co/swiss-ai.

@@ -319,7 +319,7 @@ h3.sec { font-size: 22px; font-weight: 700; letter-spacing: .2em; text-transform
   <h1 class="md">Deployable on-prem.<br><em>Reproducible from a fresh clone.</em></h1>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:90px;">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:44px 48px;">
-      <div class="big"><div class="v">≈ 8 s</div><div class="l">scanned invoice, PDF to decision (OCR on one GPU, Apertus 70B)</div></div>
+      <div class="big"><div class="v">2.4 s</div><div class="l">scanned invoice, PDF to decision with Apertus 8B and OCR on one GPU. 7.3 s with the 70B.</div></div>
       <div class="big"><div class="v">0.77 s</div><div class="l">PaddleOCR per scan on one NVIDIA L40S, same submission as on the CPU</div></div>
       <div class="big"><div class="v">2 × 80 GB</div><div class="l">GPUs hold Apertus 70B in bf16. The 8B fits in 18 GB.</div></div>
       <div class="big"><div class="v">3 s</div><div class="l">QR codes, checks and rules for all 200 test invoices, from the cache</div></div>

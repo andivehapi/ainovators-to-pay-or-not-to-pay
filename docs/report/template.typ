@@ -32,7 +32,7 @@
 #show table: set align(left + horizon)
 #show table: set par(justify: false)
 #show table.cell.where(y: 0): set text(weight: "bold")
-#show figure: set block(above: 0.5em, below: 0.75em)
+#show figure: set block(above: 0.5em, below: 0.75em, breakable: true)
 #show link: set text(fill: ink)
 #set list(indent: 0.3em, spacing: 0.55em)
 #set enum(indent: 0.3em, spacing: 0.55em)
