@@ -28,6 +28,11 @@ leaderboard our submission (v13, which step 24 leaves unchanged) scores **1.000*
 The largest single gain was the text, not the rules. Replacing Tesseract with PaddleOCR raised the
 train score from 0.958 to 0.985 with the same prompt and the same code (step 21).
 
+Two measurements answer the cost questions. On one GPU the OCR takes 0.77 s per scan instead of
+82 s on a laptop CPU, and gives the same submission. With Apertus 8B instead of 70B, about an
+eighth of the GPU memory, all 400 training decisions stay right and the extraction falls from
+1.000 to 0.997 (section 6).
+
 ## 2. Architecture
 
 ```
@@ -65,7 +70,9 @@ the OpenAI-compatible endpoint named by `LLM_BASE_URL`.
 - **a) On-premise:** serve Apertus on the organisation's own GPUs and set `LLM_BASE_URL` to that
   server. Apertus v1.5 70B has 72 billion parameters, so its weights take about 145 GB (135 GiB)
   in bf16. Two 80 GB cards hold them with a small KV cache, which is enough for our short requests
-  (about 1,650 tokens each); more cards allow more parallel requests. The OCR runs on ordinary CPUs.
+  (about 1,650 tokens each); more cards allow more parallel requests. Apertus 8B needs about 18 GB
+  and made the same 400 training decisions (section 6). The OCR runs on CPUs, or on a GPU in under
+  a second per scan.
 - **b) Air-gapped:** install the Python packages, the PaddleOCR models, Tesseract and its language
   files, and the Apertus weights at build time. The pipeline then makes no call outside the local
   network.
@@ -79,19 +86,23 @@ anywhere except the configured model endpoint.
 
 ### Throughput and cost
 
-Measured at the event, on an Apple M3 Pro laptop (18 GB) and the shared gateway:
+Measured at the event on an Apple M3 Pro laptop (18 GB) and the shared gateway, and for the OCR on
+one rented NVIDIA L40S GPU (48 GB, Hugging Face Jobs, with the synthetic test invoices):
 
 | Stage | Measured | For 1,000 invoices per hour |
 |---|---|---|
-| PaddleOCR, one CPU worker | 82 s per scan on average (median 73 s, 90 % within 127 s), up to 4 GB of memory | About 23 workers on CPUs (estimate), so about 90 GB of memory; GPUs should need far fewer, but we did not measure that |
-| PaddleOCR, 3 workers on the laptop | About 150 to 200 scans per hour; more workers made the laptop swap | |
-| Apertus, 6 parallel calls on the gateway | The 200 test invoices in about 10 minutes, so about 3 s per invoice | About 0.3 calls per second, within what we saw |
-| Apertus, one call at a time (10 test invoices, at night) | 6.4 s per invoice (median; 5.0 to 7.1 s), with about 1,400 prompt and 240 answer tokens | |
+| PaddleOCR on the GPU, same models and code (`--device gpu:0`), 182 test scans | 0.77 s per scan (median; 90 % within 1.15 s), 6.9 GB of GPU memory | One worker does about 4,500 scans per hour; 2 workers 8,100 (14.4 GB) |
+| PaddleOCR, one CPU worker on the laptop | 82 s per scan on average (median 73 s), up to 4 GB of memory | About 23 CPU workers (estimate), so about 90 GB of memory |
+| Apertus 70B, 6 parallel calls on the gateway | The 200 test invoices in about 10 minutes, so about 3 s per invoice | About 0.3 calls per second, within what we saw |
+| Apertus 70B, one call at a time (10 test invoices, at night) | 6.4 s per invoice (median), with about 1,400 prompt and 240 answer tokens | |
+| Apertus 8B, one call at a time (the same 10 invoices) | 1.5 s per invoice (median) | |
 | Everything else (QR code, checks, rules), with OCR and model answers cached | 13 s for all 200 test invoices | Negligible |
 
-The OCR is the expensive step on CPUs. One scanned invoice therefore takes about 1.5 minutes on
-the laptop from PDF to decision, almost all of it OCR. Invoices with a text layer (one in ten) skip
-the OCR and take about as long as the Apertus call.
+On the GPU, 158 of the 182 transcripts were identical to the CPU ones (the rest differ mostly in
+spacing), and the pipeline on that text wrote a `submission.csv` byte-identical to v13. A scanned
+invoice then takes about 8 s from PDF to decision with the 70B (the sum of the measured stages, not
+timed in one run), against about 1.5 minutes with the OCR on the laptop CPU. Invoices with a text
+layer (one in ten) skip the OCR.
 
 ## 3. Use of Apertus
 
@@ -194,14 +205,14 @@ rule on the true training fields first, then kept it only if the full pipeline s
 ## 5. Limitations
 
 - **OCR cost on CPUs.** PaddleOCR needs about 80 seconds per scan per CPU worker and up to 4 GB of
-  memory per worker. 1,000 scans per hour would need about 23 such workers, or GPUs, which we did
-  not test.
+  memory per worker, so 1,000 scans per hour would need about 23 such workers. One GPU worker does
+  about 4,500 an hour; we measured that on a rented GPU, not on hardware of our own.
 - **Some repairs come from test review.** The five fixes of steps 22 and 23 change nothing on
   train, so train cannot confirm them. The public score rose from 0.99969 to 1.000 with step 23;
   the private half of the test set is unseen.
 - **Rules come from 400 invoices.** A fraud pattern that is not in the training set goes
-  unnoticed, and a train score of 1.000 says nothing about it. Train against public: 0.946 against 0.928 for v9, 0.9999 against 0.9997 for v12, and
-  0.9999 against 1.000 for v13.
+  unnoticed, and a train score of 1.000 says nothing about it. Train against public: 0.946 against
+  0.928 for v9, 0.9999 against 0.9997 for v12, and 0.9999 against 1.000 for v13.
 - **Step 24 is tested on one invoice.** Apertus took a neighbouring date as the issue date
   (13.09.25 where the page prints "DATA 17.09.25"). Letting a labelled issue date overrule Apertus
   fixed none and broke 5. Step 24 instead requires the issue date to agree with the printed due date
@@ -212,8 +223,9 @@ rule on the true training fields first, then kept it only if the full pipeline s
 - **Not fully deterministic across runs.** With fresh model calls, 3 of 200 test rows differed in
   one field each, because Apertus on a shared gateway is not fully deterministic even at
   temperature 0. The decisions were identical. The answer cache removes this on reruns.
-- **Not tested:** PaddleOCR on a GPU, a quantised Apertus, the 8B model on the full set, invoices
-  longer than 4 pages (only the first 4 pages of a scan are read), and handwriting.
+- **Not tested:** Apertus on GPUs of our own (we called it through the gateway), a quantised
+  Apertus, invoices longer than 4 pages (only the first 4 pages of a scan are read), and
+  handwriting.
 
 ## 6. Evaluation procedure
 
@@ -265,6 +277,11 @@ balanced accuracy is 0.5 by definition, so its score of 0.476 meant our test ext
 about 0.95, against 0.967 on train. The gap between train and public came mostly from the
 decision, not from the reading.
 
+**A smaller model.** With `LLM_NAME=apertus-v1-5-8b` and nothing else changed, train 400 scores
+0.9973: all 400 decisions are still right (balanced accuracy 1.000), and 29 of the 6,000 fields are
+wrong, mostly issue dates, countries and street parts. On test the 8B makes the same 200 decisions
+as v13. The checks carry the decisions; the larger model reads the last fields.
+
 **Trade-offs.**
 
 - We made the reading precise first: a wrong IBAN or UID cascades into a wrong decision.
@@ -275,6 +292,8 @@ decision, not from the reading.
 - We accepted the cost of `require_printed_total` (with the Tesseract text it refused 3 paid
   training invoices whose total OCR lost; with the PaddleOCR text it refuses none) because it
   removes invented totals.
+- We submit the 70B's answers because it reads 29 more training fields right. The 8B would need
+  about an eighth of the GPU memory and answers about four times faster, with the same decisions.
 
 ## 7. Reproducibility
 
@@ -297,9 +316,10 @@ decision, not from the reading.
 | Model | Version | Where | Used for |
 |---|---|---|---|
 | Apertus | v1.5 70B (`apertus-v1-5-70b`) | Runtime, Keera / CSCS gateway | All field readings and the VAT reading |
-| PaddleOCR | 3.8.0 with the PP-OCRv6 medium detection and recognition models (Apache-2.0), PaddlePaddle 3.3.1 | Runtime, local CPU | Text of scanned and photographed pages |
+| Apertus | v1.5 8B (`apertus-v1-5-8b`) | Keera / CSCS gateway, measured only | The same readings with a smaller model, for comparison (not in the submission) |
+| PaddleOCR | 3.8.0 with the PP-OCRv6 medium detection and recognition models (Apache-2.0), PaddlePaddle 3.3.1 | Runtime, local CPU (also measured on an NVIDIA L40S GPU) | Text of scanned and photographed pages |
 | Tesseract OCR | 5.5.2, `tessdata_fast` deu, fra, ita, eng | Runtime, local | Footer pass and second look at failing IBANs, UIDs, totals and numbers |
-| Claude (Anthropic) | Opus 5.5 | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, and reviewing test output for kinds of reading errors (steps 22 and 23) |
+| Claude (Anthropic) | Opus 5.5 | Development only, never at runtime | Coding assistant: writing code, analysing errors on the training set, and reviewing test output for kinds of reading errors (steps 22 and 23), and running the GPU measurement |
 
 zxing-cpp 3.2.1 (QR codes), pypdf 7.2.0 and pypdfium2 5.15.2 are libraries, not models. No model
 was trained or fine-tuned, so there is nothing on the Hugging Face hub.

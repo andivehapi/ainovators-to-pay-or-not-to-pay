@@ -150,7 +150,7 @@ step 21 and paid by v11, is paid again. The public leaderboard went from 0.930 (
 **Cost.** On a laptop CPU (Apple M3 Pro) PaddleOCR needs about 80 seconds per scan and worker
 (median 73 s, 90 % within 127 s), and a worker grows to almost 4 GB of memory. With 18 GB, 3 workers
 were the fastest setting: 4 or 5 made the machine swap and finish later. The 540 scans took several
-hours; on a GPU this should be far faster, but we did not measure that.
+hours. On a GPU a scan takes under a second (measured later, see "Smaller and faster").
 
 ## The last two address parts (step 23)
 
@@ -188,6 +188,46 @@ Train is now 1.000 (extraction 1.000, balanced accuracy 1.000). `submission.csv`
 uploaded v13, byte for byte, so there was nothing to upload. Because it fires only once, the data
 barely tests it. We kept it because it is the same arithmetic as `due_from_terms`, which fills a
 missing due date from the issue date and the term, and is right on 21 of 22 training invoices.
+
+## Smaller and faster (5 December, night)
+
+Measurements for the jury's questions on memory, latency and 1,000 invoices per hour. None of them
+changes `submission.csv`.
+
+**Apertus 8B instead of 70B.** Same pipeline and prompts, only `LLM_NAME=apertus-v1-5-8b`:
+
+| | 70B | 8B |
+|---|---|---|
+| Train 400: extraction | 1.0000 | 0.9973 |
+| Train 400: balanced accuracy | 1.0000 | 1.0000 |
+| Test 200: decisions that differ from v13 | | 0 (47 fields differ) |
+| One call at a time, median of 10 test invoices (at night) | 6.4 s | 1.5 s |
+| Weights in bf16 (parameter counts on Hugging Face) | about 145 GB (72 B) | about 18 GB (8.9 B) |
+
+The 8B's 29 wrong training fields: 5 issue dates, 5 countries, 4 streets, 4 house numbers, 3
+subtotals, 2 postcodes, 2 totals, and one each of due date, name, city and IBAN. None changed a
+decision. It ran the 400 training invoices in 2 min 37 s with 6 parallel calls.
+
+**PaddleOCR on a GPU.** On Hugging Face Jobs (one NVIDIA L40S, 48 GB; the synthetic test PDFs sat
+in a private bucket, deleted after the run), `ocr/paddle_ocr.py` at `4a23351` with the device set
+to the GPU (now `--device gpu:0`) read the 182 test scans in 0.77 s each (median; mean 0.79 s, 90 %
+within 1.15 s, at most 1.79 s), rendering included:
+
+| Workers on the GPU | Scans per hour | GPU memory (peak) |
+|---|---|---|
+| 1 | 4,552 | 6.9 GB |
+| 2 | 8,102 | 14.4 GB |
+| 4 | 12,200 | 26.7 GB |
+
+158 of the 182 transcripts are identical to the committed CPU ones. The other 24 differ mostly in
+spaces, a few in a letter ("Sägereistrasse" read as "Sagereistrasse") or in line order. The full
+test run on the GPU text (25 new Apertus calls) wrote a `submission.csv` byte-identical to v13. The
+job cost about USD 0.26.
+
+**Smaller PaddleOCR models on the laptop CPU.** PP-OCRv6 also comes in small and tiny versions.
+With 3 processes in parallel on the laptop: medium 72 to 75 s per scan, small 21 s, tiny 7.8 s. On
+24 training scans the tiny transcripts contain the true IBAN, UID, total and invoice number as
+often as the medium ones (23 of 23, 23 of 23, 24 of 24, 24 of 24).
 
 ## The diagnostic upload
 
