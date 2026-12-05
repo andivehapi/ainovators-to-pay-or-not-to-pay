@@ -231,6 +231,33 @@ def clean_number(raw, qr):
 _TERMS = re.compile(r"(\d{1,3})\s*(?:Tage|Tagen|jours|giorni|days|gg\.?)\b", re.IGNORECASE)
 
 
+def issue_date_from_terms(raw, text):
+    """The issue date must agree with the printed due date and payment term: issue date plus
+    the term ("10 giorni netti") gives the due date. When Apertus's date does not, and a date
+    after a date label ("DATA 17.09.25") does, that date is the issue date. On train this fires
+    once: Apertus took the delivery date of the first item line (13.09.25) instead of the
+    labelled 17.09.25, due 27.09.25 at 10 days.
+    """
+    from datetime import date, timedelta
+
+    issued = normalize.to_date(raw.get("issued_on"))
+    due = normalize.to_date(raw.get("due_on"))
+    days = [int(d) for d in _TERMS.findall(text or "") if 0 < int(d) <= 120]
+    if not issued or not due or not days:
+        return raw
+    term = timedelta(days=max(days))
+    if date.fromisoformat(issued) + term == date.fromisoformat(due):
+        return raw
+    wanted = (date.fromisoformat(due) - term).isoformat()
+    for line in text.splitlines():
+        for match in DATE_TOKEN.finditer(line):
+            if normalize.to_date(match.group(0)) == wanted and DATE_FIELD_MARKER.search(
+                line[: match.start()]
+            ):
+                return {**raw, "issued_on": match.group(0)}
+    return raw
+
+
 def due_from_terms(raw, text):
     """No printed due date, but payment terms ("innert 30 Tagen", "30 jours", "30 giorni"):
     due date = issue date + those days. Right on 21 of the 22 such train invoices.
@@ -684,6 +711,7 @@ def extract(doc, model=None):
     corrected = require_printed_number(corrected, doc)
     corrected = clean_uid(corrected, doc.get("text"), doc.get("footer_uid"))
     corrected = repair_uid_letters(corrected, doc.get("text"))
+    corrected = issue_date_from_terms(corrected, doc.get("text"))
     corrected = due_from_terms(corrected, doc.get("text"))
     corrected = require_printed_total(corrected, doc)
     corrected = repair_subtotal(corrected)

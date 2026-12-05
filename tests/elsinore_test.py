@@ -106,6 +106,30 @@ def test_due_date_from_payment_terms():
     assert extract.due_from_terms(raw, "Zahlbar innert 30 Tagen netto")["due_on"] == "2026-01-14"
 
 
+INVOICE_WITH_TERMS = """CODICE CLIENTE 80.613 DATA 17.09.25
+CONSEGNATO IL 14.09.25 SCADENZA 27.09.25
+ENE-503 Teleriscaldamento 3250.00 kWh 0.17 552.50 Fr.
+13.09.25· Documento di trasporto BL497688
+Termine di pagamento: 10 giorni netti"""
+
+
+def test_issue_date_must_agree_with_due_date_and_term():
+    # Apertus took the delivery date of an item line; 27.09.25 minus 10 days is the DATA line.
+    raw = {"issued_on": "13.09.25", "due_on": "27.09.25"}
+    assert extract.issue_date_from_terms(raw, INVOICE_WITH_TERMS)["issued_on"] == "17.09.25"
+
+
+def test_issue_date_kept_when_it_agrees_or_nothing_labelled_fits():
+    agrees = {"issued_on": "17.09.25", "due_on": "27.09.25"}
+    assert extract.issue_date_from_terms(agrees, INVOICE_WITH_TERMS) == agrees
+    # 27.09.25 minus 10 days is printed only on an item line without a date label.
+    unlabelled = INVOICE_WITH_TERMS.replace("DATA 17.09.25", "DATA 16.09.25").replace(
+        "13.09.25·", "17.09.25·"
+    )
+    raw = {"issued_on": "16.09.25", "due_on": "27.09.25"}
+    assert extract.issue_date_from_terms(raw, unlabelled) == raw
+
+
 @pytest.mark.parametrize(
     "line, expected",
     [
