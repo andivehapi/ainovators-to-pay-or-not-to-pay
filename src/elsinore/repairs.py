@@ -488,10 +488,33 @@ def repair_uid_letters(raw, text):
 
 
 _LABELLED_NUMBER = re.compile(
-    r"(?:Beleg|Rechnungs?|Invoice|Facture|Fattura|Factura)\s*[-.]?\s*(?:Nr|No|n°|N°|N\.|number|numéro|numero)\.?\s*:?\s*"
+    r"(?:(?:Beleg|Rechnungs?|Invoice|Facture|Fattura|Factura)\s*[-.]?\s*(?:Nr|No|n°|N°|N\.|number|numéro|numero)"
+    r"|N[°.]\s*documento)\.?\s*:?\s*"
     r"([A-Za-z]{0,4}[-/]?\d[\w/\-.]*\d|\d+)",
     re.IGNORECASE,
 )
+
+# The label of another document's number, right before the number: a delivery note ("Bolla n.",
+# "Lieferschein-Nr."), an order ("Rif. ordine", "Bestellung") or a customer number.
+_OTHER_DOCUMENT_LABEL = re.compile(
+    r"(?:bolla|lieferschein|livraison|delivery|bestell|auftrag|commande|ordine|order|kunden|client"
+    r"|customer|cliente)\W*(?:\w{1,10}\W*)?$",
+    re.IGNORECASE,
+)
+
+
+def not_another_documents_number(raw, text, qr=None):
+    """Apertus sometimes copies the delivery-note number as the invoice number (on a fresh run,
+    "Bolla n. 4933033" instead of "N°documento: 00011"). A number the text prints only after the
+    label of a delivery note, an order or a customer number is dropped, and labelled_number then
+    looks for the number after an invoice label. A number from the QR message is left alone."""
+    number = raw.get("number")
+    if not number or not text or (qr or {}).get("message"):
+        return raw
+    places = [m.start() for m in re.finditer(rf"(?<![\w]){re.escape(number)}(?![\w])", text)]
+    if places and all(_OTHER_DOCUMENT_LABEL.search(text[max(0, p - 30) : p]) for p in places):
+        return {**raw, "number": None}
+    return raw
 
 
 def labelled_number(raw, text):
@@ -617,6 +640,7 @@ def apply_all(raw, doc):
     if not (doc.get("qr") or {}).get("name"):
         corrected = restore_accents(corrected)
     corrected = clean_number(corrected, doc.get("qr"))
+    corrected = not_another_documents_number(corrected, doc.get("text"), doc.get("qr"))
     corrected = labelled_number(corrected, doc.get("text"))
     corrected = require_printed_number(corrected, doc)
     corrected = clean_uid(corrected, doc.get("text"), doc.get("footer_uid"))

@@ -493,3 +493,28 @@ def test_dutch_postcode_keeps_its_letters():
     assert repairs.dutch_postcode(raw, doc)["issuer_zip"] == "8911 KH"
     swiss = {"issuer_zip": "8004", "issuer_city": "Zürich", "issuer_country": "CH"}
     assert repairs.dutch_postcode(swiss, {"text": "8004 ZH Zürich"}) == swiss
+
+
+# A fresh Apertus call on test invoice doc-4809853bd01b copied the delivery-note number.
+PAGANI = """Bolla n. 4933033 Packaging Pagani SaglVia al Fiume 52 6926 Montagnola
+Rif. ordine 749596 Austrasse 39
+Fattura
+Data: 2024-03-19; Pagabile entro il: 2024-04-18; N°documento: 00011
+"""
+
+
+def test_a_delivery_note_number_is_not_the_invoice_number():
+    raw = repairs.not_another_documents_number({"number": "4933033"}, PAGANI)
+    assert raw["number"] is None
+    assert repairs.labelled_number(raw, PAGANI)["number"] == "00011"
+    assert repairs.not_another_documents_number({"number": "749596"}, PAGANI)["number"] is None
+
+
+def test_the_invoice_number_itself_is_kept():
+    assert repairs.not_another_documents_number({"number": "00011"}, PAGANI)["number"] == "00011"
+    # The QR message is a deterministic source: the guard leaves its number alone.
+    qr = {"message": "Fattura 4933033"}
+    assert (
+        repairs.not_another_documents_number({"number": "4933033"}, PAGANI, qr)["number"]
+        == "4933033"
+    )
